@@ -9,7 +9,7 @@
     "cash_market": "EOD_SETTLEMENT_VERIFIED",
     "derivatives_options": "CALIBRATED_SURFACE_ACTIVE",
     "evaluation_as_of": "2026-11-20",
-    "generated_at": "2026-11-21T19:45:56.869048+05:30",
+    "generated_at": "2026-11-21T20:43:18.515251+05:30",
     "global_macro": "AS_OF_DATE_ALIGNED",
     "institutional_flows": "VERIFIED_CANONICAL",
     "market_data_as_of": "2026-11-20",
@@ -17,8 +17,8 @@
   },
   "data_quality_warnings": [],
   "evaluation_as_of": "2026-11-20",
-  "generated_at": "2026-11-21T19:45:56.869048+05:30",
-  "last_successful_refresh": "2026-11-21T19:45:56.869048+05:30",
+  "generated_at": "2026-11-21T20:43:18.515251+05:30",
+  "last_successful_refresh": "2026-11-21T20:43:18.515251+05:30",
   "market_data_as_of": "2026-11-20",
   "market_date": "2026-11-20",
   "overall_system_status": "HEALTHY",
@@ -42,7 +42,7 @@
     },
     "public_snapshot_exporter": {
       "sanitization_verified": true,
-      "sections_published": 15,
+      "sections_published": 16,
       "status": "COMPLETED"
     },
     "specialist_orchestrator": {
@@ -53,7 +53,7 @@
       "status": "COMPLETED"
     }
   },
-  "published_at": "2026-11-21T19:45:56.869048+05:30",
+  "published_at": "2026-11-21T20:43:18.515251+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "target_session_date": "2026-11-23"

@@ -627,3 +627,177 @@ export interface FundamentalIntelligenceData {
   provenance_statement: string;
   disclaimer: string;
 }
+
+export interface ContextQuestionItem {
+  question_id: number;
+  title: string;
+  question: string;
+  what_happened: string;
+  evidence: string;
+  why_it_matters: string;
+  contradictions: string;
+  what_to_monitor_next: string;
+  availability_states?: Record<string, string>;
+  provenance?: Record<string, any>;
+}
+
+export interface ContextUniverseBreadthRow {
+  universe_id: string;
+  eligible_securities: number;
+  valid_observations: number;
+  coverage_pct: number;
+  advances: number;
+  declines: number;
+  advance_decline_ratio: number;
+  pct_above_20dma?: number | null;
+  pct_above_50dma?: number | null;
+  pct_above_200dma?: number | null;
+  new_52w_highs: number;
+  new_52w_lows: number;
+  breadth_divergence?: string;
+}
+
+export interface ContextIndustryRotationRow {
+  canonical_industry: string;
+  canonical_sector: string;
+  rotation_quadrant: 'LEADING' | 'IMPROVING' | 'WEAKENING' | 'LAGGING' | string;
+  relative_strength_ratio?: number | null;
+  relative_strength_momentum?: number | null;
+  return_1w_pct?: number | null;
+  return_1m_pct?: number | null;
+  pct_above_50dma?: number | null;
+  top5_contribution_pct?: number | null;
+  coverage_pct: number;
+}
+
+export interface ContextDeliverySpikeRow {
+  symbol: string;
+  canonical_sector: string;
+  close: number;
+  deliv_pct: number;
+  dvm_20: number;
+  delivery_context: string;
+}
+
+export interface ContextStockLeaderRow {
+  symbol: string;
+  canonical_sector?: string;
+  canonical_industry?: string;
+  close?: number;
+  rs_percentile: number;
+  return_20d?: number | null;
+  rs_vs_nifty_20d?: number | null;
+  dist_50dma_pct?: number | null;
+  momentum_class: string;
+}
+
+export interface CompanyDossierData {
+  symbol: string;
+  company_name: string;
+  isin: string;
+  as_of_date: string;
+  status: string;
+  data_quality_status: string;
+  quarantined_datasets?: string[];
+  classification?: {
+    canonical_sector?: string;
+    canonical_industry?: string;
+    macro_economic_sector?: string;
+    basic_industry?: string;
+  };
+  executive_summary?: {
+    thesis?: string;
+    swot?: {
+      strengths?: string[];
+      weaknesses?: string[];
+      opportunities?: string[];
+      threats?: string[];
+    };
+  };
+  financial_profile?: Record<string, any>;
+  ownership_and_events?: Record<string, any>;
+  industry_peers?: Array<{
+    symbol: string;
+    company_name: string;
+    rs_percentile?: number;
+    pe_ratio?: number;
+  }>;
+  structural_tailwinds?: string[];
+  key_risks?: string[];
+  citations?: Array<{
+    source_id: string;
+    claim: string;
+    confidence: string;
+  }>;
+}
+
+export interface MarketContextIntelligenceData {
+  schema_version: string;
+  market_date: string;
+  as_of_date: string;
+  generated_at: string;
+  published_at?: string;
+  source_freshness?: string;
+  title: string;
+  briefing: {
+    status: string;
+    as_of_date: string;
+    macro_regime?: string;
+    breadth_regime?: string;
+    vix_level?: number;
+    questions: ContextQuestionItem[];
+  };
+  health: {
+    status: string;
+    as_of_date: string;
+    macro_regime?: string;
+    confidence_score?: number;
+    nifty_50?: {
+      close: number;
+      sma_50?: number;
+      sma_200?: number;
+      trend_status?: string;
+      pct_change?: number;
+    };
+    volatility?: {
+      close: number;
+    };
+    breadth?: {
+      universes: Record<string, ContextUniverseBreadthRow>;
+      regime_label?: string;
+      breadth_thrust_detected?: boolean;
+      breadth_thrust_type?: string;
+    };
+  };
+  rotation: {
+    status: string;
+    as_of_date: string;
+    quadrant_counts: {
+      LEADING?: number;
+      IMPROVING?: number;
+      WEAKENING?: number;
+      LAGGING?: number;
+    };
+    industries: ContextIndustryRotationRow[];
+  };
+  institutional: {
+    status: string;
+    as_of_date: string;
+    fii_dii_cash_flows?: {
+      fii_net_crores?: number | null;
+      dii_net_crores?: number | null;
+      net_flow_crores?: number | null;
+      flow_bias?: string;
+    };
+    unusual_delivery_spikes?: ContextDeliverySpikeRow[];
+  };
+  leadership: {
+    status: string;
+    as_of_date: string;
+    market_leaders?: ContextStockLeaderRow[];
+    deteriorating_stocks?: ContextStockLeaderRow[];
+    screened_records?: ContextStockLeaderRow[];
+    total_matches?: number;
+  };
+  dossiers: Record<string, CompanyDossierData>;
+}

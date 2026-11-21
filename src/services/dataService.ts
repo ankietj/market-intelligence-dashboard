@@ -14,6 +14,7 @@ import {
   SourcesRegistryData,
   OperationalStatusData,
   FundamentalIntelligenceData,
+  MarketContextIntelligenceData,
 } from '../types/market';
 
 /**
@@ -162,6 +163,13 @@ export class MarketDataService {
       ? `data/history/${historyDate}/fundamental_intelligence.json`
       : 'data/latest/fundamental_intelligence.json';
     return fetchJson<FundamentalIntelligenceData>(path);
+  }
+
+  public async getMarketContextIntelligence(historyDate?: string): Promise<MarketContextIntelligenceData> {
+    const path = historyDate
+      ? `data/history/${historyDate}/market_context_intelligence.json`
+      : 'data/latest/market_context_intelligence.json';
+    return fetchJson<MarketContextIntelligenceData>(path);
   }
 
   public getCachedManifest(): SnapshotManifest | null {

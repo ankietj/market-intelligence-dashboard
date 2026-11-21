@@ -28,6 +28,7 @@ import { DailyBriefingSection } from './components/sections/DailyBriefingSection
 import { DataSourcesMethodology } from './components/sections/DataSourcesMethodology';
 import { OperationalStatusSection } from './components/sections/OperationalStatusSection';
 import { FundamentalIntelligenceSection } from './components/sections/FundamentalIntelligenceSection';
+import { MarketContextIntelligenceSection } from './components/sections/MarketContextIntelligenceSection';
 import {
   LayoutDashboard,
   Globe,
@@ -42,10 +43,12 @@ import {
   Database,
   Activity,
   Scale,
+  Landmark,
 } from 'lucide-react';
 
 type ActiveTab = 
   | 'COMMAND_CENTRE'
+  | 'CONTEXT_ENGINE'
   | 'GLOBAL_MACRO'
   | 'INSTITUTIONAL'
   | 'SECTOR_ROTATION'
@@ -79,6 +82,7 @@ export const App: React.FC = () => {
   const [sources, setSources] = useState<SourcesRegistryData | null>(null);
   const [opsStatus, setOpsStatus] = useState<OperationalStatusData | null>(null);
   const [fundamental, setFundamental] = useState<any>(null);
+  const [contextIntel, setContextIntel] = useState<any>(null);
 
   const loadAllData = async () => {
     try {
@@ -101,6 +105,7 @@ export const App: React.FC = () => {
         srcReg,
         opStat,
         fundData,
+        ctxData,
       ] = await Promise.all([
         svc.getManifest(),
         svc.getMarketOverview(),
@@ -120,6 +125,10 @@ export const App: React.FC = () => {
           console.warn('Fundamental intelligence not available:', e);
           return null;
         }),
+        svc.getMarketContextIntelligence().catch((e) => {
+          console.warn('Market context intelligence not available:', e);
+          return null;
+        }),
       ]);
 
       setManifest(man);
@@ -137,6 +146,7 @@ export const App: React.FC = () => {
       setSources(srcReg);
       setOpsStatus(opStat);
       setFundamental(fundData);
+      setContextIntel(ctxData);
     } catch (err: any) {
       console.error('Failed to load published snapshot:', err);
       setError(err?.message || 'Error loading market intelligence snapshot.');
@@ -201,6 +211,13 @@ export const App: React.FC = () => {
           dateUsed: overview?.market_data_as_of || overview?.market_date || manifest?.market_date || '—',
           publishedAt: overview?.published_at || overview?.generated_at || manifest?.published_at || manifest?.generated_at || '—',
           sourceName: 'Consolidated Canonical Intelligence Feeds',
+        };
+      case 'CONTEXT_ENGINE':
+        return {
+          title: 'Indian Equity Market Context & Intelligence Engine (Phase 0.8)',
+          dateUsed: contextIntel?.market_date || contextIntel?.as_of_date || manifest?.market_date || '—',
+          publishedAt: contextIntel?.published_at || contextIntel?.generated_at || manifest?.published_at || manifest?.generated_at || '—',
+          sourceName: 'Deterministic Multi-Specialist Engine (Macro, Breadth, Rotation, Flows, Leadership)',
         };
       case 'GLOBAL_MACRO':
         return {
@@ -277,6 +294,7 @@ export const App: React.FC = () => {
 
   const navItems = [
     { id: 'COMMAND_CENTRE', label: 'Command Centre', icon: LayoutDashboard },
+    { id: 'CONTEXT_ENGINE', label: 'Context Engine (Phase 0.8)', icon: Landmark },
     { id: 'GLOBAL_MACRO', label: 'Global & Macro', icon: Globe },
     { id: 'INSTITUTIONAL', label: 'Institutional Flows', icon: Building2 },
     { id: 'SECTOR_ROTATION', label: 'Sector Rotation', icon: PieChart },
@@ -396,6 +414,9 @@ export const App: React.FC = () => {
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-8 py-6">
         {activeTab === 'COMMAND_CENTRE' && (
           <MarketCommandCentre data={overview} forecast={forecast} breadth={breadth} />
+        )}
+        {activeTab === 'CONTEXT_ENGINE' && (
+          <MarketContextIntelligenceSection data={contextIntel} />
         )}
         {activeTab === 'GLOBAL_MACRO' && (
           <GlobalMacroSection data={macro} />

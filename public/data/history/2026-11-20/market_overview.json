@@ -16,7 +16,7 @@
     "verification_status": "VERIFIED"
   },
   "evaluation_as_of": "2026-11-20",
-  "generated_at": "2026-11-21T19:45:56.869048+05:30",
+  "generated_at": "2026-11-21T20:43:18.515251+05:30",
   "headline_regime": {
     "cyclical_defensive_spread": 0.61,
     "overall_tilt": "NEUTRAL_BALANCED",
@@ -69,7 +69,7 @@
   "market_data_as_of": "2026-11-20",
   "market_date": "2026-11-20",
   "overall_takeaway": "Consensus Exposure Bias: NEUTRAL_BALANCED (Score: +0.20). Sector Allocation: Overweight leading clusters in NIFTY PRIVATE BANK; avoid lagging quadrants. Key options support anchored at Put Wall 25,500.",
-  "published_at": "2026-11-21T19:45:56.869048+05:30",
+  "published_at": "2026-11-21T20:43:18.515251+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "top_drivers_positive": [

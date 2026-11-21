@@ -5,7 +5,7 @@
   "cross_specialist_disagreements": [],
   "evaluation_as_of": "2026-11-20",
   "executive_synthesis_points": [
-    "1. As-Of Evaluation Date: 2026-11-20 (Generated: 2026-11-21T19:45:57 IST).",
+    "1. As-Of Evaluation Date: 2026-11-20 (Generated: 2026-11-21T20:43:19 IST).",
     "2. Multi-Agent Independent Verification: 5/5 specialists passed Critic gate (All Verified). Consensus Regime Tilt: NEUTRAL_BALANCED (Composite Score: +0.20).",
     "3. Macro Volatility Context: India VIX at 17.32 (BENIGN_EXPANSION) dictates position sizing and tail risk controls.",
     "4. Market Breadth & Thrust Telemetry: NIFTY 50 breadth recorded 64.0% advancing stocks (32 adv / 18 dec across 100% coverage; Signal: BALANCED_CHOP).",
@@ -16,7 +16,7 @@
     "9. Tactical Market Implication: Favor long exposure in NIFTY PRIVATE BANK and NIFTY BANK on intraday setups.",
     "10. Consensus Synthesis & Watchpoint: Monitor opening gap and sector leadership persistence."
   ],
-  "generated_at": "2026-11-21T19:45:56.869048+05:30",
+  "generated_at": "2026-11-21T20:43:18.515251+05:30",
   "market_data_as_of": "2026-11-20",
   "market_date": "2026-11-20",
   "next_session_watchpoints": [
@@ -25,7 +25,7 @@
     "Breadth Health Gate: NIFTY 50 advance percentage must remain above 50% to validate trend continuation.",
     "Institutional Flow Pivot: Watch for session high breakouts to trigger FII short-covering acceleration."
   ],
-  "published_at": "2026-11-21T19:45:56.869048+05:30",
+  "published_at": "2026-11-21T20:43:18.515251+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "tactical_positioning_implications": [
