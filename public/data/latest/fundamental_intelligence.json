@@ -12,17 +12,19 @@
   "candidates": [
     {
       "canonical_sector": "generic",
-      "company_name": "Central Bank of India",
+      "company_name": "SG Mart Limited",
       "disagreement_detail": "Score not computed \u2014 insufficient data.",
       "fundamental": {
         "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "e838acab-22de-45cc-abc3-ba896ff2fde7",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "a01a3a6b-ccac-48e1-b45d-e7335d3ecf04",
         "authenticity_summary": "VERIFIED_SECONDARY",
         "balance_sheet": {
           "current_ratio": null,
           "is_net_cash": null,
-          "limitations": [],
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
           "net_debt_to_ebitda": null,
           "status": "INSUFFICIENT_DATA"
         },
@@ -37,11 +39,11 @@
           "sector_note": "",
           "status": "INSUFFICIENT_DATA"
         },
-        "cache_expires_at": "2026-12-20T14:30:57.042219+00:00",
+        "cache_expires_at": "",
         "canonical_sector": "generic",
-        "company_name": "Central Bank of India",
+        "company_name": "SG Mart Limited",
         "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.042219+00:00",
+        "created_at": "2026-11-26T14:30:23.765715+00:00",
         "earnings_quality": {
           "accrual_ratio": null,
           "cfo_to_pat_ratio": null,
@@ -67,14 +69,14 @@
             "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
           ],
           "material_events": [],
-          "promoter_holding_pct": 81.19,
+          "promoter_holding_pct": 57.88,
           "promoter_pledge_pct": null,
           "status": "AVAILABLE"
         },
         "governance_veto": false,
         "governance_veto_reason": "",
         "is_investable": false,
-        "isin": "INE483A01010",
+        "isin": "INE385F01024",
         "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
         "schema_version": "1.0",
         "score_coverage_pct": 0.0,
@@ -82,14 +84,14 @@
         "score_indicative_only": true,
         "score_suppressed_by_gate": false,
         "sector_key": "generic",
-        "security_id": "SEC_INE483A01010",
+        "security_id": "SEC_INE385F01024",
         "signal_alignment": "INSUFFICIENT_DATA",
         "status": "PARTIAL",
         "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
+        "strategy_signal_date": "2026-11-26",
         "thesis_risks": "Cannot assess risks without fundamental data.",
         "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "CENTRALBK",
+        "ticker": "SGMART",
         "valuation": {
           "ev_ebitda_x": null,
           "limitations": [],
@@ -103,36 +105,38 @@
       "governance_veto": false,
       "governance_veto_reason": "",
       "is_investable": false,
-      "isin": "INE483A01010",
+      "isin": "INE385F01024",
       "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
       "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
+      "signal_date": "2026-11-26",
       "technical": {
-        "breakout_strength": 1.42,
-        "price_at_signal": 34.37,
-        "relative_volume": 4.98,
-        "rs_percentile": 72.8,
+        "breakout_strength": -29.76,
+        "price_at_signal": 881.05,
+        "relative_volume": 13.83,
+        "rs_percentile": 10.5,
         "strategy_rank": 1,
         "strategy_score": 9.5
       },
       "technical_fundamental_agreement": "UNKNOWN",
       "thesis_risks": "Cannot assess risks without fundamental data.",
       "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "CENTRALBK"
+      "ticker": "SGMART"
     },
     {
       "canonical_sector": "generic",
-      "company_name": "Greaves Cotton Limited",
+      "company_name": "Prestige Estates Projects Limited",
       "disagreement_detail": "Score not computed \u2014 insufficient data.",
       "fundamental": {
         "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "5e8f3a92-8634-43ec-80cd-01d6ff1adf69",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "80d7aa21-3146-4999-9921-93d936a465e9",
         "authenticity_summary": "VERIFIED_SECONDARY",
         "balance_sheet": {
           "current_ratio": null,
           "is_net_cash": null,
-          "limitations": [],
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
           "net_debt_to_ebitda": null,
           "status": "INSUFFICIENT_DATA"
         },
@@ -147,11 +151,349 @@
           "sector_note": "",
           "status": "INSUFFICIENT_DATA"
         },
-        "cache_expires_at": "2026-12-20T14:30:57.090206+00:00",
+        "cache_expires_at": "",
+        "canonical_sector": "generic",
+        "company_name": "Prestige Estates Projects Limited",
+        "composite_score": null,
+        "created_at": "2026-11-26T14:30:23.835146+00:00",
+        "earnings_quality": {
+          "accrual_ratio": null,
+          "cfo_to_pat_ratio": null,
+          "fcf_margin_pct": null,
+          "forensic_flags": [],
+          "limitations": [
+            "No period data available."
+          ],
+          "status": "INSUFFICIENT_DATA"
+        },
+        "evidence": {
+          "coverage_pct": 50.0,
+          "data_confidence": "MODERATE",
+          "intake_gate_status": "PASS_WITH_WARNINGS",
+          "known_limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "metrics_missing": []
+        },
+        "governance": {
+          "governance_veto": false,
+          "limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "material_events": [],
+          "promoter_holding_pct": 60.94,
+          "promoter_pledge_pct": null,
+          "status": "AVAILABLE"
+        },
+        "governance_veto": false,
+        "governance_veto_reason": "",
+        "is_investable": false,
+        "isin": "INE811K01011",
+        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+        "schema_version": "1.0",
+        "score_coverage_pct": 0.0,
+        "score_grade": null,
+        "score_indicative_only": true,
+        "score_suppressed_by_gate": false,
+        "sector_key": "generic",
+        "security_id": "SEC_INE811K01011",
+        "signal_alignment": "INSUFFICIENT_DATA",
+        "status": "PARTIAL",
+        "strategy_id": "VOLUME_BREAKOUT_V1",
+        "strategy_signal_date": "2026-11-26",
+        "thesis_risks": "Cannot assess risks without fundamental data.",
+        "thesis_support": "Fundamental data insufficient for thesis support.",
+        "ticker": "PRESTIGE",
+        "valuation": {
+          "ev_ebitda_x": null,
+          "limitations": [],
+          "pb_x": null,
+          "pe_x": null,
+          "sector_note": "",
+          "status": "AVAILABLE"
+        }
+      },
+      "fundamental_status": "PARTIAL",
+      "governance_veto": false,
+      "governance_veto_reason": "",
+      "is_investable": false,
+      "isin": "INE811K01011",
+      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+      "signal_alignment": "INSUFFICIENT_DATA",
+      "signal_date": "2026-11-26",
+      "technical": {
+        "breakout_strength": 7.51,
+        "price_at_signal": 1832.1,
+        "relative_volume": 8.54,
+        "rs_percentile": 85.0,
+        "strategy_rank": 2,
+        "strategy_score": 9.5
+      },
+      "technical_fundamental_agreement": "UNKNOWN",
+      "thesis_risks": "Cannot assess risks without fundamental data.",
+      "thesis_support": "Fundamental data insufficient for thesis support.",
+      "ticker": "PRESTIGE"
+    },
+    {
+      "canonical_sector": "generic",
+      "company_name": "HEG Advanced Materials Limited",
+      "disagreement_detail": "Score not computed \u2014 insufficient data.",
+      "fundamental": {
+        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "82c164cb-9158-4955-a8b4-0549799a257a",
+        "authenticity_summary": "VERIFIED_SECONDARY",
+        "balance_sheet": {
+          "current_ratio": null,
+          "is_net_cash": null,
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
+          "net_debt_to_ebitda": null,
+          "status": "INSUFFICIENT_DATA"
+        },
+        "business_quality": {
+          "ebitda_margin_pct": null,
+          "limitations": [
+            "Fewer than 2 periods with revenue data available."
+          ],
+          "pat_cagr_pct": null,
+          "revenue_cagr_pct": null,
+          "roce_pct": null,
+          "sector_note": "",
+          "status": "INSUFFICIENT_DATA"
+        },
+        "cache_expires_at": "",
+        "canonical_sector": "generic",
+        "company_name": "HEG Advanced Materials Limited",
+        "composite_score": null,
+        "created_at": "2026-11-26T14:30:23.890652+00:00",
+        "earnings_quality": {
+          "accrual_ratio": null,
+          "cfo_to_pat_ratio": null,
+          "fcf_margin_pct": null,
+          "forensic_flags": [],
+          "limitations": [
+            "No period data available."
+          ],
+          "status": "INSUFFICIENT_DATA"
+        },
+        "evidence": {
+          "coverage_pct": 50.0,
+          "data_confidence": "MODERATE",
+          "intake_gate_status": "PASS_WITH_WARNINGS",
+          "known_limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "metrics_missing": []
+        },
+        "governance": {
+          "governance_veto": false,
+          "limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "material_events": [],
+          "promoter_holding_pct": 60.72,
+          "promoter_pledge_pct": null,
+          "status": "AVAILABLE"
+        },
+        "governance_veto": false,
+        "governance_veto_reason": "",
+        "is_investable": false,
+        "isin": "INE545A01024",
+        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+        "schema_version": "1.0",
+        "score_coverage_pct": 0.0,
+        "score_grade": null,
+        "score_indicative_only": true,
+        "score_suppressed_by_gate": false,
+        "sector_key": "generic",
+        "security_id": "SEC_INE545A01024",
+        "signal_alignment": "INSUFFICIENT_DATA",
+        "status": "PARTIAL",
+        "strategy_id": "VOLUME_BREAKOUT_V1",
+        "strategy_signal_date": "2026-11-26",
+        "thesis_risks": "Cannot assess risks without fundamental data.",
+        "thesis_support": "Fundamental data insufficient for thesis support.",
+        "ticker": "HEGAM",
+        "valuation": {
+          "ev_ebitda_x": null,
+          "limitations": [],
+          "pb_x": null,
+          "pe_x": null,
+          "sector_note": "",
+          "status": "AVAILABLE"
+        }
+      },
+      "fundamental_status": "PARTIAL",
+      "governance_veto": false,
+      "governance_veto_reason": "",
+      "is_investable": false,
+      "isin": "INE545A01024",
+      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+      "signal_alignment": "INSUFFICIENT_DATA",
+      "signal_date": "2026-11-26",
+      "technical": {
+        "breakout_strength": -11.47,
+        "price_at_signal": 280.99,
+        "relative_volume": 7.55,
+        "rs_percentile": 47.1,
+        "strategy_rank": 3,
+        "strategy_score": 9.5
+      },
+      "technical_fundamental_agreement": "UNKNOWN",
+      "thesis_risks": "Cannot assess risks without fundamental data.",
+      "thesis_support": "Fundamental data insufficient for thesis support.",
+      "ticker": "HEGAM"
+    },
+    {
+      "canonical_sector": "generic",
+      "company_name": "Kfin Technologies Limited",
+      "disagreement_detail": "Score not computed \u2014 insufficient data.",
+      "fundamental": {
+        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "1066680a-bfdc-4520-9908-4db90806a052",
+        "authenticity_summary": "VERIFIED_SECONDARY",
+        "balance_sheet": {
+          "current_ratio": null,
+          "is_net_cash": null,
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
+          "net_debt_to_ebitda": null,
+          "status": "INSUFFICIENT_DATA"
+        },
+        "business_quality": {
+          "ebitda_margin_pct": null,
+          "limitations": [
+            "Fewer than 2 periods with revenue data available."
+          ],
+          "pat_cagr_pct": null,
+          "revenue_cagr_pct": null,
+          "roce_pct": null,
+          "sector_note": "",
+          "status": "INSUFFICIENT_DATA"
+        },
+        "cache_expires_at": "",
+        "canonical_sector": "generic",
+        "company_name": "Kfin Technologies Limited",
+        "composite_score": null,
+        "created_at": "2026-11-26T14:30:23.933842+00:00",
+        "earnings_quality": {
+          "accrual_ratio": null,
+          "cfo_to_pat_ratio": null,
+          "fcf_margin_pct": null,
+          "forensic_flags": [],
+          "limitations": [
+            "No period data available."
+          ],
+          "status": "INSUFFICIENT_DATA"
+        },
+        "evidence": {
+          "coverage_pct": 50.0,
+          "data_confidence": "MODERATE",
+          "intake_gate_status": "PASS_WITH_WARNINGS",
+          "known_limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "metrics_missing": []
+        },
+        "governance": {
+          "governance_veto": false,
+          "limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "material_events": [
+            "\u26a0 Promoter holding 14.1% < 15.0% \u2014 very low alignment; potential hostile takeover risk."
+          ],
+          "promoter_holding_pct": 14.06,
+          "promoter_pledge_pct": null,
+          "status": "AVAILABLE"
+        },
+        "governance_veto": false,
+        "governance_veto_reason": "",
+        "is_investable": false,
+        "isin": "INE138Y01010",
+        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+        "schema_version": "1.0",
+        "score_coverage_pct": 0.0,
+        "score_grade": null,
+        "score_indicative_only": true,
+        "score_suppressed_by_gate": false,
+        "sector_key": "generic",
+        "security_id": "SEC_INE138Y01010",
+        "signal_alignment": "INSUFFICIENT_DATA",
+        "status": "PARTIAL",
+        "strategy_id": "VOLUME_BREAKOUT_V1",
+        "strategy_signal_date": "2026-11-26",
+        "thesis_risks": "Cannot assess risks without fundamental data.",
+        "thesis_support": "Fundamental data insufficient for thesis support.",
+        "ticker": "KFINTECH",
+        "valuation": {
+          "ev_ebitda_x": null,
+          "limitations": [],
+          "pb_x": null,
+          "pe_x": null,
+          "sector_note": "",
+          "status": "AVAILABLE"
+        }
+      },
+      "fundamental_status": "PARTIAL",
+      "governance_veto": false,
+      "governance_veto_reason": "",
+      "is_investable": false,
+      "isin": "INE138Y01010",
+      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+      "signal_alignment": "INSUFFICIENT_DATA",
+      "signal_date": "2026-11-26",
+      "technical": {
+        "breakout_strength": 1.02,
+        "price_at_signal": 995.0,
+        "relative_volume": 4.53,
+        "rs_percentile": 72.0,
+        "strategy_rank": 4,
+        "strategy_score": 9.3
+      },
+      "technical_fundamental_agreement": "UNKNOWN",
+      "thesis_risks": "Cannot assess risks without fundamental data.",
+      "thesis_support": "Fundamental data insufficient for thesis support.",
+      "ticker": "KFINTECH"
+    },
+    {
+      "canonical_sector": "generic",
+      "company_name": "Greaves Cotton Limited",
+      "disagreement_detail": "Score not computed \u2014 insufficient data.",
+      "fundamental": {
+        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "8d9bdeb7-e869-4731-9204-8be970d2a236",
+        "authenticity_summary": "VERIFIED_SECONDARY",
+        "balance_sheet": {
+          "current_ratio": null,
+          "is_net_cash": null,
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
+          "net_debt_to_ebitda": null,
+          "status": "INSUFFICIENT_DATA"
+        },
+        "business_quality": {
+          "ebitda_margin_pct": null,
+          "limitations": [
+            "Fewer than 2 periods with revenue data available."
+          ],
+          "pat_cagr_pct": null,
+          "revenue_cagr_pct": null,
+          "roce_pct": null,
+          "sector_note": "",
+          "status": "INSUFFICIENT_DATA"
+        },
+        "cache_expires_at": "",
         "canonical_sector": "generic",
         "company_name": "Greaves Cotton Limited",
         "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.090206+00:00",
+        "created_at": "2026-11-26T14:30:23.989827+00:00",
         "earnings_quality": {
           "accrual_ratio": null,
           "cfo_to_pat_ratio": null,
@@ -196,7 +538,7 @@
         "signal_alignment": "INSUFFICIENT_DATA",
         "status": "PARTIAL",
         "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
+        "strategy_signal_date": "2026-11-26",
         "thesis_risks": "Cannot assess risks without fundamental data.",
         "thesis_support": "Fundamental data insufficient for thesis support.",
         "ticker": "GREAVESCOT",
@@ -216,14 +558,14 @@
       "isin": "INE224A01026",
       "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
       "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
+      "signal_date": "2026-11-26",
       "technical": {
-        "breakout_strength": -0.26,
-        "price_at_signal": 268.31,
-        "relative_volume": 3.16,
-        "rs_percentile": 69.5,
-        "strategy_rank": 2,
-        "strategy_score": 8.6
+        "breakout_strength": 3.43,
+        "price_at_signal": 325.79,
+        "relative_volume": 4.02,
+        "rs_percentile": 76.9,
+        "strategy_rank": 5,
+        "strategy_score": 9.0
       },
       "technical_fundamental_agreement": "UNKNOWN",
       "thesis_risks": "Cannot assess risks without fundamental data.",
@@ -231,130 +573,20 @@
       "ticker": "GREAVESCOT"
     },
     {
-      "canonical_sector": "banks",
-      "company_name": "Axis Bank Limited",
-      "disagreement_detail": "Score not computed \u2014 insufficient data.",
-      "fundamental": {
-        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "713642df-c465-4bda-aee2-9ed84602481c",
-        "authenticity_summary": "VERIFIED_SECONDARY",
-        "balance_sheet": {
-          "current_ratio": null,
-          "is_net_cash": null,
-          "limitations": [],
-          "net_debt_to_ebitda": null,
-          "status": "INSUFFICIENT_DATA"
-        },
-        "business_quality": {
-          "ebitda_margin_pct": null,
-          "limitations": [
-            "Fewer than 2 periods with revenue data available."
-          ],
-          "pat_cagr_pct": null,
-          "revenue_cagr_pct": null,
-          "roce_pct": null,
-          "sector_note": "BANK: Debt is raw material, not financing. ROCE/ROIC/EV/EBITDA suppressed. Use ROA + ROE with NIM, cost-to-income, credit cost, CET1.",
-          "status": "INSUFFICIENT_DATA"
-        },
-        "cache_expires_at": "2026-12-20T14:30:57.144859+00:00",
-        "canonical_sector": "banks",
-        "company_name": "Axis Bank Limited",
-        "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.144859+00:00",
-        "earnings_quality": {
-          "accrual_ratio": null,
-          "cfo_to_pat_ratio": null,
-          "fcf_margin_pct": null,
-          "forensic_flags": [],
-          "limitations": [
-            "No period data available."
-          ],
-          "status": "INSUFFICIENT_DATA"
-        },
-        "evidence": {
-          "coverage_pct": 50.0,
-          "data_confidence": "MODERATE",
-          "intake_gate_status": "PASS_WITH_WARNINGS",
-          "known_limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "metrics_missing": []
-        },
-        "governance": {
-          "governance_veto": false,
-          "limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "material_events": [
-            "\u26a0 Promoter holding 7.9% < 15.0% \u2014 very low alignment; potential hostile takeover risk."
-          ],
-          "promoter_holding_pct": 7.86,
-          "promoter_pledge_pct": null,
-          "status": "AVAILABLE"
-        },
-        "governance_veto": false,
-        "governance_veto_reason": "",
-        "is_investable": false,
-        "isin": "INE238A01034",
-        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-        "schema_version": "1.0",
-        "score_coverage_pct": 0.0,
-        "score_grade": null,
-        "score_indicative_only": true,
-        "score_suppressed_by_gate": false,
-        "sector_key": "banks",
-        "security_id": "SEC_INE238A01034",
-        "signal_alignment": "INSUFFICIENT_DATA",
-        "status": "PARTIAL",
-        "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
-        "thesis_risks": "Cannot assess risks without fundamental data.",
-        "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "AXISBANK",
-        "valuation": {
-          "ev_ebitda_x": null,
-          "limitations": [],
-          "pb_x": null,
-          "pe_x": null,
-          "sector_note": "BANK: Debt is raw material, not financing. ROCE/ROIC/EV/EBITDA suppressed. Use ROA + ROE with NIM, cost-to-income, credit cost, CET1.",
-          "status": "AVAILABLE"
-        }
-      },
-      "fundamental_status": "PARTIAL",
-      "governance_veto": false,
-      "governance_veto_reason": "",
-      "is_investable": false,
-      "isin": "INE238A01034",
-      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-      "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
-      "technical": {
-        "breakout_strength": 4.72,
-        "price_at_signal": 1446.0,
-        "relative_volume": 3.05,
-        "rs_percentile": 79.4,
-        "strategy_rank": 3,
-        "strategy_score": 8.5
-      },
-      "technical_fundamental_agreement": "UNKNOWN",
-      "thesis_risks": "Cannot assess risks without fundamental data.",
-      "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "AXISBANK"
-    },
-    {
       "canonical_sector": "generic",
-      "company_name": "Indian Renewable Energy Development Agency Limited",
+      "company_name": "MCX",
       "disagreement_detail": "Score not computed \u2014 insufficient data.",
       "fundamental": {
         "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "06145c0f-7ce1-4942-a8a9-2695ddbbe09b",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "61e82d81-2f82-4827-8ed1-504de20dd281",
         "authenticity_summary": "VERIFIED_SECONDARY",
         "balance_sheet": {
           "current_ratio": null,
           "is_net_cash": null,
-          "limitations": [],
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
           "net_debt_to_ebitda": null,
           "status": "INSUFFICIENT_DATA"
         },
@@ -369,11 +601,11 @@
           "sector_note": "",
           "status": "INSUFFICIENT_DATA"
         },
-        "cache_expires_at": "2026-12-20T14:30:57.197764+00:00",
+        "cache_expires_at": "",
         "canonical_sector": "generic",
-        "company_name": "Indian Renewable Energy Development Agency Limited",
+        "company_name": "MCX",
         "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.196734+00:00",
+        "created_at": "2026-11-26T14:30:24.028070+00:00",
         "earnings_quality": {
           "accrual_ratio": null,
           "cfo_to_pat_ratio": null,
@@ -385,10 +617,11 @@
           "status": "INSUFFICIENT_DATA"
         },
         "evidence": {
-          "coverage_pct": 50.0,
+          "coverage_pct": 25.0,
           "data_confidence": "MODERATE",
-          "intake_gate_status": "PASS_WITH_WARNINGS",
+          "intake_gate_status": "FAIL",
           "known_limitations": [
+            "NSE shareholding pattern not available for MCX as of 2026-11-26. Coverage: 1 quarter (2026-09-30) only.",
             "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
           ],
           "metrics_missing": []
@@ -396,32 +629,34 @@
         "governance": {
           "governance_veto": false,
           "limitations": [
+            "Promoter shareholding data not available for this security/period.",
+            "NSE shareholding pattern not available for MCX as of 2026-11-26. Coverage: 1 quarter (2026-09-30) only.",
             "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
           ],
           "material_events": [],
-          "promoter_holding_pct": 71.76,
+          "promoter_holding_pct": null,
           "promoter_pledge_pct": null,
-          "status": "AVAILABLE"
+          "status": "INSUFFICIENT_DATA"
         },
         "governance_veto": false,
         "governance_veto_reason": "",
         "is_investable": false,
-        "isin": "INE202E01016",
-        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+        "isin": "",
+        "missing_evidence": "NSE shareholding pattern not available for MCX as of 2026-11-26. Coverage: 1 quarter (2026-09-30) only.; Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
         "schema_version": "1.0",
         "score_coverage_pct": 0.0,
         "score_grade": null,
         "score_indicative_only": true,
         "score_suppressed_by_gate": false,
         "sector_key": "generic",
-        "security_id": "SEC_INE202E01016",
+        "security_id": "SEC_NSE_MCX",
         "signal_alignment": "INSUFFICIENT_DATA",
         "status": "PARTIAL",
         "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
+        "strategy_signal_date": "2026-11-26",
         "thesis_risks": "Cannot assess risks without fundamental data.",
         "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "IREDA",
+        "ticker": "MCX",
         "valuation": {
           "ev_ebitda_x": null,
           "limitations": [],
@@ -435,576 +670,22 @@
       "governance_veto": false,
       "governance_veto_reason": "",
       "is_investable": false,
-      "isin": "INE202E01016",
-      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+      "isin": "",
+      "missing_evidence": "NSE shareholding pattern not available for MCX as of 2026-11-26. Coverage: 1 quarter (2026-09-30) only.; Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
       "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
+      "signal_date": "2026-11-26",
       "technical": {
-        "breakout_strength": -1.42,
-        "price_at_signal": 131.7,
-        "relative_volume": 2.59,
-        "rs_percentile": 67.2,
-        "strategy_rank": 4,
-        "strategy_score": 8.3
-      },
-      "technical_fundamental_agreement": "UNKNOWN",
-      "thesis_risks": "Cannot assess risks without fundamental data.",
-      "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "IREDA"
-    },
-    {
-      "canonical_sector": "generic",
-      "company_name": "Indiabulls Limited",
-      "disagreement_detail": "Score not computed \u2014 insufficient data.",
-      "fundamental": {
-        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "5ad70e3c-02e1-4721-a22e-d7da3538e975",
-        "authenticity_summary": "VERIFIED_SECONDARY",
-        "balance_sheet": {
-          "current_ratio": null,
-          "is_net_cash": null,
-          "limitations": [],
-          "net_debt_to_ebitda": null,
-          "status": "INSUFFICIENT_DATA"
-        },
-        "business_quality": {
-          "ebitda_margin_pct": null,
-          "limitations": [
-            "Fewer than 2 periods with revenue data available."
-          ],
-          "pat_cagr_pct": null,
-          "revenue_cagr_pct": null,
-          "roce_pct": null,
-          "sector_note": "",
-          "status": "INSUFFICIENT_DATA"
-        },
-        "cache_expires_at": "2026-12-20T14:30:57.239309+00:00",
-        "canonical_sector": "generic",
-        "company_name": "Indiabulls Limited",
-        "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.239309+00:00",
-        "earnings_quality": {
-          "accrual_ratio": null,
-          "cfo_to_pat_ratio": null,
-          "fcf_margin_pct": null,
-          "forensic_flags": [],
-          "limitations": [
-            "No period data available."
-          ],
-          "status": "INSUFFICIENT_DATA"
-        },
-        "evidence": {
-          "coverage_pct": 50.0,
-          "data_confidence": "MODERATE",
-          "intake_gate_status": "PASS_WITH_WARNINGS",
-          "known_limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "metrics_missing": []
-        },
-        "governance": {
-          "governance_veto": false,
-          "limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "material_events": [],
-          "promoter_holding_pct": 32.87,
-          "promoter_pledge_pct": null,
-          "status": "AVAILABLE"
-        },
-        "governance_veto": false,
-        "governance_veto_reason": "",
-        "is_investable": false,
-        "isin": "INE126M01010",
-        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-        "schema_version": "1.0",
-        "score_coverage_pct": 0.0,
-        "score_grade": null,
-        "score_indicative_only": true,
-        "score_suppressed_by_gate": false,
-        "sector_key": "generic",
-        "security_id": "SEC_INE126M01010",
-        "signal_alignment": "INSUFFICIENT_DATA",
-        "status": "PARTIAL",
-        "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
-        "thesis_risks": "Cannot assess risks without fundamental data.",
-        "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "IBULLSLTD",
-        "valuation": {
-          "ev_ebitda_x": null,
-          "limitations": [],
-          "pb_x": null,
-          "pe_x": null,
-          "sector_note": "",
-          "status": "AVAILABLE"
-        }
-      },
-      "fundamental_status": "PARTIAL",
-      "governance_veto": false,
-      "governance_veto_reason": "",
-      "is_investable": false,
-      "isin": "INE126M01010",
-      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-      "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
-      "technical": {
-        "breakout_strength": -25.71,
-        "price_at_signal": 28.89,
-        "relative_volume": 2.48,
-        "rs_percentile": 18.6,
-        "strategy_rank": 5,
-        "strategy_score": 8.2
-      },
-      "technical_fundamental_agreement": "UNKNOWN",
-      "thesis_risks": "Cannot assess risks without fundamental data.",
-      "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "IBULLSLTD"
-    },
-    {
-      "canonical_sector": "generic",
-      "company_name": "Meesho Limited",
-      "disagreement_detail": "Score not computed \u2014 insufficient data.",
-      "fundamental": {
-        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "df76a8d7-dae1-4cac-99a2-eb7cad298293",
-        "authenticity_summary": "VERIFIED_SECONDARY",
-        "balance_sheet": {
-          "current_ratio": null,
-          "is_net_cash": null,
-          "limitations": [],
-          "net_debt_to_ebitda": null,
-          "status": "INSUFFICIENT_DATA"
-        },
-        "business_quality": {
-          "ebitda_margin_pct": null,
-          "limitations": [
-            "Fewer than 2 periods with revenue data available."
-          ],
-          "pat_cagr_pct": null,
-          "revenue_cagr_pct": null,
-          "roce_pct": null,
-          "sector_note": "",
-          "status": "INSUFFICIENT_DATA"
-        },
-        "cache_expires_at": "2026-12-20T14:30:57.285864+00:00",
-        "canonical_sector": "generic",
-        "company_name": "Meesho Limited",
-        "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.285864+00:00",
-        "earnings_quality": {
-          "accrual_ratio": null,
-          "cfo_to_pat_ratio": null,
-          "fcf_margin_pct": null,
-          "forensic_flags": [],
-          "limitations": [
-            "No period data available."
-          ],
-          "status": "INSUFFICIENT_DATA"
-        },
-        "evidence": {
-          "coverage_pct": 50.0,
-          "data_confidence": "MODERATE",
-          "intake_gate_status": "PASS_WITH_WARNINGS",
-          "known_limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "metrics_missing": []
-        },
-        "governance": {
-          "governance_veto": false,
-          "limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "material_events": [
-            "Note: Promoter holding at 16.3% \u2014 relatively low."
-          ],
-          "promoter_holding_pct": 16.34,
-          "promoter_pledge_pct": null,
-          "status": "AVAILABLE"
-        },
-        "governance_veto": false,
-        "governance_veto_reason": "",
-        "is_investable": false,
-        "isin": "INE0VDM01015",
-        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-        "schema_version": "1.0",
-        "score_coverage_pct": 0.0,
-        "score_grade": null,
-        "score_indicative_only": true,
-        "score_suppressed_by_gate": false,
-        "sector_key": "generic",
-        "security_id": "SEC_INE0VDM01015",
-        "signal_alignment": "INSUFFICIENT_DATA",
-        "status": "PARTIAL",
-        "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
-        "thesis_risks": "Cannot assess risks without fundamental data.",
-        "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "MEESHO",
-        "valuation": {
-          "ev_ebitda_x": null,
-          "limitations": [],
-          "pb_x": null,
-          "pe_x": null,
-          "sector_note": "",
-          "status": "AVAILABLE"
-        }
-      },
-      "fundamental_status": "PARTIAL",
-      "governance_veto": false,
-      "governance_veto_reason": "",
-      "is_investable": false,
-      "isin": "INE0VDM01015",
-      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-      "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
-      "technical": {
-        "breakout_strength": -0.45,
-        "price_at_signal": 259.92,
-        "relative_volume": 2.27,
-        "rs_percentile": 69.1,
+        "breakout_strength": 1.62,
+        "price_at_signal": 3835.0,
+        "relative_volume": 1.91,
+        "rs_percentile": 73.2,
         "strategy_rank": 6,
-        "strategy_score": 8.1
-      },
-      "technical_fundamental_agreement": "UNKNOWN",
-      "thesis_risks": "Cannot assess risks without fundamental data.",
-      "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "MEESHO"
-    },
-    {
-      "canonical_sector": "banks",
-      "company_name": "The South Indian Bank Limited",
-      "disagreement_detail": "Score not computed \u2014 insufficient data.",
-      "fundamental": {
-        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "b2b648d8-f567-4020-8eb3-8decc18254d5",
-        "authenticity_summary": "VERIFIED_SECONDARY",
-        "balance_sheet": {
-          "current_ratio": null,
-          "is_net_cash": null,
-          "limitations": [],
-          "net_debt_to_ebitda": null,
-          "status": "INSUFFICIENT_DATA"
-        },
-        "business_quality": {
-          "ebitda_margin_pct": null,
-          "limitations": [
-            "Fewer than 2 periods with revenue data available."
-          ],
-          "pat_cagr_pct": null,
-          "revenue_cagr_pct": null,
-          "roce_pct": null,
-          "sector_note": "BANK: Debt is raw material, not financing. ROCE/ROIC/EV/EBITDA suppressed. Use ROA + ROE with NIM, cost-to-income, credit cost, CET1.",
-          "status": "INSUFFICIENT_DATA"
-        },
-        "cache_expires_at": "2026-12-20T14:30:57.332900+00:00",
-        "canonical_sector": "banks",
-        "company_name": "The South Indian Bank Limited",
-        "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.332900+00:00",
-        "earnings_quality": {
-          "accrual_ratio": null,
-          "cfo_to_pat_ratio": null,
-          "fcf_margin_pct": null,
-          "forensic_flags": [],
-          "limitations": [
-            "No period data available."
-          ],
-          "status": "INSUFFICIENT_DATA"
-        },
-        "evidence": {
-          "coverage_pct": 50.0,
-          "data_confidence": "MODERATE",
-          "intake_gate_status": "PASS_WITH_WARNINGS",
-          "known_limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "metrics_missing": []
-        },
-        "governance": {
-          "governance_veto": false,
-          "limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "material_events": [
-            "\u26a0 Promoter holding 0.0% < 15.0% \u2014 very low alignment; potential hostile takeover risk."
-          ],
-          "promoter_holding_pct": 0.0,
-          "promoter_pledge_pct": null,
-          "status": "AVAILABLE"
-        },
-        "governance_veto": false,
-        "governance_veto_reason": "",
-        "is_investable": false,
-        "isin": "INE683A01023",
-        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-        "schema_version": "1.0",
-        "score_coverage_pct": 0.0,
-        "score_grade": null,
-        "score_indicative_only": true,
-        "score_suppressed_by_gate": false,
-        "sector_key": "banks",
-        "security_id": "SEC_INE683A01023",
-        "signal_alignment": "INSUFFICIENT_DATA",
-        "status": "PARTIAL",
-        "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
-        "thesis_risks": "Cannot assess risks without fundamental data.",
-        "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "SOUTHBANK",
-        "valuation": {
-          "ev_ebitda_x": null,
-          "limitations": [],
-          "pb_x": null,
-          "pe_x": null,
-          "sector_note": "BANK: Debt is raw material, not financing. ROCE/ROIC/EV/EBITDA suppressed. Use ROA + ROE with NIM, cost-to-income, credit cost, CET1.",
-          "status": "AVAILABLE"
-        }
-      },
-      "fundamental_status": "PARTIAL",
-      "governance_veto": false,
-      "governance_veto_reason": "",
-      "is_investable": false,
-      "isin": "INE683A01023",
-      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-      "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
-      "technical": {
-        "breakout_strength": -6.31,
-        "price_at_signal": 58.62,
-        "relative_volume": 2.22,
-        "rs_percentile": 57.4,
-        "strategy_rank": 7,
-        "strategy_score": 8.1
-      },
-      "technical_fundamental_agreement": "UNKNOWN",
-      "thesis_risks": "Cannot assess risks without fundamental data.",
-      "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "SOUTHBANK"
-    },
-    {
-      "canonical_sector": "generic",
-      "company_name": "Canara Bank",
-      "disagreement_detail": "Score not computed \u2014 insufficient data.",
-      "fundamental": {
-        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "fd36bbc1-062e-4c89-bd2b-81af7c51d824",
-        "authenticity_summary": "VERIFIED_SECONDARY",
-        "balance_sheet": {
-          "current_ratio": null,
-          "is_net_cash": null,
-          "limitations": [],
-          "net_debt_to_ebitda": null,
-          "status": "INSUFFICIENT_DATA"
-        },
-        "business_quality": {
-          "ebitda_margin_pct": null,
-          "limitations": [
-            "Fewer than 2 periods with revenue data available."
-          ],
-          "pat_cagr_pct": null,
-          "revenue_cagr_pct": null,
-          "roce_pct": null,
-          "sector_note": "",
-          "status": "INSUFFICIENT_DATA"
-        },
-        "cache_expires_at": "2026-12-20T14:30:57.380871+00:00",
-        "canonical_sector": "generic",
-        "company_name": "Canara Bank",
-        "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.380871+00:00",
-        "earnings_quality": {
-          "accrual_ratio": null,
-          "cfo_to_pat_ratio": null,
-          "fcf_margin_pct": null,
-          "forensic_flags": [],
-          "limitations": [
-            "No period data available."
-          ],
-          "status": "INSUFFICIENT_DATA"
-        },
-        "evidence": {
-          "coverage_pct": 50.0,
-          "data_confidence": "MODERATE",
-          "intake_gate_status": "PASS_WITH_WARNINGS",
-          "known_limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "metrics_missing": []
-        },
-        "governance": {
-          "governance_veto": false,
-          "limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "material_events": [],
-          "promoter_holding_pct": 62.93,
-          "promoter_pledge_pct": null,
-          "status": "AVAILABLE"
-        },
-        "governance_veto": false,
-        "governance_veto_reason": "",
-        "is_investable": false,
-        "isin": "INE476A01022",
-        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-        "schema_version": "1.0",
-        "score_coverage_pct": 0.0,
-        "score_grade": null,
-        "score_indicative_only": true,
-        "score_suppressed_by_gate": false,
-        "sector_key": "generic",
-        "security_id": "SEC_INE476A01022",
-        "signal_alignment": "INSUFFICIENT_DATA",
-        "status": "PARTIAL",
-        "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
-        "thesis_risks": "Cannot assess risks without fundamental data.",
-        "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "CANBK",
-        "valuation": {
-          "ev_ebitda_x": null,
-          "limitations": [],
-          "pb_x": null,
-          "pe_x": null,
-          "sector_note": "",
-          "status": "AVAILABLE"
-        }
-      },
-      "fundamental_status": "PARTIAL",
-      "governance_veto": false,
-      "governance_veto_reason": "",
-      "is_investable": false,
-      "isin": "INE476A01022",
-      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-      "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
-      "technical": {
-        "breakout_strength": 1.41,
-        "price_at_signal": 138.92,
-        "relative_volume": 2.11,
-        "rs_percentile": 72.8,
-        "strategy_rank": 8,
-        "strategy_score": 8.1
-      },
-      "technical_fundamental_agreement": "UNKNOWN",
-      "thesis_risks": "Cannot assess risks without fundamental data.",
-      "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "CANBK"
-    },
-    {
-      "canonical_sector": "generic",
-      "company_name": "Welspun Living Limited",
-      "disagreement_detail": "Score not computed \u2014 insufficient data.",
-      "fundamental": {
-        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "5b3d4203-98fb-4fb9-90bb-15d35740f180",
-        "authenticity_summary": "VERIFIED_SECONDARY",
-        "balance_sheet": {
-          "current_ratio": null,
-          "is_net_cash": null,
-          "limitations": [],
-          "net_debt_to_ebitda": null,
-          "status": "INSUFFICIENT_DATA"
-        },
-        "business_quality": {
-          "ebitda_margin_pct": null,
-          "limitations": [
-            "Fewer than 2 periods with revenue data available."
-          ],
-          "pat_cagr_pct": null,
-          "revenue_cagr_pct": null,
-          "roce_pct": null,
-          "sector_note": "",
-          "status": "INSUFFICIENT_DATA"
-        },
-        "cache_expires_at": "2026-12-20T14:30:57.424870+00:00",
-        "canonical_sector": "generic",
-        "company_name": "Welspun Living Limited",
-        "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.424870+00:00",
-        "earnings_quality": {
-          "accrual_ratio": null,
-          "cfo_to_pat_ratio": null,
-          "fcf_margin_pct": null,
-          "forensic_flags": [],
-          "limitations": [
-            "No period data available."
-          ],
-          "status": "INSUFFICIENT_DATA"
-        },
-        "evidence": {
-          "coverage_pct": 50.0,
-          "data_confidence": "MODERATE",
-          "intake_gate_status": "PASS_WITH_WARNINGS",
-          "known_limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "metrics_missing": []
-        },
-        "governance": {
-          "governance_veto": false,
-          "limitations": [
-            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
-          ],
-          "material_events": [],
-          "promoter_holding_pct": 63.77,
-          "promoter_pledge_pct": null,
-          "status": "AVAILABLE"
-        },
-        "governance_veto": false,
-        "governance_veto_reason": "",
-        "is_investable": false,
-        "isin": "INE192B01031",
-        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-        "schema_version": "1.0",
-        "score_coverage_pct": 0.0,
-        "score_grade": null,
-        "score_indicative_only": true,
-        "score_suppressed_by_gate": false,
-        "sector_key": "generic",
-        "security_id": "SEC_INE192B01031",
-        "signal_alignment": "INSUFFICIENT_DATA",
-        "status": "PARTIAL",
-        "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
-        "thesis_risks": "Cannot assess risks without fundamental data.",
-        "thesis_support": "Fundamental data insufficient for thesis support.",
-        "ticker": "WELSPUNLIV",
-        "valuation": {
-          "ev_ebitda_x": null,
-          "limitations": [],
-          "pb_x": null,
-          "pe_x": null,
-          "sector_note": "",
-          "status": "AVAILABLE"
-        }
-      },
-      "fundamental_status": "PARTIAL",
-      "governance_veto": false,
-      "governance_veto_reason": "",
-      "is_investable": false,
-      "isin": "INE192B01031",
-      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
-      "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
-      "technical": {
-        "breakout_strength": 0.48,
-        "price_at_signal": 268.78,
-        "relative_volume": 1.94,
-        "rs_percentile": 71.0,
-        "strategy_rank": 9,
         "strategy_score": 8.0
       },
       "technical_fundamental_agreement": "UNKNOWN",
       "thesis_risks": "Cannot assess risks without fundamental data.",
       "thesis_support": "Fundamental data insufficient for thesis support.",
-      "ticker": "WELSPUNLIV"
+      "ticker": "MCX"
     },
     {
       "canonical_sector": "banks",
@@ -1012,13 +693,15 @@
       "disagreement_detail": "Score not computed \u2014 insufficient data.",
       "fundamental": {
         "alignment_rationale": "Insufficient fundamental data to assess alignment.",
-        "as_of_date": "2026-11-20",
-        "assessment_id": "6f848db1-f31b-4882-a6f4-3ae475e70663",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "1d7aead4-ad55-4bbd-9603-0241b4a3ea85",
         "authenticity_summary": "VERIFIED_SECONDARY",
         "balance_sheet": {
           "current_ratio": null,
           "is_net_cash": null,
-          "limitations": [],
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
           "net_debt_to_ebitda": null,
           "status": "INSUFFICIENT_DATA"
         },
@@ -1033,11 +716,11 @@
           "sector_note": "BANK: Debt is raw material, not financing. ROCE/ROIC/EV/EBITDA suppressed. Use ROA + ROE with NIM, cost-to-income, credit cost, CET1.",
           "status": "INSUFFICIENT_DATA"
         },
-        "cache_expires_at": "2026-12-20T14:30:57.472291+00:00",
+        "cache_expires_at": "",
         "canonical_sector": "banks",
         "company_name": "HDFC Bank Limited",
         "composite_score": null,
-        "created_at": "2026-11-20T14:30:57.472291+00:00",
+        "created_at": "2026-11-26T14:30:24.074878+00:00",
         "earnings_quality": {
           "accrual_ratio": null,
           "cfo_to_pat_ratio": null,
@@ -1084,7 +767,7 @@
         "signal_alignment": "INSUFFICIENT_DATA",
         "status": "PARTIAL",
         "strategy_id": "VOLUME_BREAKOUT_V1",
-        "strategy_signal_date": "2026-11-20",
+        "strategy_signal_date": "2026-11-26",
         "thesis_risks": "Cannot assess risks without fundamental data.",
         "thesis_support": "Fundamental data insufficient for thesis support.",
         "ticker": "HDFCBANK",
@@ -1104,29 +787,367 @@
       "isin": "INE040A01034",
       "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
       "signal_alignment": "INSUFFICIENT_DATA",
-      "signal_date": "2026-11-20",
+      "signal_date": "2026-11-26",
       "technical": {
-        "breakout_strength": 2.92,
-        "price_at_signal": 846.0,
-        "relative_volume": 1.89,
-        "rs_percentile": 75.8,
-        "strategy_rank": 10,
+        "breakout_strength": 0.27,
+        "price_at_signal": 862.0,
+        "relative_volume": 1.75,
+        "rs_percentile": 70.5,
+        "strategy_rank": 7,
         "strategy_score": 7.9
       },
       "technical_fundamental_agreement": "UNKNOWN",
       "thesis_risks": "Cannot assess risks without fundamental data.",
       "thesis_support": "Fundamental data insufficient for thesis support.",
       "ticker": "HDFCBANK"
+    },
+    {
+      "canonical_sector": "generic",
+      "company_name": "BSE Limited",
+      "disagreement_detail": "Score not computed \u2014 insufficient data.",
+      "fundamental": {
+        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "ba63ef2c-2815-497a-9df7-00a39b24cc80",
+        "authenticity_summary": "VERIFIED_SECONDARY",
+        "balance_sheet": {
+          "current_ratio": null,
+          "is_net_cash": null,
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
+          "net_debt_to_ebitda": null,
+          "status": "INSUFFICIENT_DATA"
+        },
+        "business_quality": {
+          "ebitda_margin_pct": null,
+          "limitations": [
+            "Fewer than 2 periods with revenue data available."
+          ],
+          "pat_cagr_pct": null,
+          "revenue_cagr_pct": null,
+          "roce_pct": null,
+          "sector_note": "",
+          "status": "INSUFFICIENT_DATA"
+        },
+        "cache_expires_at": "",
+        "canonical_sector": "generic",
+        "company_name": "BSE Limited",
+        "composite_score": null,
+        "created_at": "2026-11-26T14:30:24.139573+00:00",
+        "earnings_quality": {
+          "accrual_ratio": null,
+          "cfo_to_pat_ratio": null,
+          "fcf_margin_pct": null,
+          "forensic_flags": [],
+          "limitations": [
+            "No period data available."
+          ],
+          "status": "INSUFFICIENT_DATA"
+        },
+        "evidence": {
+          "coverage_pct": 50.0,
+          "data_confidence": "MODERATE",
+          "intake_gate_status": "PASS_WITH_WARNINGS",
+          "known_limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "metrics_missing": []
+        },
+        "governance": {
+          "governance_veto": false,
+          "limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "material_events": [
+            "\u26a0 Promoter holding 0.0% < 15.0% \u2014 very low alignment; potential hostile takeover risk."
+          ],
+          "promoter_holding_pct": 0.0,
+          "promoter_pledge_pct": null,
+          "status": "AVAILABLE"
+        },
+        "governance_veto": false,
+        "governance_veto_reason": "",
+        "is_investable": false,
+        "isin": "INE118H01025",
+        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+        "schema_version": "1.0",
+        "score_coverage_pct": 0.0,
+        "score_grade": null,
+        "score_indicative_only": true,
+        "score_suppressed_by_gate": false,
+        "sector_key": "generic",
+        "security_id": "SEC_INE118H01025",
+        "signal_alignment": "INSUFFICIENT_DATA",
+        "status": "PARTIAL",
+        "strategy_id": "VOLUME_BREAKOUT_V1",
+        "strategy_signal_date": "2026-11-26",
+        "thesis_risks": "Cannot assess risks without fundamental data.",
+        "thesis_support": "Fundamental data insufficient for thesis support.",
+        "ticker": "BSE",
+        "valuation": {
+          "ev_ebitda_x": null,
+          "limitations": [],
+          "pb_x": null,
+          "pe_x": null,
+          "sector_note": "",
+          "status": "AVAILABLE"
+        }
+      },
+      "fundamental_status": "PARTIAL",
+      "governance_veto": false,
+      "governance_veto_reason": "",
+      "is_investable": false,
+      "isin": "INE118H01025",
+      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+      "signal_alignment": "INSUFFICIENT_DATA",
+      "signal_date": "2026-11-26",
+      "technical": {
+        "breakout_strength": -0.32,
+        "price_at_signal": 3990.4,
+        "relative_volume": 1.75,
+        "rs_percentile": 69.4,
+        "strategy_rank": 8,
+        "strategy_score": 7.9
+      },
+      "technical_fundamental_agreement": "UNKNOWN",
+      "thesis_risks": "Cannot assess risks without fundamental data.",
+      "thesis_support": "Fundamental data insufficient for thesis support.",
+      "ticker": "BSE"
+    },
+    {
+      "canonical_sector": "generic",
+      "company_name": "Time Technoplast Limited",
+      "disagreement_detail": "Score not computed \u2014 insufficient data.",
+      "fundamental": {
+        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "5c1b2a0e-4656-47a6-830c-19526a975102",
+        "authenticity_summary": "VERIFIED_SECONDARY",
+        "balance_sheet": {
+          "current_ratio": null,
+          "is_net_cash": null,
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
+          "net_debt_to_ebitda": null,
+          "status": "INSUFFICIENT_DATA"
+        },
+        "business_quality": {
+          "ebitda_margin_pct": null,
+          "limitations": [
+            "Fewer than 2 periods with revenue data available."
+          ],
+          "pat_cagr_pct": null,
+          "revenue_cagr_pct": null,
+          "roce_pct": null,
+          "sector_note": "",
+          "status": "INSUFFICIENT_DATA"
+        },
+        "cache_expires_at": "",
+        "canonical_sector": "generic",
+        "company_name": "Time Technoplast Limited",
+        "composite_score": null,
+        "created_at": "2026-11-26T14:30:24.197046+00:00",
+        "earnings_quality": {
+          "accrual_ratio": null,
+          "cfo_to_pat_ratio": null,
+          "fcf_margin_pct": null,
+          "forensic_flags": [],
+          "limitations": [
+            "No period data available."
+          ],
+          "status": "INSUFFICIENT_DATA"
+        },
+        "evidence": {
+          "coverage_pct": 50.0,
+          "data_confidence": "MODERATE",
+          "intake_gate_status": "PASS_WITH_WARNINGS",
+          "known_limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "metrics_missing": []
+        },
+        "governance": {
+          "governance_veto": false,
+          "limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "material_events": [],
+          "promoter_holding_pct": 47.47,
+          "promoter_pledge_pct": null,
+          "status": "AVAILABLE"
+        },
+        "governance_veto": false,
+        "governance_veto_reason": "",
+        "is_investable": false,
+        "isin": "INE508G01029",
+        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+        "schema_version": "1.0",
+        "score_coverage_pct": 0.0,
+        "score_grade": null,
+        "score_indicative_only": true,
+        "score_suppressed_by_gate": false,
+        "sector_key": "generic",
+        "security_id": "SEC_INE508G01029",
+        "signal_alignment": "INSUFFICIENT_DATA",
+        "status": "PARTIAL",
+        "strategy_id": "VOLUME_BREAKOUT_V1",
+        "strategy_signal_date": "2026-11-26",
+        "thesis_risks": "Cannot assess risks without fundamental data.",
+        "thesis_support": "Fundamental data insufficient for thesis support.",
+        "ticker": "TIMETECHNO",
+        "valuation": {
+          "ev_ebitda_x": null,
+          "limitations": [],
+          "pb_x": null,
+          "pe_x": null,
+          "sector_note": "",
+          "status": "AVAILABLE"
+        }
+      },
+      "fundamental_status": "PARTIAL",
+      "governance_veto": false,
+      "governance_veto_reason": "",
+      "is_investable": false,
+      "isin": "INE508G01029",
+      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+      "signal_alignment": "INSUFFICIENT_DATA",
+      "signal_date": "2026-11-26",
+      "technical": {
+        "breakout_strength": -0.82,
+        "price_at_signal": 199.46,
+        "relative_volume": 1.69,
+        "rs_percentile": 68.4,
+        "strategy_rank": 9,
+        "strategy_score": 7.8
+      },
+      "technical_fundamental_agreement": "UNKNOWN",
+      "thesis_risks": "Cannot assess risks without fundamental data.",
+      "thesis_support": "Fundamental data insufficient for thesis support.",
+      "ticker": "TIMETECHNO"
+    },
+    {
+      "canonical_sector": "generic",
+      "company_name": "HDFC Life Insurance Company Limited",
+      "disagreement_detail": "Score not computed \u2014 insufficient data.",
+      "fundamental": {
+        "alignment_rationale": "Insufficient fundamental data to assess alignment.",
+        "as_of_date": "2026-11-26",
+        "assessment_id": "8be20e41-2610-4eee-a477-44300da799af",
+        "authenticity_summary": "VERIFIED_SECONDARY",
+        "balance_sheet": {
+          "current_ratio": null,
+          "is_net_cash": null,
+          "limitations": [
+            "Insufficient data or calculator unavailable."
+          ],
+          "net_debt_to_ebitda": null,
+          "status": "INSUFFICIENT_DATA"
+        },
+        "business_quality": {
+          "ebitda_margin_pct": null,
+          "limitations": [
+            "Fewer than 2 periods with revenue data available."
+          ],
+          "pat_cagr_pct": null,
+          "revenue_cagr_pct": null,
+          "roce_pct": null,
+          "sector_note": "",
+          "status": "INSUFFICIENT_DATA"
+        },
+        "cache_expires_at": "",
+        "canonical_sector": "generic",
+        "company_name": "HDFC Life Insurance Company Limited",
+        "composite_score": null,
+        "created_at": "2026-11-26T14:30:24.287737+00:00",
+        "earnings_quality": {
+          "accrual_ratio": null,
+          "cfo_to_pat_ratio": null,
+          "fcf_margin_pct": null,
+          "forensic_flags": [],
+          "limitations": [
+            "No period data available."
+          ],
+          "status": "INSUFFICIENT_DATA"
+        },
+        "evidence": {
+          "coverage_pct": 50.0,
+          "data_confidence": "MODERATE",
+          "intake_gate_status": "PASS_WITH_WARNINGS",
+          "known_limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "metrics_missing": []
+        },
+        "governance": {
+          "governance_veto": false,
+          "limitations": [
+            "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error."
+          ],
+          "material_events": [],
+          "promoter_holding_pct": 50.53,
+          "promoter_pledge_pct": null,
+          "status": "AVAILABLE"
+        },
+        "governance_veto": false,
+        "governance_veto_reason": "",
+        "is_investable": false,
+        "isin": "INE795G01014",
+        "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+        "schema_version": "1.0",
+        "score_coverage_pct": 0.0,
+        "score_grade": null,
+        "score_indicative_only": true,
+        "score_suppressed_by_gate": false,
+        "sector_key": "generic",
+        "security_id": "SEC_INE795G01014",
+        "signal_alignment": "INSUFFICIENT_DATA",
+        "status": "PARTIAL",
+        "strategy_id": "VOLUME_BREAKOUT_V1",
+        "strategy_signal_date": "2026-11-26",
+        "thesis_risks": "Cannot assess risks without fundamental data.",
+        "thesis_support": "Fundamental data insufficient for thesis support.",
+        "ticker": "HDFCLIFE",
+        "valuation": {
+          "ev_ebitda_x": null,
+          "limitations": [],
+          "pb_x": null,
+          "pe_x": null,
+          "sector_note": "",
+          "status": "AVAILABLE"
+        }
+      },
+      "fundamental_status": "PARTIAL",
+      "governance_veto": false,
+      "governance_veto_reason": "",
+      "is_investable": false,
+      "isin": "INE795G01014",
+      "missing_evidence": "Quarterly financial statement data (quarterly_financials_ind_as) is QUARANTINED and cannot be used in authentic assessments. Financial ratios will show INSUFFICIENT_DATA. This is intentional \u2014 not a system error.",
+      "signal_alignment": "INSUFFICIENT_DATA",
+      "signal_date": "2026-11-26",
+      "technical": {
+        "breakout_strength": -2.52,
+        "price_at_signal": 594.4,
+        "relative_volume": 1.63,
+        "rs_percentile": 65.0,
+        "strategy_rank": 10,
+        "strategy_score": 7.8
+      },
+      "technical_fundamental_agreement": "UNKNOWN",
+      "thesis_risks": "Cannot assess risks without fundamental data.",
+      "thesis_support": "Fundamental data insufficient for thesis support.",
+      "ticker": "HDFCLIFE"
     }
   ],
   "disclaimer": "Research and educational analysis only. Past performance does not guarantee future results. No live capital allocation is authorized.",
-  "evaluation_as_of": "2026-11-20",
-  "generated_at": "2026-11-21T20:43:20.427791+05:30",
+  "evaluation_as_of": "2026-11-26",
+  "generated_at": "2026-11-26T20:00:17.044919+05:30",
   "is_investable": false,
-  "market_data_as_of": "2026-11-20",
-  "market_date": "2026-11-20",
+  "market_data_as_of": "2026-11-26",
+  "market_date": "2026-11-26",
   "provenance_statement": "Fundamental analysis generated by the 7-agent interpretative engine with deterministic fallbacks. Financial statements remain quarantined due to publication timestamp verification gaps. Governance and ownership metrics are sourced from official NSE shareholding disclosures. This assessment is strictly for research and education. Invariant: is_investable = False.",
-  "published_at": "2026-11-21T20:43:20.427791+05:30",
+  "published_at": "2026-11-26T20:00:17.044919+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "strategy_id": "VOLUME_BREAKOUT_V1",

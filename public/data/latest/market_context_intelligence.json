@@ -1,7 +1,7 @@
 {
-  "as_of_date": "2026-11-20",
+  "as_of_date": "2026-11-26",
   "briefing": {
-    "as_of_date": "2026-11-20",
+    "as_of_date": "2026-11-26",
     "availability_summary": {
       "breadth_pct_50dma": "AVAILABLE",
       "bse_xbrl": "UNAVAILABLE",
@@ -15,11 +15,11 @@
       "vix": "AVAILABLE"
     },
     "breadth_regime": "TIER_3_NEUTRAL_CHOP",
-    "briefing_title": "Institutional Market Intelligence Briefing \u2014 2026-11-20",
+    "briefing_title": "Institutional Market Intelligence Briefing \u2014 2026-11-26",
     "macro_regime": "MILD_BULL_ACCELERATION",
     "provenance_matrix": {
       "Q1": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "benchmark_daily",
           "breadth_daily"
@@ -30,7 +30,7 @@
         ]
       },
       "Q10": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "sector_rotation",
           "delivery_daily"
@@ -41,7 +41,7 @@
         ]
       },
       "Q2": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "macro_daily",
           "breadth_daily",
@@ -53,7 +53,7 @@
         ]
       },
       "Q3": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "breadth_daily"
         ],
@@ -62,7 +62,7 @@
         ]
       },
       "Q4": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "sector_rotation",
           "sector_indices_daily"
@@ -72,7 +72,7 @@
         ]
       },
       "Q5": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "delivery_daily",
           "institutional_cash_flow"
@@ -83,7 +83,7 @@
         ]
       },
       "Q6": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "stock_leadership",
           "stock_daily_adjusted"
@@ -93,7 +93,7 @@
         ]
       },
       "Q7": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "stock_leadership",
           "stock_daily_adjusted"
@@ -103,7 +103,7 @@
         ]
       },
       "Q8": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "nse_financial_results_meta",
           "quarterly_financials_ind_as [QUARANTINED]",
@@ -115,7 +115,7 @@
         ]
       },
       "Q9": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "source_datasets": [
           "macro_daily",
           "breadth_daily",
@@ -140,9 +140,9 @@
           "nifty_close": "AVAILABLE"
         },
         "contradictions": "While index price structure is in RECOVERING_UPTREND, breadth participation (stocks above 50 DMA: 58.9%) indicates selective leadership.",
-        "evidence": "NIFTY 50 close: 25800.60 | 50 DMA: 23408.22 | 200 DMA: 23990.85. NIFTY 500 breadth coverage: 98.6% (494 active stocks).",
+        "evidence": "NIFTY 50 close: 25884.50 | 50 DMA: 23647.75 | 200 DMA: 24000.21. NIFTY 500 breadth coverage: 98.6% (494 active stocks).",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "benchmark_daily",
             "breadth_daily"
@@ -155,7 +155,7 @@
         "question": "What is happening in the overall Indian equity market?",
         "question_id": "Q1",
         "title": "Overall Indian Equity Market State",
-        "what_happened": "NIFTY 50 closed at 25800.60 (+1.12% change). Traded 10.22% vs its 50 DMA and 7.54% vs its 200 DMA. Market breadth in NIFTY 500: 246 advances vs 248 declines (A/D ratio: 0.99).",
+        "what_happened": "NIFTY 50 closed at 25884.50 (+0.25% change). Traded 9.46% vs its 50 DMA and 7.85% vs its 200 DMA. Market breadth in NIFTY 500: 246 advances vs 248 declines (A/D ratio: 0.99).",
         "what_to_monitor_next": "Monitor whether NIFTY 50 maintains support above its 20-day EMA and whether daily advances consistently exceed 250 stocks in NIFTY 500.",
         "why_it_matters": "Determines overall portfolio exposure beta, sizing constraints, and whether long swing breakout strategies have a supportive tailwind."
       },
@@ -166,10 +166,10 @@
           "primary_regime": "AVAILABLE",
           "vix_close": "AVAILABLE"
         },
-        "contradictions": "India VIX at 17.32 (NORMAL_VOLATILITY_ORDERLY). Sovereign 10-year yield: UNAVAILABLE \u2014 rate-equity divergence check cannot be performed without validated yield observation.",
-        "evidence": "Regime confidence: 0.8/100. NIFTY 50 trend: RECOVERING_UPTREND. India VIX: 17.32 (regime: NORMAL_VOLATILITY_ORDERLY). Participation score: 58.9/100.",
+        "contradictions": "India VIX at 16.84 (NORMAL_VOLATILITY_ORDERLY). Sovereign 10-year yield: UNAVAILABLE \u2014 rate-equity divergence check cannot be performed without validated yield observation.",
+        "evidence": "Regime confidence: 0.8/100. NIFTY 50 trend: RECOVERING_UPTREND. India VIX: 16.84 (regime: NORMAL_VOLATILITY_ORDERLY). Participation score: 58.9/100.",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "macro_daily",
             "breadth_daily",
@@ -200,7 +200,7 @@
         "contradictions": "Large caps are sustaining the index headline level while mid/small-cap breadth exhibits tighter dispersion.",
         "evidence": "NIFTY 500: 246 advances | 248 declines | A/D ratio: 0.99. 52-week new highs: 0 | new lows: 0.",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "breadth_daily"
           ],
@@ -224,7 +224,7 @@
         "contradictions": "Rapid momentum deceleration in 0 weakening industries suggests profit-taking after extended rallies.",
         "evidence": "RRG quadrants: Leading 0 | Improving 28 | Weakening 0 | Lagging 16. Top RS-Ratio: Garments & Branded Apparel (101.65).",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "sector_rotation",
             "sector_indices_daily"
@@ -247,9 +247,9 @@
           "fii_net_crores_1d": "AVAILABLE"
         },
         "contradictions": "Delivery quantity reflects aggregate exchange clearing; accumulation intent is an inferred statistical proxy, not guaranteed promoter buying.",
-        "evidence": "Delivery proxies: 159 accumulation candidates vs 116 under distribution pressure. Top DVM: HEALTHX at 9.8x 20-day baseline.",
+        "evidence": "Delivery proxies: 155 accumulation candidates vs 80 under distribution pressure. Top DVM: LGEINDIA at 32.8x 20-day baseline.",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "delivery_daily",
             "institutional_cash_flow"
@@ -262,7 +262,7 @@
         "question": "Where is real institutional accumulation or distribution occurring?",
         "question_id": "Q5",
         "title": "Institutional Flow & Delivery Evidence",
-        "what_happened": "Identified 20 stocks with high-conviction delivery spikes (DVM >= 3.0x). Net FII 1-day flow: 10308.42 Cr | Net DII 1-day flow: -4859.80 Cr.",
+        "what_happened": "Identified 20 stocks with high-conviction delivery spikes (DVM >= 3.0x). Net FII 1-day flow: 5843.33 Cr | Net DII 1-day flow: 5630.72 Cr.",
         "what_to_monitor_next": "Confirm whether stocks with high DVM close in the upper half of their daily range across 3 consecutive sessions.",
         "why_it_matters": "Differentiates speculative retail churning from true long-horizon institutional sponsorship."
       },
@@ -273,7 +273,7 @@
         "contradictions": "Some top RS leaders are extended > 15% above their 50 DMA, elevating pullback risk for immediate chase entries.",
         "evidence": "15 stocks exhibit RS percentiles >= 80 and trade above their 50 DMA. Top leader: CCAVENUE | RS percentile: 100.0 | 20d return: 649.48%.",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "stock_leadership",
             "stock_daily_adjusted"
@@ -296,7 +296,7 @@
         "contradictions": "Oversold bounces may occur on low delivery volume, which must not be mistaken for trend reversals.",
         "evidence": "Deteriorating candidates exhibit RS percentiles below 30.0 and reside in LAGGING_DOWNTREND classification. Laggard KMEW: 20d return -77.25%.",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "stock_leadership",
             "stock_daily_adjusted"
@@ -322,7 +322,7 @@
         "contradictions": "Certain cyclicals may be experiencing raw material price inflation compressing quarterly margins \u2014 this cannot be verified without authenticated Ind-AS line items.",
         "evidence": "Dataset status: quarterly_financials_ind_as = QUARANTINED_SYNTHETIC. Dataset status: shareholding_pattern_quarterly = QUARANTINED_SYNTHETIC. Filing metadata rows available: 29 (NSE broadcast timestamps only). Parsed Ind-AS line items: 0. BSE XBRL portal: HTTP 403 (WAF-blocked; access not attempted). These limitations are documented in DATA_COVERAGE_LIMITATIONS.md.",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "nse_financial_results_meta",
             "quarterly_financials_ind_as [QUARANTINED]",
@@ -336,7 +336,7 @@
         "question": "What company-specific or sector-specific fundamental developments explain these market moves?",
         "question_id": "Q8",
         "title": "Fundamental & Corporate Event Drivers",
-        "what_happened": "Company financial quality and promoter pledge data: QUARANTINED \u2014 the required Ind-AS quarterly financial line-item dataset (quarterly_financials_ind_as) and shareholding dataset (shareholding_pattern_quarterly) are QUARANTINED_SYNTHETIC under Phase E.2 governance. No revenue, ROCE, D/E, or promoter-pledge figures are available from an authenticated source as of 2026-11-20. Filing broadcast metadata (NSE submission timestamps) is available but parsed financial line items are not.",
+        "what_happened": "Company financial quality and promoter pledge data: QUARANTINED \u2014 the required Ind-AS quarterly financial line-item dataset (quarterly_financials_ind_as) and shareholding dataset (shareholding_pattern_quarterly) are QUARANTINED_SYNTHETIC under Phase E.2 governance. No revenue, ROCE, D/E, or promoter-pledge figures are available from an authenticated source as of 2026-11-26. Filing broadcast metadata (NSE submission timestamps) is available but parsed financial line items are not.",
         "what_to_monitor_next": "Track upcoming NSE board meeting announcements and interim dividend filings via authenticated exchange feeds once the ingestion runbook is completed.",
         "why_it_matters": "Without authenticated fundamental data, company-specific breakdown rationale cannot be confirmed. Technical and delivery signals serve as primary evidence until an authenticated financial-data vendor feed is available."
       },
@@ -347,10 +347,10 @@
           "sovereign_10y_yield_pct": "UNAVAILABLE",
           "vix_close": "AVAILABLE"
         },
-        "contradictions": "India VIX at 17.32 may indicate market complacency.",
-        "evidence": "NIFTY 50 near highs; NIFTY 500 stocks above 50 DMA: 58.9%. Net FII 1-day flow: 10308.42 Cr | Net DII 1-day flow: -4859.80 Cr. 10-year government bond yield: UNAVAILABLE \u2014 no validated observation for the requested date 2026-11-20.",
+        "contradictions": "India VIX at 16.84 may indicate market complacency.",
+        "evidence": "NIFTY 50 near highs; NIFTY 500 stocks above 50 DMA: 58.9%. Net FII 1-day flow: 5843.33 Cr | Net DII 1-day flow: 5630.72 Cr. 10-year government bond yield: UNAVAILABLE \u2014 no validated observation for the requested date 2026-11-26.",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "macro_daily",
             "breadth_daily",
@@ -365,7 +365,7 @@
         "question": "What contradictory evidence or risks exist in the current setup?",
         "question_id": "Q9",
         "title": "Contradictory Risks & Vulnerabilities",
-        "what_happened": "Key contradictions include divergence between headline index strength and breadth participation (% above 50 DMA: 58.9%), alongside FII/DII cash flows where: Net FII 1-day flow: 10308.42 Cr | Net DII 1-day flow: -4859.80 Cr.",
+        "what_happened": "Key contradictions include divergence between headline index strength and breadth participation (% above 50 DMA: 58.9%), alongside FII/DII cash flows where: Net FII 1-day flow: 5843.33 Cr | Net DII 1-day flow: 5630.72 Cr.",
         "what_to_monitor_next": "Watch for a spike in VIX above 17.5 coupled with NIFTY breaking below its 20-day moving average.",
         "why_it_matters": "If domestic institutional inflows decelerate, foreign liquidation could trigger a sharp broad-market liquidity flush."
       },
@@ -376,9 +376,9 @@
           "leading_sectors": "AVAILABLE"
         },
         "contradictions": "Aggressive position sizing is prohibited while breadth remains in TIER 3/4; risk per trade must remain capped at 0.5% - 1.0% of portfolio equity.",
-        "evidence": "Leading industries by RS-Ratio: Garments & Branded Apparel, Broadcasting, Cable & Streaming TV, Tyres & Rubber Products. Unusual delivery screen highlights actionable volume contraction patterns (HEALTHX at 9.8x).",
+        "evidence": "Leading industries by RS-Ratio: Garments & Branded Apparel, Broadcasting, Cable & Streaming TV, Tyres & Rubber Products. Unusual delivery screen highlights actionable volume contraction patterns (LGEINDIA at 32.8x).",
         "provenance": {
-          "as_of_date": "2026-11-20",
+          "as_of_date": "2026-11-26",
           "source_datasets": [
             "sector_rotation",
             "delivery_daily"
@@ -398,17 +398,17 @@
     ],
     "questions_count": 10,
     "status": "SUCCESS",
-    "vix_level": 17.32
+    "vix_level": 16.84
   },
   "dossiers": {
     "AXISBANK": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "AXISBANK exhibits authentic RS Percentile of 93.6 on 2026-11-20.",
+          "claim_text": "AXISBANK exhibits authentic RS Percentile of 93.6 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "5177965e00c4b53bbc02d0134df7b3f3a6f674dce0ae11509e5bb36133cd1768",
+          "evidence_id": "548af8819ae7c65a574e23f0c48f68a4cc45fb0c2a44771161112f6afe37c1cd",
           "metric_name": "rs_percentile",
           "metric_value": 93.6
         }
@@ -422,10 +422,10 @@
       "executive_summary": "Axis Bank Limited (AXISBANK) is classified in FINANCIALS -> Private Sector Banks. The stock exhibits an authentic RS Percentile of 93.6 (IMPROVING_LEADER). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Axis Bank Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for AXISBANK as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for AXISBANK as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -438,7 +438,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -487,7 +487,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Axis Bank Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -704,8 +704,8 @@
           {
             "category": "OTHER",
             "document_hash": "",
-            "effective_date": "2026-11-20",
-            "event_date": "2026-11-20",
+            "effective_date": "2026-11-26",
+            "event_date": "2026-11-26",
             "event_id": "EVT_AXISBANK_SECURITY_MASTER_NOTE",
             "extraction_status": "EXTRACTED",
             "headline": "AXISBANK: NSE symbolchange: Axis Bank Limited renamed UTIBANK->AXISBANK on 2007-08-16",
@@ -781,13 +781,13 @@
       "symbol": "AXISBANK"
     },
     "BEL": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "BEL exhibits authentic RS Percentile of 82.3 on 2026-11-20.",
+          "claim_text": "BEL exhibits authentic RS Percentile of 82.3 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "4841f361c672f051c81ab639cf5f9dbc2b75df1831e032a1693bc4ce931a5f40",
+          "evidence_id": "71aebbd2d3ba87ef7f0794c4bbaee6d09d58a98916b16f7f7ff90f4e1a23f547",
           "metric_name": "rs_percentile",
           "metric_value": 82.3
         }
@@ -801,10 +801,10 @@
       "executive_summary": "Bharat Electronics Limited (BEL) is classified in CAPITAL GOODS & INDUSTRIALS -> Aerospace & Defense Equipment. The stock exhibits an authentic RS Percentile of 82.3 (IMPROVING_LEADER). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Bharat Electronics Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for BEL as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for BEL as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -817,7 +817,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -866,7 +866,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Bharat Electronics Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -1152,13 +1152,13 @@
       "symbol": "BEL"
     },
     "BHARTIARTL": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "BHARTIARTL exhibits authentic RS Percentile of 91.6 on 2026-11-20.",
+          "claim_text": "BHARTIARTL exhibits authentic RS Percentile of 91.6 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "6de3514802a24880acb61da71419e1c67997d3c334926b7c29336ea66fb39475",
+          "evidence_id": "1ce25bf7fa5d13b30546785d0fd9b144cca52708ac7aafae12d0c62bea6a2f53",
           "metric_name": "rs_percentile",
           "metric_value": 91.6
         }
@@ -1172,10 +1172,10 @@
       "executive_summary": "Bharti Airtel Limited (BHARTIARTL) is classified in TELECOMMUNICATION -> Telecom Cellular & Data Operators. The stock exhibits an authentic RS Percentile of 91.6 (CONSOLIDATION). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Bharti Airtel Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for BHARTIARTL as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for BHARTIARTL as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -1188,7 +1188,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -1237,7 +1237,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Bharti Airtel Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -1538,8 +1538,8 @@
           {
             "category": "OTHER",
             "document_hash": "",
-            "effective_date": "2026-11-20",
-            "event_date": "2026-11-20",
+            "effective_date": "2026-11-26",
+            "event_date": "2026-11-26",
             "event_id": "EVT_BHARTIARTL_SECURITY_MASTER_NOTE",
             "extraction_status": "EXTRACTED",
             "headline": "BHARTIARTL: NSE symbolchange: Bharti Airtel Limited renamed BHARTI->BHARTIARTL on 2006-06-19",
@@ -1615,13 +1615,13 @@
       "symbol": "BHARTIARTL"
     },
     "HDFCBANK": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "HDFCBANK exhibits authentic RS Percentile of 89.6 on 2026-11-20.",
+          "claim_text": "HDFCBANK exhibits authentic RS Percentile of 89.6 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "84aa5e5c051bead94580727ef9b712ae62c169a5ada9c3c75dda7861215619da",
+          "evidence_id": "4a26e8321d1042704315c7454800ab11f3c48d80566cb7579f4eecdc0f6535b4",
           "metric_name": "rs_percentile",
           "metric_value": 89.6
         }
@@ -1635,10 +1635,10 @@
       "executive_summary": "HDFC Bank Limited (HDFCBANK) is classified in FINANCIALS -> Private Sector Banks. The stock exhibits an authentic RS Percentile of 89.6 (IMPROVING_LEADER). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "HDFC Bank Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for HDFCBANK as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for HDFCBANK as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -1651,7 +1651,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -1700,7 +1700,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "HDFC Bank Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -1985,13 +1985,13 @@
       "symbol": "HDFCBANK"
     },
     "ICICIBANK": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "ICICIBANK exhibits authentic RS Percentile of 95.0 on 2026-11-20.",
+          "claim_text": "ICICIBANK exhibits authentic RS Percentile of 95.0 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "a84b53980f9e7bbc00330ae9ec675d37473516cd02227357e71522b8ce171a73",
+          "evidence_id": "141763336447a7819d78ece3711f80e1ecc8d382c534b8b6bde6da0eb9146165",
           "metric_name": "rs_percentile",
           "metric_value": 95.0
         }
@@ -2005,10 +2005,10 @@
       "executive_summary": "ICICI Bank Limited (ICICIBANK) is classified in FINANCIALS -> Private Sector Banks. The stock exhibits an authentic RS Percentile of 95.0 (CONSOLIDATION). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "ICICI Bank Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for ICICIBANK as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for ICICIBANK as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -2021,7 +2021,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -2070,7 +2070,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "ICICI Bank Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -2355,13 +2355,13 @@
       "symbol": "ICICIBANK"
     },
     "INFY": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "INFY exhibits authentic RS Percentile of 6.7 on 2026-11-20.",
+          "claim_text": "INFY exhibits authentic RS Percentile of 6.7 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "2201843267e9ef73648c923692dee2064ed69568693e7abad6d5c921efa98d83",
+          "evidence_id": "bf6b42f06c5c0914103df5a63cff49a8a421e724ac8057cb13e61423746f27dd",
           "metric_name": "rs_percentile",
           "metric_value": 6.7
         }
@@ -2375,10 +2375,10 @@
       "executive_summary": "Infosys Limited (INFY) is classified in INFORMATION TECHNOLOGY -> IT Services & Consulting. The stock exhibits an authentic RS Percentile of 6.7 (CONSOLIDATION). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Infosys Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for INFY as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for INFY as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -2391,7 +2391,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -2440,7 +2440,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Infosys Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -2797,8 +2797,8 @@
           {
             "category": "OTHER",
             "document_hash": "",
-            "effective_date": "2026-11-20",
-            "event_date": "2026-11-20",
+            "effective_date": "2026-11-26",
+            "event_date": "2026-11-26",
             "event_id": "EVT_INFY_SECURITY_MASTER_NOTE",
             "extraction_status": "EXTRACTED",
             "headline": "INFY: NSE symbolchange: Infosys Limited renamed INFOSYSTCH->INFY on 2011-06-29",
@@ -2876,13 +2876,13 @@
       "symbol": "INFY"
     },
     "LT": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "LT exhibits authentic RS Percentile of 87.7 on 2026-11-20.",
+          "claim_text": "LT exhibits authentic RS Percentile of 87.7 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "0d47ac77ef1d5fd76bf7a6679a8391c7aa6eee4910579cce8cb4c2ccff5b496e",
+          "evidence_id": "90e4b62df673234bad7385d6e130f42db21494b04c1afeb515bc2805325e20bf",
           "metric_name": "rs_percentile",
           "metric_value": 87.7
         }
@@ -2896,10 +2896,10 @@
       "executive_summary": "Larsen & Toubro Limited (LT) is classified in CONSTRUCTION & INFRASTRUCTURE -> Civil Construction & EPC. The stock exhibits an authentic RS Percentile of 87.7 (CONSOLIDATION). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Larsen & Toubro Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for LT as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for LT as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -2912,7 +2912,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -2961,7 +2961,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Larsen & Toubro Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -3356,13 +3356,13 @@
       "symbol": "LT"
     },
     "MARUTI": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "MARUTI exhibits authentic RS Percentile of 87.7 on 2026-11-20.",
+          "claim_text": "MARUTI exhibits authentic RS Percentile of 87.7 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "1e8b7b39bd50f83757662abd5aa3daafd0fce45618bd59da9c28f5fc772c9ff0",
+          "evidence_id": "3907696aa4ac93a9ad56648262e45e00b9265a8572d7861a37569de77165a871",
           "metric_name": "rs_percentile",
           "metric_value": 87.7
         }
@@ -3376,10 +3376,10 @@
       "executive_summary": "Maruti Suzuki India Limited (MARUTI) is classified in AUTOMOBILE & AUTO COMPONENTS -> Auto Components & Equipment. The stock exhibits an authentic RS Percentile of 87.7 (IMPROVING_LEADER). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Maruti Suzuki India Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for MARUTI as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for MARUTI as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -3392,7 +3392,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -3441,7 +3441,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Maruti Suzuki India Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -3808,13 +3808,13 @@
       "symbol": "MARUTI"
     },
     "RELIANCE": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "RELIANCE exhibits authentic RS Percentile of 85.9 on 2026-11-20.",
+          "claim_text": "RELIANCE exhibits authentic RS Percentile of 85.9 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "6562c0e0f2daa985d2dcdf1ce1ddf62ab651b03e868b75fd551511a8712017c6",
+          "evidence_id": "107dfe9262f9abc6a8d92b3a3b89b111ec4eca2cf21ac288939040a2993d16b9",
           "metric_name": "rs_percentile",
           "metric_value": 85.9
         }
@@ -3828,10 +3828,10 @@
       "executive_summary": "Reliance Industries Limited (RELIANCE) is classified in ENERGY & POWER -> Oil & Gas Exploration & Production. The stock exhibits an authentic RS Percentile of 85.9 (IMPROVING_LEADER). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Reliance Industries Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for RELIANCE as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for RELIANCE as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -3844,7 +3844,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -3893,7 +3893,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Reliance Industries Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -4288,13 +4288,13 @@
       "symbol": "RELIANCE"
     },
     "SBIN": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "SBIN exhibits authentic RS Percentile of 94.3 on 2026-11-20.",
+          "claim_text": "SBIN exhibits authentic RS Percentile of 94.3 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "3c11443ef3b8f1dc0503e051f4f6350db0d2c7178d2ddc1f98bfecb29b311590",
+          "evidence_id": "ecb43a4106b1b836ed44b20fb266a19353276bf3d1df228c7aa35c2b821efeef",
           "metric_name": "rs_percentile",
           "metric_value": 94.3
         }
@@ -4308,10 +4308,10 @@
       "executive_summary": "State Bank of India (SBIN) is classified in FINANCIALS -> Private Sector Banks. The stock exhibits an authentic RS Percentile of 94.3 (IMPROVING_LEADER). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "State Bank of India",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for SBIN as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for SBIN as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -4324,7 +4324,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -4373,7 +4373,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "State Bank of India",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -4658,13 +4658,13 @@
       "symbol": "SBIN"
     },
     "TATASTEEL": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "TATASTEEL exhibits authentic RS Percentile of 11.8 on 2026-11-20.",
+          "claim_text": "TATASTEEL exhibits authentic RS Percentile of 11.8 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "2e43bc957e5f8c5287952072616deee402d614dc3309b6f4273fb102852efbab",
+          "evidence_id": "c3044f5e40765bbe4ca19dcc198b67ac4e407524efdb21bad622794c413b9b28",
           "metric_name": "rs_percentile",
           "metric_value": 11.8
         }
@@ -4678,10 +4678,10 @@
       "executive_summary": "Tata Steel Limited (TATASTEEL) is classified in METALS & MINING -> Iron & Steel Products. The stock exhibits an authentic RS Percentile of 11.8 (LAGGING_DOWNTREND). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Tata Steel Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for TATASTEEL as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for TATASTEEL as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -4694,7 +4694,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -4743,7 +4743,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Tata Steel Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -4960,8 +4960,8 @@
           {
             "category": "OTHER",
             "document_hash": "",
-            "effective_date": "2026-11-20",
-            "event_date": "2026-11-20",
+            "effective_date": "2026-11-26",
+            "event_date": "2026-11-26",
             "event_id": "EVT_TATASTEEL_SECURITY_MASTER_NOTE",
             "extraction_status": "EXTRACTED",
             "headline": "TATASTEEL: NSE symbolchange: Tata Steel Limited renamed TISCO->TATASTEEL on 2005-10-17",
@@ -5039,13 +5039,13 @@
       "symbol": "TATASTEEL"
     },
     "TCS": {
-      "as_of_date": "2026-11-20",
+      "as_of_date": "2026-11-26",
       "citations": [
         {
-          "claim_text": "TCS exhibits authentic RS Percentile of 12.9 on 2026-11-20.",
+          "claim_text": "TCS exhibits authentic RS Percentile of 12.9 on 2026-11-26.",
           "confidence_score": 0.98,
           "data_quality": "AUTHENTIC_UNADJUSTED_CASH",
-          "evidence_id": "4d9e70e57e86f15e942d34655d23435e9a3efe719a4ac7fc9b5220bc81f4d357",
+          "evidence_id": "0a2d962e3f176a04defabd7fba2292a27dc4b084ef08fe51b71b0d2bbc2aa6db",
           "metric_name": "rs_percentile",
           "metric_value": 12.9
         }
@@ -5059,10 +5059,10 @@
       "executive_summary": "Tata Consultancy Services Limited (TCS) is classified in INFORMATION TECHNOLOGY -> IT Services & Consulting. The stock exhibits an authentic RS Percentile of 12.9 (CONSOLIDATION). Note: Phase 0.9/0.9.1 fundamental financial and ownership stores are QUARANTINED_SYNTHETIC and excluded from authentic scoring.",
       "financial_profile": {
         "accounting_standard": "IND_AS_COMMERCIAL",
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Tata Consultancy Services Limited",
         "data_quality_status": "QUARANTINED",
-        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for TCS as of 2026-11-20; zero values fabricated.",
+        "disclaimer": "Status: QUARANTINED. Legacy F-01 synthetic financials are strictly quarantined. Parsed Ind-AS financial line items are unavailable for TCS as of 2026-11-26; zero values fabricated.",
         "facts": [],
         "filing_date": null,
         "filing_metadata": [],
@@ -5075,7 +5075,7 @@
           "quarantine_id": "F-01-QUARTERLY_FINANCIALS",
           "quarantined_dataset_id": "quarterly_financials_ind_as",
           "reason": "Phase 0.9 synthetic Ind-AS financial overlays were generated algorithmically and have not been validated against authentic XBRL/NSE source filings.  Dataset remains QUARANTINED until an authenticated vendor feed is ingested.",
-          "requested_as_of_date": "2026-11-20"
+          "requested_as_of_date": "2026-11-26"
         },
         "quarantined_synthetic_blocked": true,
         "reporting_basis": "CONSOLIDATED",
@@ -5124,7 +5124,7 @@
         "Broad market liquidity contraction"
       ],
       "ownership_and_events": {
-        "as_of_date": "2026-11-20",
+        "as_of_date": "2026-11-26",
         "company_name": "Tata Consultancy Services Limited",
         "data_quality_status": "VERIFIED_GENUINE_NSE_SUMMARY",
         "events": [
@@ -5547,9 +5547,9 @@
       "symbol": "TCS"
     }
   },
-  "generated_at": "2026-11-21T20:43:18.515251+05:30",
+  "generated_at": "2026-11-26T20:00:14.631968+05:30",
   "health": {
-    "as_of_date": "2026-11-20",
+    "as_of_date": "2026-11-26",
     "breadth": {
       "as_of_date": "2026-11-20",
       "breadth_thrust_detected": false,
@@ -5775,14 +5775,14 @@
     "confidence_score": 0.8,
     "institutional_flow": {
       "age_calendar_days": 0,
-      "dii_net_crores_1d": -4859.8,
+      "dii_net_crores_1d": 5630.72,
       "dii_streak_days": 0,
-      "disclosure": "Verified NSE/BSE institutional cash market flow as of 2026-11-20.",
-      "fii_net_crores_1d": 10308.42,
+      "disclosure": "Verified NSE/BSE institutional cash market flow as of 2026-11-26.",
+      "fii_net_crores_1d": 5843.33,
       "fii_streak_days": 0,
       "flow_regime": "FII_LEAD_BUYING",
-      "institutional_net_balance_crores": 5448.62,
-      "observation_date": "2026-11-20",
+      "institutional_net_balance_crores": 11474.05,
+      "observation_date": "2026-11-26",
       "source_provenance": "NSE/BSE Daily Institutional Cash Segment",
       "staleness_status": "CURRENT"
     },
@@ -5797,30 +5797,30 @@
     },
     "macro_regime": "MILD_BULL_ACCELERATION",
     "nifty_50": {
-      "change_1d_pct": 1.12,
-      "close": 25800.6,
-      "distance_from_sma200_pct": 7.54,
-      "distance_from_sma50_pct": 10.22,
-      "return_20d_pct": 10.92,
-      "return_60d_pct": 4.77,
-      "sma_200": 23990.85175,
-      "sma_50": 23408.216,
+      "change_1d_pct": 0.25,
+      "close": 25884.5,
+      "distance_from_sma200_pct": 7.85,
+      "distance_from_sma50_pct": 9.46,
+      "return_20d_pct": 14.03,
+      "return_60d_pct": 7.07,
+      "sma_200": 24000.214500000002,
+      "sma_50": 23647.754,
       "trend_status": "RECOVERING_UPTREND",
-      "volatility_20d_annualized": 0.86
+      "volatility_20d_annualized": 1.01
     },
     "status": "SUCCESS",
     "volatility": {
       "age_calendar_days": 0,
       "caveat": "Historical VIX from NSE official daily snapshot",
-      "change_1d_pct": 7.51,
-      "close": 17.32,
-      "observation_date": "2026-11-20",
-      "percentile_60d": 93.3,
+      "change_1d_pct": -4.73,
+      "close": 16.84,
+      "observation_date": "2026-11-26",
+      "percentile_60d": 85.0,
       "regime": "NORMAL_VOLATILITY_ORDERLY"
     }
   },
   "institutional": {
-    "as_of_date": "2026-11-20",
+    "as_of_date": "2026-11-26",
     "caveat_disclosure": {
       "etf_exclusion": "Debt instruments, index-linked ETFs, and mutual fund units are strictly excluded from equity accumulation tables.",
       "fii_staleness": "FII/DII net flows older than 1 calendar day are quarantined and reported as INSUFFICIENT CURRENT EVIDENCE.",
@@ -5829,18 +5829,18 @@
     },
     "composite_institutional_score": {
       "components": {
-        "fii_cash_zscore_60d": 3.5,
-        "fii_fut_net_zscore_60d": 1.9,
-        "fii_fut_net_zscore_60d_raw": 1.897,
-        "fii_lsr_deviation": -0.79,
-        "fii_lsr_prop": 0.3414
+        "fii_cash_zscore_60d": 2.34,
+        "fii_fut_net_zscore_60d": 1.52,
+        "fii_fut_net_zscore_60d_raw": 1.5204,
+        "fii_lsr_deviation": -1.35,
+        "fii_lsr_prop": 0.2299
       },
-      "composite_score": 1.79,
+      "composite_score": 1.09,
       "governance_classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "institutional_regime": "AGGRESSIVE_INSTITUTIONAL_LONG",
+      "institutional_regime": "MODERATE_ACCUMULATION",
       "is_production_gated": true,
       "model_warning": "Heuristic composite score. Strictly prohibited from live trading signals or portfolio allocation.",
-      "observation_date": "2026-11-20",
+      "observation_date": "2026-11-26",
       "status": "SUCCESS",
       "weights": {
         "cash": 0.35,
@@ -5850,56 +5850,98 @@
     },
     "derivatives_positioning": {
       "availability_basis": "HISTORICAL_POLICY_ESTIMATE",
-      "available_at": "2026-11-20T19:30:00+05:30",
-      "client_future_index_long": 155681,
-      "client_future_index_short": 114419,
-      "client_long_short_ratio": 0.5764,
-      "dii_future_index_long": 52405,
-      "dii_future_index_short": 35254,
-      "fii_fut_percentile_252d": 97.6,
-      "fii_future_index_long": 75864,
-      "fii_future_index_short": 146318,
-      "fii_long_short_ratio": 0.3414,
+      "available_at": "2026-11-26T19:30:00+05:30",
+      "client_future_index_long": 150618,
+      "client_future_index_short": 77370,
+      "client_long_short_ratio": 0.6606,
+      "dii_future_index_long": 54517,
+      "dii_future_index_short": 45968,
+      "fii_fut_percentile_252d": 95.2,
+      "fii_future_index_long": 37660,
+      "fii_future_index_short": 126129,
+      "fii_long_short_ratio": 0.2299,
       "fii_lsr_bracket": "BEARISH_DOMINANCE",
-      "fii_net_fut_zscore_252d": 2.1657,
-      "fii_net_fut_zscore_252d_raw": 2.1657,
+      "fii_net_fut_zscore_252d": 1.8169,
+      "fii_net_fut_zscore_252d_raw": 1.8169,
       "fii_net_fut_zscore_252d_variance_flag": null,
-      "fii_net_fut_zscore_252d_winsorized": 2.1657,
-      "fii_net_fut_zscore_60d": 1.897,
-      "fii_net_fut_zscore_60d_raw": 1.897,
+      "fii_net_fut_zscore_252d_winsorized": 1.8169,
+      "fii_net_fut_zscore_60d": 1.5204,
+      "fii_net_fut_zscore_60d_raw": 1.5204,
       "fii_net_fut_zscore_60d_variance_flag": null,
-      "fii_net_fut_zscore_60d_winsorized": 1.897,
-      "fii_net_future_index": -70454,
-      "fii_oi_share": 0.3297,
-      "historical_observations_available": 252,
+      "fii_net_fut_zscore_60d_winsorized": 1.5204,
+      "fii_net_future_index": -88469,
+      "fii_oi_share": 0.2943,
+      "historical_observations_available": 255,
       "is_stale": false,
-      "observation_date": "2026-11-20",
+      "observation_date": "2026-11-26",
       "positioning_bias": "BEARISH_DOMINANCE",
-      "pro_future_index_long": 53026,
-      "pro_future_index_short": 40985,
-      "provenance_hash": "ce6abfbc3541416eed34a777d37c6b6a791b66185c18f47a9f92fb362c439ee7",
-      "publication_timestamp": "2026-11-20T19:00:00+05:30",
+      "pro_future_index_long": 35510,
+      "pro_future_index_short": 28838,
+      "provenance_hash": "85f6afa0d1f55ab4981a6fbcd187f1e88520345b8539c8153ec2ab87354e2ac4",
+      "publication_timestamp": "2026-11-26T19:00:00+05:30",
       "staleness_reason": null,
       "staleness_status": "CURRENT",
       "status": "SUCCESS",
-      "total_index_oi": 336976
+      "total_index_oi": 278305
     },
-    "excluded_non_equity_count": 363,
+    "excluded_non_equity_count": 374,
     "fii_dii_cash_flows": {
       "age_calendar_days": 0,
-      "data_availability_timestamp": "2026-11-20T19:00:00IST",
-      "dii_net_crores": -4859.8,
-      "disclosure": "Verified NSE/BSE institutional cash market flow as of 2026-11-20.",
-      "fii_net_crores": 10308.42,
+      "data_availability_timestamp": "2026-11-26T19:00:00IST",
+      "dii_net_crores": 5630.72,
+      "disclosure": "Verified NSE/BSE institutional cash market flow as of 2026-11-26.",
+      "fii_net_crores": 5843.33,
       "flow_bias": "INSTITUTIONAL_INFLOW",
       "flow_status": "CURRENT_OBSERVATION",
-      "last_valid_observation": "2026-11-20",
-      "net_flow_crores": 5448.62,
-      "observation_date": "2026-11-20",
-      "publication_date": "2026-11-20",
+      "last_valid_observation": "2026-11-26",
+      "net_flow_crores": 11474.05,
+      "observation_date": "2026-11-26",
+      "publication_date": "2026-11-26",
       "staleness_status": "CURRENT"
     },
     "four_quadrant_regimes": [
+      {
+        "date": "2026-11-26",
+        "fii_action": "FII_NEUTRAL_REBALANCING",
+        "fii_delta_long": -1040,
+        "fii_delta_short": 2199,
+        "nifty_close": 25884.5,
+        "oi_change": 8058,
+        "oi_change_pct": 2.98,
+        "price_change": 65.25,
+        "price_change_pct": 0.25,
+        "quadrant": "Q1_FRESH_LONG_BUILDUP",
+        "quadrant_label": "Fresh Long Buildup (Aggressive Bullish Inflow)",
+        "total_index_oi": 278305
+      },
+      {
+        "date": "2026-11-25",
+        "fii_action": "FII_LONG_ACCUMULATION",
+        "fii_delta_long": 8051,
+        "fii_delta_short": 2332,
+        "nifty_close": 25819.25,
+        "oi_change": 5331,
+        "oi_change_pct": 2.01,
+        "price_change": 469.6,
+        "price_change_pct": 1.85,
+        "quadrant": "Q1_FRESH_LONG_BUILDUP",
+        "quadrant_label": "Fresh Long Buildup (Aggressive Bullish Inflow)",
+        "total_index_oi": 270247
+      },
+      {
+        "date": "2026-11-23",
+        "fii_action": "FII_LONG_LIQUIDATION",
+        "fii_delta_long": -45215,
+        "fii_delta_short": -24720,
+        "nifty_close": 25349.65,
+        "oi_change": -72060,
+        "oi_change_pct": -21.38,
+        "price_change": -450.95,
+        "price_change_pct": -1.75,
+        "quadrant": "Q3_LONG_UNWINDING",
+        "quadrant_label": "Long Unwinding (Liquidation / Correction)",
+        "total_index_oi": 264916
+      },
       {
         "date": "2026-11-20",
         "fii_action": "FII_NEUTRAL_REBALANCING",
@@ -5927,1065 +5969,1023 @@
         "quadrant": "Q1_FRESH_LONG_BUILDUP",
         "quadrant_label": "Fresh Long Buildup (Aggressive Bullish Inflow)",
         "total_index_oi": 328933
-      },
-      {
-        "date": "2026-11-18",
-        "fii_action": "FII_LONG_LIQUIDATION",
-        "fii_delta_long": -226,
-        "fii_delta_short": 5321,
-        "nifty_close": 25227.95,
-        "oi_change": 3970,
-        "oi_change_pct": 1.25,
-        "price_change": -159.45,
-        "price_change_pct": -0.63,
-        "quadrant": "Q4_SHORT_BUILDUP",
-        "quadrant_label": "Short Buildup (Aggressive Bearish Outflow)",
-        "total_index_oi": 322199
-      },
-      {
-        "date": "2026-11-17",
-        "fii_action": "FII_NEUTRAL_REBALANCING",
-        "fii_delta_long": 4529,
-        "fii_delta_short": 12965,
-        "nifty_close": 25387.4,
-        "oi_change": 7753,
-        "oi_change_pct": 2.5,
-        "price_change": 96.3,
-        "price_change_pct": 0.38,
-        "quadrant": "Q1_FRESH_LONG_BUILDUP",
-        "quadrant_label": "Fresh Long Buildup (Aggressive Bullish Inflow)",
-        "total_index_oi": 318229
-      },
-      {
-        "date": "2026-11-16",
-        "fii_action": "FII_SHORT_COVERING",
-        "fii_delta_long": -1507,
-        "fii_delta_short": -740,
-        "nifty_close": 25291.1,
-        "oi_change": -4479,
-        "oi_change_pct": -1.42,
-        "price_change": 146.8,
-        "price_change_pct": 0.58,
-        "quadrant": "Q2_SHORT_COVERING",
-        "quadrant_label": "Short Covering (Squeeze Rally / OI Contraction)",
-        "total_index_oi": 310476
       }
     ],
     "proxy_distribution": {
-      "DISTRIBUTION_PRESSURE_PROXY": 116,
-      "HIGH_DELIVERY_ACCUMULATION_PROXY": 159,
-      "INSTITUTIONAL_ABSORPTION_PROXY": 19,
+      "DISTRIBUTION_PRESSURE_PROXY": 80,
+      "HIGH_DELIVERY_ACCUMULATION_PROXY": 155,
+      "INSTITUTIONAL_ABSORPTION_PROXY": 11,
       "INTRADAY_CHURN_PROXY": 30,
-      "NEUTRAL_NORMAL": 2022,
-      "STEALTH_DISTRIBUTION_PROXY": 53
+      "NEUTRAL_NORMAL": 2088,
+      "STEALTH_DISTRIBUTION_PROXY": 46
     },
-    "raw_observed_securities": 2947,
+    "raw_observed_securities": 2960,
     "series_filter_applied": "EQ",
     "status": "SUCCESS",
     "top_delivery_records": [
       {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 275.6,
-        "deliv_pct": 96.1,
-        "deliv_qty": 103812,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 9.76,
+        "canonical_industry": "Consumer Electronics & Home Appliances",
+        "canonical_sector": "CONSUMER DURABLES",
+        "close": 1758.1,
+        "deliv_pct": 82.9,
+        "deliv_qty": 13946657,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 32.79,
         "is_be_series": false,
-        "price_return_1d_pct": 1.14,
+        "price_return_1d_pct": -3.32,
         "series": "EQ",
-        "symbol": "HEALTHX",
-        "traded_qty": 108047,
-        "turnover_lacs": 298.67,
-        "volume_multiple_20": 8.38
-      },
-      {
-        "canonical_industry": "Packaged Foods, Beverages & Confectionery",
-        "canonical_sector": "FMCG",
-        "close": 237.29,
-        "deliv_pct": 93.8,
-        "deliv_qty": 44318,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 9.13,
-        "is_be_series": false,
-        "price_return_1d_pct": 1.7,
-        "series": "EQ",
-        "symbol": "EIFFL",
-        "traded_qty": 47225,
-        "turnover_lacs": 111.73,
-        "volume_multiple_20": 8.83
-      },
-      {
-        "canonical_industry": "Hospitals, Clinics & Healthcare Services",
-        "canonical_sector": "HEALTHCARE & PHARMA",
-        "close": 317.4,
-        "deliv_pct": 3.5,
-        "deliv_qty": 656558,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 8.47,
-        "is_be_series": false,
-        "price_return_1d_pct": 12.87,
-        "series": "EQ",
-        "symbol": "JLHL",
-        "traded_qty": 18711481,
-        "turnover_lacs": 59473.22,
-        "volume_multiple_20": 18.27
-      },
-      {
-        "canonical_industry": "Film Exhibition, Theatres & Production",
-        "canonical_sector": "MEDIA & ENTERTAINMENT",
-        "close": 80.05,
-        "deliv_pct": 98.8,
-        "deliv_qty": 487637,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 8.28,
-        "is_be_series": false,
-        "price_return_1d_pct": -1.05,
-        "series": "EQ",
-        "symbol": "ENIL",
-        "traded_qty": 493723,
-        "turnover_lacs": 394.57,
-        "volume_multiple_20": 7.88
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 43.91,
-        "deliv_pct": 66.2,
-        "deliv_qty": 93084,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 8.25,
-        "is_be_series": false,
-        "price_return_1d_pct": -0.45,
-        "series": "EQ",
-        "symbol": "WEWIN",
-        "traded_qty": 140649,
-        "turnover_lacs": 63.72,
-        "volume_multiple_20": 6.69
-      },
-      {
-        "canonical_industry": "Civil Construction & EPC",
-        "canonical_sector": "CONSTRUCTION & INFRASTRUCTURE",
-        "close": 19.71,
-        "deliv_pct": 98.7,
-        "deliv_qty": 412029,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 8.17,
-        "is_be_series": false,
-        "price_return_1d_pct": -1.89,
-        "series": "EQ",
-        "symbol": "MBLINFRA",
-        "traded_qty": 417629,
-        "turnover_lacs": 82.55,
-        "volume_multiple_20": 7.0
+        "symbol": "LGEINDIA",
+        "traded_qty": 16824222,
+        "turnover_lacs": 297014.64,
+        "volume_multiple_20": 22.5
       },
       {
         "canonical_industry": "Logistics, Freight Forwarding & Couriers",
         "canonical_sector": "SERVICES & LOGISTICS",
-        "close": 159.34,
-        "deliv_pct": 90.4,
-        "deliv_qty": 82825,
+        "close": 260.95,
+        "deliv_pct": 97.8,
+        "deliv_qty": 304689,
         "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 7.9,
+        "dvm_20": 24.81,
         "is_be_series": false,
-        "price_return_1d_pct": -2.28,
+        "price_return_1d_pct": 0.31,
         "series": "EQ",
-        "symbol": "AVG",
-        "traded_qty": 91607,
-        "turnover_lacs": 146.64,
-        "volume_multiple_20": 7.27
-      },
-      {
-        "canonical_industry": "Film Exhibition, Theatres & Production",
-        "canonical_sector": "MEDIA & ENTERTAINMENT",
-        "close": 401.6,
-        "deliv_pct": 22.3,
-        "deliv_qty": 92129,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 7.69,
-        "is_be_series": false,
-        "price_return_1d_pct": 6.16,
-        "series": "EQ",
-        "symbol": "TIPSFILMS",
-        "traded_qty": 413162,
-        "turnover_lacs": 1735.08,
-        "volume_multiple_20": 12.73
+        "symbol": "RITCO",
+        "traded_qty": 311382,
+        "turnover_lacs": 815.12,
+        "volume_multiple_20": 14.95
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 245.02,
-        "deliv_pct": 39.2,
-        "deliv_qty": 484782,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 7.51,
-        "is_be_series": false,
-        "price_return_1d_pct": -0.71,
-        "series": "EQ",
-        "symbol": "KALPATARU",
-        "traded_qty": 1236604,
-        "turnover_lacs": 3162.54,
-        "volume_multiple_20": 9.85
-      },
-      {
-        "canonical_industry": "Cement & Concrete Products",
-        "canonical_sector": "CONSTRUCTION MATERIALS",
-        "close": 358.5,
-        "deliv_pct": 8.5,
-        "deliv_qty": 839479,
+        "close": 20.53,
+        "deliv_pct": 48.0,
+        "deliv_qty": 155831,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 7.32,
+        "dvm_20": 23.06,
         "is_be_series": false,
-        "price_return_1d_pct": 2.96,
+        "price_return_1d_pct": 19.78,
         "series": "EQ",
-        "symbol": "NUVOCO",
-        "traded_qty": 9835142,
-        "turnover_lacs": 35942.36,
-        "volume_multiple_20": 14.75
+        "symbol": "BALKRISHNA",
+        "traded_qty": 324939,
+        "turnover_lacs": 63.87,
+        "volume_multiple_20": 27.47
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 179.86,
-        "deliv_pct": 80.3,
-        "deliv_qty": 9941,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 7.11,
-        "is_be_series": false,
-        "price_return_1d_pct": -3.79,
-        "series": "EQ",
-        "symbol": "INDIANCARD",
-        "traded_qty": 12383,
-        "turnover_lacs": 22.42,
-        "volume_multiple_20": 4.51
-      },
-      {
-        "canonical_industry": "Hotels, Resorts & Restaurants",
-        "canonical_sector": "CONSUMER SERVICES",
-        "close": 314.05,
-        "deliv_pct": 39.9,
-        "deliv_qty": 30101,
+        "close": 8.34,
+        "deliv_pct": 62.6,
+        "deliv_qty": 796799,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 6.66,
+        "dvm_20": 15.62,
         "is_be_series": false,
-        "price_return_1d_pct": 1.8,
+        "price_return_1d_pct": 1.09,
         "series": "EQ",
-        "symbol": "ASIANHOTNR",
-        "traded_qty": 75503,
-        "turnover_lacs": 240.58,
-        "volume_multiple_20": 4.69
-      },
-      {
-        "canonical_industry": "Oil & Gas Exploration & Production",
-        "canonical_sector": "ENERGY & POWER",
-        "close": 1149.3,
-        "deliv_pct": 87.7,
-        "deliv_qty": 224511,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 6.35,
-        "is_be_series": false,
-        "price_return_1d_pct": -0.07,
-        "series": "EQ",
-        "symbol": "GULFOILLUB",
-        "traded_qty": 256071,
-        "turnover_lacs": 2945.27,
-        "volume_multiple_20": 4.34
+        "symbol": "AKG",
+        "traded_qty": 1273177,
+        "turnover_lacs": 110.73,
+        "volume_multiple_20": 19.11
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 516.7,
-        "deliv_pct": 2.7,
-        "deliv_qty": 143751,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 6.29,
-        "is_be_series": false,
-        "price_return_1d_pct": 20.0,
-        "series": "EQ",
-        "symbol": "OAL",
-        "traded_qty": 5266433,
-        "turnover_lacs": 26049.11,
-        "volume_multiple_20": 17.64
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 36.2,
-        "deliv_pct": 21.8,
-        "deliv_qty": 263214,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 6.07,
-        "is_be_series": false,
-        "price_return_1d_pct": 10.37,
-        "series": "EQ",
-        "symbol": "VERTOZ",
-        "traded_qty": 1206564,
-        "turnover_lacs": 450.08,
-        "volume_multiple_20": 11.4
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 40.1,
-        "deliv_pct": 97.2,
-        "deliv_qty": 24918,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 5.74,
-        "is_be_series": false,
-        "price_return_1d_pct": -2.43,
-        "series": "EQ",
-        "symbol": "SUMEDHA",
-        "traded_qty": 25625,
-        "turnover_lacs": 10.29,
-        "volume_multiple_20": 5.2
-      },
-      {
-        "canonical_industry": "Tyres & Rubber Products",
-        "canonical_sector": "AUTOMOBILE & AUTO COMPONENTS",
-        "close": 417.85,
-        "deliv_pct": 83.6,
-        "deliv_qty": 2329396,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 5.31,
-        "is_be_series": false,
-        "price_return_1d_pct": -0.37,
-        "series": "EQ",
-        "symbol": "APOLLOTYRE",
-        "traded_qty": 2785425,
-        "turnover_lacs": 11675.64,
-        "volume_multiple_20": 3.14
-      },
-      {
-        "canonical_industry": "Cement & Concrete Products",
-        "canonical_sector": "CONSTRUCTION MATERIALS",
-        "close": 25475.0,
-        "deliv_pct": 74.9,
-        "deliv_qty": 65684,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 5.08,
-        "is_be_series": false,
-        "price_return_1d_pct": 1.43,
-        "series": "EQ",
-        "symbol": "SHREECEM",
-        "traded_qty": 87715,
-        "turnover_lacs": 22223.86,
-        "volume_multiple_20": 3.76
-      },
-      {
-        "canonical_industry": "Hotels, Resorts & Restaurants",
-        "canonical_sector": "CONSUMER SERVICES",
-        "close": 334.15,
-        "deliv_pct": 16.2,
-        "deliv_qty": 825809,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 5.01,
-        "is_be_series": false,
-        "price_return_1d_pct": 7.79,
-        "series": "EQ",
-        "symbol": "EIHOTEL",
-        "traded_qty": 5105769,
-        "turnover_lacs": 16896.18,
-        "volume_multiple_20": 9.96
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 2294.9,
-        "deliv_pct": 28.8,
-        "deliv_qty": 1735,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 5.0,
-        "is_be_series": false,
-        "price_return_1d_pct": 12.1,
-        "series": "EQ",
-        "symbol": "WELINV",
-        "traded_qty": 6025,
-        "turnover_lacs": 139.72,
-        "volume_multiple_20": 7.61
-      },
-      {
-        "canonical_industry": "Iron & Steel Products",
-        "canonical_sector": "METALS & MINING",
-        "close": 3.22,
-        "deliv_pct": 51.9,
-        "deliv_qty": 462814,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.98,
-        "is_be_series": false,
-        "price_return_1d_pct": -9.55,
-        "series": "EQ",
-        "symbol": "PRAKASHSTL",
-        "traded_qty": 891352,
-        "turnover_lacs": 28.31,
-        "volume_multiple_20": 6.0
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 39.17,
-        "deliv_pct": 96.2,
-        "deliv_qty": 7989,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.89,
-        "is_be_series": false,
-        "price_return_1d_pct": 2.06,
-        "series": "EQ",
-        "symbol": "ARTNIRMAN",
-        "traded_qty": 8305,
-        "turnover_lacs": 3.33,
-        "volume_multiple_20": 3.25
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 139.25,
-        "deliv_pct": 43.5,
-        "deliv_qty": 525243,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.87,
-        "is_be_series": false,
-        "price_return_1d_pct": 3.42,
-        "series": "EQ",
-        "symbol": "SULA",
-        "traded_qty": 1207476,
-        "turnover_lacs": 1670.34,
-        "volume_multiple_20": 4.83
-      },
-      {
-        "canonical_industry": "Specialty & Fine Chemicals",
-        "canonical_sector": "CHEMICALS & MATERIALS",
-        "close": 511.35,
-        "deliv_pct": 29.6,
-        "deliv_qty": 276461,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 4.8,
-        "is_be_series": false,
-        "price_return_1d_pct": -7.6,
-        "series": "EQ",
-        "symbol": "VISHNU",
-        "traded_qty": 934008,
-        "turnover_lacs": 4814.04,
-        "volume_multiple_20": 7.09
-      },
-      {
-        "canonical_industry": "Edible Oils & Agricultural Commodities",
-        "canonical_sector": "FMCG",
-        "close": 33.91,
-        "deliv_pct": 6.2,
-        "deliv_qty": 6995822,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.64,
-        "is_be_series": false,
-        "price_return_1d_pct": 15.58,
-        "series": "EQ",
-        "symbol": "HMAAGRO",
-        "traded_qty": 112970399,
-        "turnover_lacs": 37329.27,
-        "volume_multiple_20": 13.3
-      },
-      {
-        "canonical_industry": "Packaged Foods, Beverages & Confectionery",
-        "canonical_sector": "FMCG",
-        "close": 305.2,
-        "deliv_pct": 98.9,
-        "deliv_qty": 42879,
-        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
-        "dvm_20": 4.63,
-        "is_be_series": false,
-        "price_return_1d_pct": -0.47,
-        "series": "EQ",
-        "symbol": "VIDHIING",
-        "traded_qty": 43365,
-        "turnover_lacs": 132.81,
-        "volume_multiple_20": 2.42
-      },
-      {
-        "canonical_industry": "Capital Markets, Exchanges & Broking",
-        "canonical_sector": "FINANCIALS",
-        "close": 80.72,
-        "deliv_pct": 3.7,
-        "deliv_qty": 3156862,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.61,
-        "is_be_series": false,
-        "price_return_1d_pct": 9.6,
-        "series": "EQ",
-        "symbol": "UGROCAP",
-        "traded_qty": 84307107,
-        "turnover_lacs": 69085.2,
-        "volume_multiple_20": 15.63
-      },
-      {
-        "canonical_industry": "Non-Banking Financial Companies (NBFC)",
-        "canonical_sector": "FINANCIALS",
-        "close": 416.9,
-        "deliv_pct": 67.4,
-        "deliv_qty": 978916,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 4.41,
-        "is_be_series": false,
-        "price_return_1d_pct": 0.47,
-        "series": "EQ",
-        "symbol": "AADHARHFC",
-        "traded_qty": 1453079,
-        "turnover_lacs": 6047.57,
-        "volume_multiple_20": 4.2
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 616.2,
+        "close": 245.61,
         "deliv_pct": 87.0,
-        "deliv_qty": 16728,
+        "deliv_qty": 722992,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.4,
+        "dvm_20": 14.79,
         "is_be_series": false,
-        "price_return_1d_pct": 2.35,
+        "price_return_1d_pct": 1.61,
         "series": "EQ",
-        "symbol": "STEL",
-        "traded_qty": 19237,
-        "turnover_lacs": 118.21,
-        "volume_multiple_20": 3.06
-      },
-      {
-        "canonical_industry": "Specialty & Fine Chemicals",
-        "canonical_sector": "CHEMICALS & MATERIALS",
-        "close": 2747.6,
-        "deliv_pct": 79.9,
-        "deliv_qty": 11588,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.34,
-        "is_be_series": false,
-        "price_return_1d_pct": -1.06,
-        "series": "EQ",
-        "symbol": "NGLFINE",
-        "traded_qty": 14506,
-        "turnover_lacs": 394.94,
-        "volume_multiple_20": 2.76
-      },
-      {
-        "canonical_industry": "Textiles, Spinning & Fabrics",
-        "canonical_sector": "TEXTILES & APPAREL",
-        "close": 7.18,
-        "deliv_pct": 62.0,
-        "deliv_qty": 3626157,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 4.31,
-        "is_be_series": false,
-        "price_return_1d_pct": -0.28,
-        "series": "EQ",
-        "symbol": "AXITA",
-        "traded_qty": 5850323,
-        "turnover_lacs": 421.67,
-        "volume_multiple_20": 2.42
+        "symbol": "FLAIR",
+        "traded_qty": 831028,
+        "turnover_lacs": 2035.62,
+        "volume_multiple_20": 8.61
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 962.5,
-        "deliv_pct": 94.8,
-        "deliv_qty": 45890,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.27,
-        "is_be_series": false,
-        "price_return_1d_pct": -4.59,
-        "series": "EQ",
-        "symbol": "BIL",
-        "traded_qty": 48380,
-        "turnover_lacs": 471.43,
-        "volume_multiple_20": 2.99
-      },
-      {
-        "canonical_industry": "IT Services & Consulting",
-        "canonical_sector": "INFORMATION TECHNOLOGY",
-        "close": 727.9,
-        "deliv_pct": 20.7,
-        "deliv_qty": 1270518,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.25,
-        "is_be_series": false,
-        "price_return_1d_pct": 3.43,
-        "series": "EQ",
-        "symbol": "TATATECH",
-        "traded_qty": 6148174,
-        "turnover_lacs": 44594.38,
-        "volume_multiple_20": 5.35
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 1354.2,
-        "deliv_pct": 91.4,
-        "deliv_qty": 1271,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 4.18,
-        "is_be_series": false,
-        "price_return_1d_pct": -1.76,
-        "series": "EQ",
-        "symbol": "VOITHPAPR",
-        "traded_qty": 1390,
-        "turnover_lacs": 18.85,
-        "volume_multiple_20": 3.87
-      },
-      {
-        "canonical_industry": "IT Services & Consulting",
-        "canonical_sector": "INFORMATION TECHNOLOGY",
-        "close": 3593.1,
-        "deliv_pct": 80.8,
-        "deliv_qty": 989,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.16,
-        "is_be_series": false,
-        "price_return_1d_pct": -4.6,
-        "series": "EQ",
-        "symbol": "TECHNVISN",
-        "traded_qty": 1224,
-        "turnover_lacs": 44.21,
-        "volume_multiple_20": 3.89
-      },
-      {
-        "canonical_industry": "Hospitals, Clinics & Healthcare Services",
-        "canonical_sector": "HEALTHCARE & PHARMA",
-        "close": 1110.15,
-        "deliv_pct": 22.8,
-        "deliv_qty": 77679,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.1,
-        "is_be_series": false,
-        "price_return_1d_pct": 5.48,
-        "series": "EQ",
-        "symbol": "TTKHLTCARE",
-        "traded_qty": 340677,
-        "turnover_lacs": 3769.89,
-        "volume_multiple_20": 3.32
-      },
-      {
-        "canonical_industry": "IT Services & Consulting",
-        "canonical_sector": "INFORMATION TECHNOLOGY",
-        "close": 210.75,
-        "deliv_pct": 51.7,
-        "deliv_qty": 22847,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.07,
-        "is_be_series": false,
-        "price_return_1d_pct": 6.45,
-        "series": "EQ",
-        "symbol": "CHEMBOND",
-        "traded_qty": 44224,
-        "turnover_lacs": 93.75,
-        "volume_multiple_20": 5.0
-      },
-      {
-        "canonical_industry": "Pharmaceutical Formulations & APIs",
-        "canonical_sector": "HEALTHCARE & PHARMA",
-        "close": 1655.4,
-        "deliv_pct": 50.0,
-        "deliv_qty": 63110,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.02,
-        "is_be_series": false,
-        "price_return_1d_pct": -6.17,
-        "series": "EQ",
-        "symbol": "BETA",
-        "traded_qty": 126295,
-        "turnover_lacs": 2098.73,
-        "volume_multiple_20": 3.54
-      },
-      {
-        "canonical_industry": "Cement & Concrete Products",
-        "canonical_sector": "CONSTRUCTION MATERIALS",
-        "close": 326.9,
-        "deliv_pct": 33.0,
-        "deliv_qty": 551384,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.01,
-        "is_be_series": false,
-        "price_return_1d_pct": 1.87,
-        "series": "EQ",
-        "symbol": "INDIACEM",
-        "traded_qty": 1672779,
-        "turnover_lacs": 5454.67,
-        "volume_multiple_20": 2.5
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 66.34,
-        "deliv_pct": 77.5,
-        "deliv_qty": 16721,
+        "close": 163.65,
+        "deliv_pct": 99.0,
+        "deliv_qty": 31257,
         "delivery_context": "NEUTRAL_NORMAL",
-        "dvm_20": 3.98,
+        "dvm_20": 14.34,
         "is_be_series": false,
-        "price_return_1d_pct": 0.81,
+        "price_return_1d_pct": 0.65,
         "series": "EQ",
-        "symbol": "SINTERCOM",
-        "traded_qty": 21569,
-        "turnover_lacs": 14.0,
-        "volume_multiple_20": 3.94
+        "symbol": "WIPL",
+        "traded_qty": 31569,
+        "turnover_lacs": 52.08,
+        "volume_multiple_20": 7.23
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 76.83,
-        "deliv_pct": 98.1,
-        "deliv_qty": 561,
+        "close": 54.83,
+        "deliv_pct": 75.1,
+        "deliv_qty": 634130,
+        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
+        "dvm_20": 12.55,
+        "is_be_series": false,
+        "price_return_1d_pct": -0.05,
+        "series": "EQ",
+        "symbol": "IRISDOREME",
+        "traded_qty": 844274,
+        "turnover_lacs": 471.12,
+        "volume_multiple_20": 8.29
+      },
+      {
+        "canonical_industry": "Logistics, Freight Forwarding & Couriers",
+        "canonical_sector": "SERVICES & LOGISTICS",
+        "close": 396.65,
+        "deliv_pct": 34.5,
+        "deliv_qty": 216375,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 10.81,
+        "is_be_series": false,
+        "price_return_1d_pct": -6.98,
+        "series": "EQ",
+        "symbol": "TCIEXP",
+        "traded_qty": 627620,
+        "turnover_lacs": 2501.14,
+        "volume_multiple_20": 10.52
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 32.64,
+        "deliv_pct": 63.5,
+        "deliv_qty": 81122,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 9.86,
+        "is_be_series": false,
+        "price_return_1d_pct": -8.39,
+        "series": "EQ",
+        "symbol": "BONLON",
+        "traded_qty": 127677,
+        "turnover_lacs": 41.79,
+        "volume_multiple_20": 9.8
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 118.97,
+        "deliv_pct": 93.9,
+        "deliv_qty": 5438,
         "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 3.98,
+        "dvm_20": 9.79,
         "is_be_series": false,
-        "price_return_1d_pct": -8.96,
+        "price_return_1d_pct": -6.75,
         "series": "EQ",
-        "symbol": "SONAL",
-        "traded_qty": 572,
-        "turnover_lacs": 0.46,
-        "volume_multiple_20": 3.61
+        "symbol": "SVGLOBAL",
+        "traded_qty": 5792,
+        "turnover_lacs": 7.04,
+        "volume_multiple_20": 7.91
       },
       {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 243.14,
-        "deliv_pct": 47.6,
-        "deliv_qty": 86699,
+        "canonical_industry": "Transportation & Freight",
+        "canonical_sector": "SERVICES & LOGISTICS",
+        "close": 750.2,
+        "deliv_pct": 55.1,
+        "deliv_qty": 438985,
         "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 3.95,
+        "dvm_20": 8.97,
         "is_be_series": false,
-        "price_return_1d_pct": -1.98,
+        "price_return_1d_pct": -3.54,
         "series": "EQ",
-        "symbol": "LIBERTSHOE",
-        "traded_qty": 182271,
-        "turnover_lacs": 436.98,
-        "volume_multiple_20": 2.56
+        "symbol": "TCI",
+        "traded_qty": 796930,
+        "turnover_lacs": 5976.59,
+        "volume_multiple_20": 9.15
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 30.57,
-        "deliv_pct": 19.7,
-        "deliv_qty": 3115353,
+        "close": 325.2,
+        "deliv_pct": 33.3,
+        "deliv_qty": 164203,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 3.95,
+        "dvm_20": 8.42,
         "is_be_series": false,
-        "price_return_1d_pct": 10.92,
+        "price_return_1d_pct": 12.25,
         "series": "EQ",
-        "symbol": "SIGACHI",
-        "traded_qty": 15797529,
-        "turnover_lacs": 4690.66,
-        "volume_multiple_20": 6.31
+        "symbol": "THOMASCOTT",
+        "traded_qty": 492816,
+        "turnover_lacs": 1570.61,
+        "volume_multiple_20": 14.67
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 16.45,
+        "deliv_pct": 99.0,
+        "deliv_qty": 52812,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 8.4,
+        "is_be_series": false,
+        "price_return_1d_pct": 9.96,
+        "series": "EQ",
+        "symbol": "ORTINGLOBE",
+        "traded_qty": 53322,
+        "turnover_lacs": 8.77,
+        "volume_multiple_20": 6.51
+      },
+      {
+        "canonical_industry": "Industrial Products & Precision Engineering",
+        "canonical_sector": "CAPITAL GOODS & INDUSTRIALS",
+        "close": 215.95,
+        "deliv_pct": 16.3,
+        "deliv_qty": 172028,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 8.36,
+        "is_be_series": false,
+        "price_return_1d_pct": 9.99,
+        "series": "EQ",
+        "symbol": "RMC",
+        "traded_qty": 1053196,
+        "turnover_lacs": 2308.9,
+        "volume_multiple_20": 25.62
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 54.15,
+        "deliv_pct": 40.7,
+        "deliv_qty": 1573795,
+        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
+        "dvm_20": 8.12,
+        "is_be_series": false,
+        "price_return_1d_pct": -3.3,
+        "series": "EQ",
+        "symbol": "BANSALWIRE",
+        "traded_qty": 3863451,
+        "turnover_lacs": 2158.47,
+        "volume_multiple_20": 9.87
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 132.91,
+        "deliv_pct": 97.8,
+        "deliv_qty": 5251,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 6.96,
+        "is_be_series": false,
+        "price_return_1d_pct": 4.45,
+        "series": "EQ",
+        "symbol": "THAKDEV",
+        "traded_qty": 5368,
+        "turnover_lacs": 6.63,
+        "volume_multiple_20": 7.02
       },
       {
         "canonical_industry": "Civil Construction & EPC",
         "canonical_sector": "CONSTRUCTION & INFRASTRUCTURE",
-        "close": 780.9,
-        "deliv_pct": 77.6,
-        "deliv_qty": 152846,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 3.95,
+        "close": 64.97,
+        "deliv_pct": 52.9,
+        "deliv_qty": 47529,
+        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
+        "dvm_20": 6.93,
         "is_be_series": false,
-        "price_return_1d_pct": 2.56,
+        "price_return_1d_pct": 0.46,
         "series": "EQ",
-        "symbol": "PSPPROJECT",
-        "traded_qty": 196907,
-        "turnover_lacs": 1508.3,
-        "volume_multiple_20": 2.03
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 30.32,
-        "deliv_pct": 64.8,
-        "deliv_qty": 10670,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 3.9,
-        "is_be_series": false,
-        "price_return_1d_pct": -4.86,
-        "series": "EQ",
-        "symbol": "GRANDOAK",
-        "traded_qty": 16469,
-        "turnover_lacs": 5.09,
-        "volume_multiple_20": 4.47
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 77.55,
-        "deliv_pct": 69.5,
-        "deliv_qty": 164927,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 3.89,
-        "is_be_series": false,
-        "price_return_1d_pct": 5.0,
-        "series": "EQ",
-        "symbol": "SPELS",
-        "traded_qty": 237149,
-        "turnover_lacs": 182.18,
-        "volume_multiple_20": 3.66
-      },
-      {
-        "canonical_industry": "Civil Construction & EPC",
-        "canonical_sector": "CONSTRUCTION & INFRASTRUCTURE",
-        "close": 402.45,
-        "deliv_pct": 4.5,
-        "deliv_qty": 234297,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 3.84,
-        "is_be_series": false,
-        "price_return_1d_pct": 4.22,
-        "series": "EQ",
-        "symbol": "DBL",
-        "traded_qty": 5229103,
-        "turnover_lacs": 20976.06,
-        "volume_multiple_20": 12.9
-      },
-      {
-        "canonical_industry": "Private Sector Banks",
-        "canonical_sector": "FINANCIALS",
-        "close": 1003.0,
-        "deliv_pct": 38.1,
-        "deliv_qty": 7298799,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 3.8,
-        "is_be_series": false,
-        "price_return_1d_pct": 8.59,
-        "series": "EQ",
-        "symbol": "INDUSINDBK",
-        "traded_qty": 19129803,
-        "turnover_lacs": 187908.6,
-        "volume_multiple_20": 4.81
+        "symbol": "BCPL",
+        "traded_qty": 89903,
+        "turnover_lacs": 59.06,
+        "volume_multiple_20": 7.16
       },
       {
         "canonical_industry": "Residential Real Estate Developers",
         "canonical_sector": "REALTY",
-        "close": 602.75,
-        "deliv_pct": 40.6,
-        "deliv_qty": 167479,
+        "close": 1832.1,
+        "deliv_pct": 41.8,
+        "deliv_qty": 2297001,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 3.8,
+        "dvm_20": 6.73,
         "is_be_series": false,
-        "price_return_1d_pct": 4.16,
+        "price_return_1d_pct": 8.72,
         "series": "EQ",
-        "symbol": "MAXESTATES",
-        "traded_qty": 412779,
-        "turnover_lacs": 2474.6,
-        "volume_multiple_20": 4.81
+        "symbol": "PRESTIGE",
+        "traded_qty": 5492726,
+        "turnover_lacs": 98449.03,
+        "volume_multiple_20": 8.54
       },
       {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 3490.0,
-        "deliv_pct": 98.5,
-        "deliv_qty": 128,
+        "canonical_industry": "Retail - Apparel & Department Stores",
+        "canonical_sector": "CONSUMER SERVICES",
+        "close": 881.05,
+        "deliv_pct": 13.2,
+        "deliv_qty": 2910153,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 3.79,
+        "dvm_20": 6.7,
         "is_be_series": false,
-        "price_return_1d_pct": 3.38,
+        "price_return_1d_pct": 6.22,
         "series": "EQ",
-        "symbol": "NEAGI",
-        "traded_qty": 130,
-        "turnover_lacs": 4.43,
-        "volume_multiple_20": 3.81
-      }
-    ],
-    "total_observed_securities": 2399,
-    "universe_qualification": "VERIFIED_EQUITIES_ONLY (Excludes ETFs, Debt, and Schemes)",
-    "unusual_delivery_spikes": [
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 275.6,
-        "deliv_pct": 96.1,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 9.76,
-        "series": "EQ",
-        "symbol": "HEALTHX"
+        "symbol": "SGMART",
+        "traded_qty": 21976875,
+        "turnover_lacs": 188229.27,
+        "volume_multiple_20": 13.83
       },
       {
-        "canonical_industry": "Packaged Foods, Beverages & Confectionery",
+        "canonical_industry": "Residential Real Estate Developers",
+        "canonical_sector": "REALTY",
+        "close": 215.04,
+        "deliv_pct": 13.2,
+        "deliv_qty": 3720195,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 6.69,
+        "is_be_series": false,
+        "price_return_1d_pct": 10.73,
+        "series": "EQ",
+        "symbol": "HUBTOWN",
+        "traded_qty": 28071791,
+        "turnover_lacs": 57615.44,
+        "volume_multiple_20": 7.37
+      },
+      {
+        "canonical_industry": "Edible Oils & Agricultural Commodities",
         "canonical_sector": "FMCG",
-        "close": 237.29,
-        "deliv_pct": 93.8,
+        "close": 180.01,
+        "deliv_pct": 3.4,
+        "deliv_qty": 1366871,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 9.13,
+        "dvm_20": 6.59,
+        "is_be_series": false,
+        "price_return_1d_pct": 13.21,
         "series": "EQ",
-        "symbol": "EIFFL"
-      },
-      {
-        "canonical_industry": "Film Exhibition, Theatres & Production",
-        "canonical_sector": "MEDIA & ENTERTAINMENT",
-        "close": 80.05,
-        "deliv_pct": 98.8,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 8.28,
-        "series": "EQ",
-        "symbol": "ENIL"
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 43.91,
-        "deliv_pct": 66.2,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 8.25,
-        "series": "EQ",
-        "symbol": "WEWIN"
-      },
-      {
-        "canonical_industry": "Civil Construction & EPC",
-        "canonical_sector": "CONSTRUCTION & INFRASTRUCTURE",
-        "close": 19.71,
-        "deliv_pct": 98.7,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 8.17,
-        "series": "EQ",
-        "symbol": "MBLINFRA"
-      },
-      {
-        "canonical_industry": "Logistics, Freight Forwarding & Couriers",
-        "canonical_sector": "SERVICES & LOGISTICS",
-        "close": 159.34,
-        "deliv_pct": 90.4,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 7.9,
-        "series": "EQ",
-        "symbol": "AVG"
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 179.86,
-        "deliv_pct": 80.3,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 7.11,
-        "series": "EQ",
-        "symbol": "INDIANCARD"
-      },
-      {
-        "canonical_industry": "Oil & Gas Exploration & Production",
-        "canonical_sector": "ENERGY & POWER",
-        "close": 1149.3,
-        "deliv_pct": 87.7,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 6.35,
-        "series": "EQ",
-        "symbol": "GULFOILLUB"
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 40.1,
-        "deliv_pct": 97.2,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 5.74,
-        "series": "EQ",
-        "symbol": "SUMEDHA"
-      },
-      {
-        "canonical_industry": "Tyres & Rubber Products",
-        "canonical_sector": "AUTOMOBILE & AUTO COMPONENTS",
-        "close": 417.85,
-        "deliv_pct": 83.6,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 5.31,
-        "series": "EQ",
-        "symbol": "APOLLOTYRE"
-      },
-      {
-        "canonical_industry": "Cement & Concrete Products",
-        "canonical_sector": "CONSTRUCTION MATERIALS",
-        "close": 25475.0,
-        "deliv_pct": 74.9,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 5.08,
-        "series": "EQ",
-        "symbol": "SHREECEM"
-      },
-      {
-        "canonical_industry": "Iron & Steel Products",
-        "canonical_sector": "METALS & MINING",
-        "close": 3.22,
-        "deliv_pct": 51.9,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.98,
-        "series": "EQ",
-        "symbol": "PRAKASHSTL"
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 39.17,
-        "deliv_pct": 96.2,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.89,
-        "series": "EQ",
-        "symbol": "ARTNIRMAN"
-      },
-      {
-        "canonical_industry": "Unclassified Industry",
-        "canonical_sector": "UNCLASSIFIED",
-        "close": 139.25,
-        "deliv_pct": 43.5,
-        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.87,
-        "series": "EQ",
-        "symbol": "SULA"
-      },
-      {
-        "canonical_industry": "Packaged Foods, Beverages & Confectionery",
-        "canonical_sector": "FMCG",
-        "close": 305.2,
-        "deliv_pct": 98.9,
-        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
-        "dvm_20": 4.63,
-        "series": "EQ",
-        "symbol": "VIDHIING"
+        "symbol": "DHAMPURSUG",
+        "traded_qty": 40824135,
+        "turnover_lacs": 73389.63,
+        "volume_multiple_20": 74.15
       },
       {
         "canonical_industry": "Non-Banking Financial Companies (NBFC)",
         "canonical_sector": "FINANCIALS",
-        "close": 416.9,
-        "deliv_pct": 67.4,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 4.41,
+        "close": 622.1,
+        "deliv_pct": 16.9,
+        "deliv_qty": 1590499,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 6.53,
+        "is_be_series": false,
+        "price_return_1d_pct": -1.29,
         "series": "EQ",
-        "symbol": "AADHARHFC"
+        "symbol": "SGFIN",
+        "traded_qty": 9434152,
+        "turnover_lacs": 57378.01,
+        "volume_multiple_20": 13.36
+      },
+      {
+        "canonical_industry": "Retail - Apparel & Department Stores",
+        "canonical_sector": "CONSUMER SERVICES",
+        "close": 193.08,
+        "deliv_pct": 88.3,
+        "deliv_qty": 35903,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 6.3,
+        "is_be_series": false,
+        "price_return_1d_pct": -1.45,
+        "series": "EQ",
+        "symbol": "BELLACASA",
+        "traded_qty": 40675,
+        "turnover_lacs": 78.73,
+        "volume_multiple_20": 5.6
+      },
+      {
+        "canonical_industry": "Logistics, Freight Forwarding & Couriers",
+        "canonical_sector": "SERVICES & LOGISTICS",
+        "close": 421.0,
+        "deliv_pct": 70.4,
+        "deliv_qty": 2638821,
+        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
+        "dvm_20": 5.94,
+        "is_be_series": false,
+        "price_return_1d_pct": -1.13,
+        "series": "EQ",
+        "symbol": "CONCOR",
+        "traded_qty": 3749707,
+        "turnover_lacs": 15906.14,
+        "volume_multiple_20": 3.47
+      },
+      {
+        "canonical_industry": "Aerospace & Defense Equipment",
+        "canonical_sector": "CAPITAL GOODS & INDUSTRIALS",
+        "close": 238.69,
+        "deliv_pct": 4.2,
+        "deliv_qty": 4187697,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.88,
+        "is_be_series": false,
+        "price_return_1d_pct": 7.3,
+        "series": "EQ",
+        "symbol": "JWL",
+        "traded_qty": 98482268,
+        "turnover_lacs": 231578.05,
+        "volume_multiple_20": 16.06
+      },
+      {
+        "canonical_industry": "Pharmaceutical Formulations & APIs",
+        "canonical_sector": "HEALTHCARE & PHARMA",
+        "close": 5019.1,
+        "deliv_pct": 70.8,
+        "deliv_qty": 1139871,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.74,
+        "is_be_series": false,
+        "price_return_1d_pct": 2.52,
+        "series": "EQ",
+        "symbol": "TORNTPHARM",
+        "traded_qty": 1610970,
+        "turnover_lacs": 80230.33,
+        "volume_multiple_20": 4.99
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 616.2,
+        "close": 160.71,
+        "deliv_pct": 52.8,
+        "deliv_qty": 12689,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.71,
+        "is_be_series": false,
+        "price_return_1d_pct": 5.56,
+        "series": "EQ",
+        "symbol": "SUPERHOUSE",
+        "traded_qty": 24035,
+        "turnover_lacs": 38.5,
+        "volume_multiple_20": 6.93
+      },
+      {
+        "canonical_industry": "Packaged Foods, Beverages & Confectionery",
+        "canonical_sector": "FMCG",
+        "close": 847.25,
+        "deliv_pct": 37.4,
+        "deliv_qty": 45745,
+        "delivery_context": "NEUTRAL_NORMAL",
+        "dvm_20": 5.64,
+        "is_be_series": false,
+        "price_return_1d_pct": -0.8,
+        "series": "EQ",
+        "symbol": "GMBREW",
+        "traded_qty": 122450,
+        "turnover_lacs": 1035.83,
+        "volume_multiple_20": 7.09
+      },
+      {
+        "canonical_industry": "IT Services & Consulting",
+        "canonical_sector": "INFORMATION TECHNOLOGY",
+        "close": 60.78,
+        "deliv_pct": 42.0,
+        "deliv_qty": 1263756,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.24,
+        "is_be_series": false,
+        "price_return_1d_pct": 1.35,
+        "series": "EQ",
+        "symbol": "DIGITIDE",
+        "traded_qty": 3010428,
+        "turnover_lacs": 1898.81,
+        "volume_multiple_20": 4.85
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 10.3,
+        "deliv_pct": 66.2,
+        "deliv_qty": 102689,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 5.2,
+        "is_be_series": false,
+        "price_return_1d_pct": -6.45,
+        "series": "EQ",
+        "symbol": "LIBAS",
+        "traded_qty": 155006,
+        "turnover_lacs": 15.99,
+        "volume_multiple_20": 5.89
+      },
+      {
+        "canonical_industry": "Engineering & Industrial Machinery",
+        "canonical_sector": "CAPITAL GOODS & INDUSTRIALS",
+        "close": 3379.6,
+        "deliv_pct": 11.2,
+        "deliv_qty": 259133,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.16,
+        "is_be_series": false,
+        "price_return_1d_pct": 16.33,
+        "series": "EQ",
+        "symbol": "SHAILY",
+        "traded_qty": 2307661,
+        "turnover_lacs": 76936.86,
+        "volume_multiple_20": 21.81
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 508.35,
+        "deliv_pct": 73.4,
+        "deliv_qty": 359995,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.06,
+        "is_be_series": false,
+        "price_return_1d_pct": 1.2,
+        "series": "EQ",
+        "symbol": "AHLUCONT",
+        "traded_qty": 490564,
+        "turnover_lacs": 2482.96,
+        "volume_multiple_20": 3.72
+      },
+      {
+        "canonical_industry": "Aerospace & Defense Equipment",
+        "canonical_sector": "CAPITAL GOODS & INDUSTRIALS",
+        "close": 1295.0,
+        "deliv_pct": 19.6,
+        "deliv_qty": 641015,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.94,
+        "is_be_series": false,
+        "price_return_1d_pct": 8.79,
+        "series": "EQ",
+        "symbol": "ACE",
+        "traded_qty": 3274944,
+        "turnover_lacs": 41456.41,
+        "volume_multiple_20": 9.98
+      },
+      {
+        "canonical_industry": "Engineering & Industrial Machinery",
+        "canonical_sector": "CAPITAL GOODS & INDUSTRIALS",
+        "close": 902.95,
+        "deliv_pct": 2.9,
+        "deliv_qty": 123166,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.92,
+        "is_be_series": false,
+        "price_return_1d_pct": 6.85,
+        "series": "EQ",
+        "symbol": "PITTIENG",
+        "traded_qty": 4284723,
+        "turnover_lacs": 39526.59,
+        "volume_multiple_20": 86.54
+      },
+      {
+        "canonical_industry": "Private Sector Banks",
+        "canonical_sector": "FINANCIALS",
+        "close": 162.82,
+        "deliv_pct": 34.2,
+        "deliv_qty": 5742974,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.88,
+        "is_be_series": false,
+        "price_return_1d_pct": 4.83,
+        "series": "EQ",
+        "symbol": "J&KBANK",
+        "traded_qty": 16809090,
+        "turnover_lacs": 27290.16,
+        "volume_multiple_20": 6.03
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 89.64,
+        "deliv_pct": 39.9,
+        "deliv_qty": 228018,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.78,
+        "is_be_series": false,
+        "price_return_1d_pct": 4.85,
+        "series": "EQ",
+        "symbol": "SPELS",
+        "traded_qty": 571470,
+        "turnover_lacs": 506.89,
+        "volume_multiple_20": 7.87
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 540.25,
+        "deliv_pct": 65.3,
+        "deliv_qty": 5985,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.59,
+        "is_be_series": false,
+        "price_return_1d_pct": 7.33,
+        "series": "EQ",
+        "symbol": "LOTUSCHO",
+        "traded_qty": 9166,
+        "turnover_lacs": 49.68,
+        "volume_multiple_20": 4.68
+      },
+      {
+        "canonical_industry": "Cement & Concrete Products",
+        "canonical_sector": "CONSTRUCTION MATERIALS",
+        "close": 34.96,
+        "deliv_pct": 68.6,
+        "deliv_qty": 27318,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 4.56,
+        "is_be_series": false,
+        "price_return_1d_pct": -1.35,
+        "series": "EQ",
+        "symbol": "BVCL",
+        "traded_qty": 39818,
+        "turnover_lacs": 13.86,
+        "volume_multiple_20": 4.32
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 107.23,
+        "deliv_pct": 74.4,
+        "deliv_qty": 18244,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.5,
+        "is_be_series": false,
+        "price_return_1d_pct": 5.41,
+        "series": "EQ",
+        "symbol": "UNIENTER",
+        "traded_qty": 24535,
+        "turnover_lacs": 25.86,
+        "volume_multiple_20": 4.7
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 94.29,
+        "deliv_pct": 72.4,
+        "deliv_qty": 1688,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.48,
+        "is_be_series": false,
+        "price_return_1d_pct": 10.0,
+        "series": "EQ",
+        "symbol": "SONAL",
+        "traded_qty": 2332,
+        "turnover_lacs": 2.17,
+        "volume_multiple_20": 5.41
+      },
+      {
+        "canonical_industry": "IT Services & Consulting",
+        "canonical_sector": "INFORMATION TECHNOLOGY",
+        "close": 4.04,
+        "deliv_pct": 58.5,
+        "deliv_qty": 9991058,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.44,
+        "is_be_series": false,
+        "price_return_1d_pct": 9.78,
+        "series": "EQ",
+        "symbol": "UNITECH",
+        "traded_qty": 17064923,
+        "turnover_lacs": 670.94,
+        "volume_multiple_20": 4.15
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 108.11,
+        "deliv_pct": 40.2,
+        "deliv_qty": 2668661,
+        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
+        "dvm_20": 4.37,
+        "is_be_series": false,
+        "price_return_1d_pct": 0.46,
+        "series": "EQ",
+        "symbol": "SHALPAINTS",
+        "traded_qty": 6632179,
+        "turnover_lacs": 7222.23,
+        "volume_multiple_20": 3.21
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 24.86,
+        "deliv_pct": 4.8,
+        "deliv_qty": 2538748,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.26,
+        "is_be_series": false,
+        "price_return_1d_pct": 6.65,
+        "series": "EQ",
+        "symbol": "FISCHER",
+        "traded_qty": 53072589,
+        "turnover_lacs": 13716.35,
+        "volume_multiple_20": 23.51
+      },
+      {
+        "canonical_industry": "IT Services & Consulting",
+        "canonical_sector": "INFORMATION TECHNOLOGY",
+        "close": 81.33,
+        "deliv_pct": 71.4,
+        "deliv_qty": 150569,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 4.25,
+        "is_be_series": false,
+        "price_return_1d_pct": -3.57,
+        "series": "EQ",
+        "symbol": "APTECHT",
+        "traded_qty": 210931,
+        "turnover_lacs": 171.84,
+        "volume_multiple_20": 3.0
+      },
+      {
+        "canonical_industry": "Non-Banking Financial Companies (NBFC)",
+        "canonical_sector": "FINANCIALS",
+        "close": 128.67,
+        "deliv_pct": 43.1,
+        "deliv_qty": 211818,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 4.23,
+        "is_be_series": false,
+        "price_return_1d_pct": -4.51,
+        "series": "EQ",
+        "symbol": "MANBA",
+        "traded_qty": 491455,
+        "turnover_lacs": 619.2,
+        "volume_multiple_20": 4.3
+      },
+      {
+        "canonical_industry": "Consumer Electronics & Home Appliances",
+        "canonical_sector": "CONSUMER DURABLES",
+        "close": 137.12,
+        "deliv_pct": 46.1,
+        "deliv_qty": 360081,
+        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
+        "dvm_20": 4.22,
+        "is_be_series": false,
+        "price_return_1d_pct": -0.56,
+        "series": "EQ",
+        "symbol": "RESPONIND",
+        "traded_qty": 780337,
+        "turnover_lacs": 1093.97,
+        "volume_multiple_20": 2.42
+      },
+      {
+        "canonical_industry": "Private Sector Banks",
+        "canonical_sector": "FINANCIALS",
+        "close": 10.84,
+        "deliv_pct": 60.2,
+        "deliv_qty": 11843363,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 4.19,
+        "is_be_series": false,
+        "price_return_1d_pct": -6.07,
+        "series": "EQ",
+        "symbol": "UTKARSHBNK",
+        "traded_qty": 19682513,
+        "turnover_lacs": 2181.32,
+        "volume_multiple_20": 3.81
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 44.1,
+        "deliv_pct": 33.2,
+        "deliv_qty": 286107,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 4.14,
+        "is_be_series": false,
+        "price_return_1d_pct": 1.17,
+        "series": "EQ",
+        "symbol": "VERTOZ",
+        "traded_qty": 861507,
+        "turnover_lacs": 394.56,
+        "volume_multiple_20": 4.65
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 52.81,
+        "deliv_pct": 42.6,
+        "deliv_qty": 114687,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 4.1,
+        "is_be_series": false,
+        "price_return_1d_pct": -2.26,
+        "series": "EQ",
+        "symbol": "VGL",
+        "traded_qty": 268953,
+        "turnover_lacs": 136.63,
+        "volume_multiple_20": 2.22
+      },
+      {
+        "canonical_industry": "Private Sector Banks",
+        "canonical_sector": "FINANCIALS",
+        "close": 3977.2,
+        "deliv_pct": 66.2,
+        "deliv_qty": 65837,
+        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
+        "dvm_20": 4.07,
+        "is_be_series": false,
+        "price_return_1d_pct": -0.39,
+        "series": "EQ",
+        "symbol": "CRISIL",
+        "traded_qty": 99388,
+        "turnover_lacs": 3951.02,
+        "volume_multiple_20": 3.33
+      }
+    ],
+    "total_observed_securities": 2410,
+    "universe_qualification": "VERIFIED_EQUITIES_ONLY (Excludes ETFs, Debt, and Schemes)",
+    "unusual_delivery_spikes": [
+      {
+        "canonical_industry": "Consumer Electronics & Home Appliances",
+        "canonical_sector": "CONSUMER DURABLES",
+        "close": 1758.1,
+        "deliv_pct": 82.9,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 32.79,
+        "series": "EQ",
+        "symbol": "LGEINDIA"
+      },
+      {
+        "canonical_industry": "Logistics, Freight Forwarding & Couriers",
+        "canonical_sector": "SERVICES & LOGISTICS",
+        "close": 260.95,
+        "deliv_pct": 97.8,
+        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
+        "dvm_20": 24.81,
+        "series": "EQ",
+        "symbol": "RITCO"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 20.53,
+        "deliv_pct": 48.0,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 23.06,
+        "series": "EQ",
+        "symbol": "BALKRISHNA"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 8.34,
+        "deliv_pct": 62.6,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 15.62,
+        "series": "EQ",
+        "symbol": "AKG"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 245.61,
         "deliv_pct": 87.0,
         "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
-        "dvm_20": 4.4,
+        "dvm_20": 14.79,
         "series": "EQ",
-        "symbol": "STEL"
-      },
-      {
-        "canonical_industry": "Specialty & Fine Chemicals",
-        "canonical_sector": "CHEMICALS & MATERIALS",
-        "close": 2747.6,
-        "deliv_pct": 79.9,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.34,
-        "series": "EQ",
-        "symbol": "NGLFINE"
-      },
-      {
-        "canonical_industry": "Textiles, Spinning & Fabrics",
-        "canonical_sector": "TEXTILES & APPAREL",
-        "close": 7.18,
-        "deliv_pct": 62.0,
-        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
-        "dvm_20": 4.31,
-        "series": "EQ",
-        "symbol": "AXITA"
+        "symbol": "FLAIR"
       },
       {
         "canonical_industry": "Unclassified Industry",
         "canonical_sector": "UNCLASSIFIED",
-        "close": 962.5,
-        "deliv_pct": 94.8,
-        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
-        "dvm_20": 4.27,
+        "close": 163.65,
+        "deliv_pct": 99.0,
+        "delivery_context": "NEUTRAL_NORMAL",
+        "dvm_20": 14.34,
         "series": "EQ",
-        "symbol": "BIL"
+        "symbol": "WIPL"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 54.83,
+        "deliv_pct": 75.1,
+        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
+        "dvm_20": 12.55,
+        "series": "EQ",
+        "symbol": "IRISDOREME"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 32.64,
+        "deliv_pct": 63.5,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 9.86,
+        "series": "EQ",
+        "symbol": "BONLON"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 118.97,
+        "deliv_pct": 93.9,
+        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
+        "dvm_20": 9.79,
+        "series": "EQ",
+        "symbol": "SVGLOBAL"
+      },
+      {
+        "canonical_industry": "Transportation & Freight",
+        "canonical_sector": "SERVICES & LOGISTICS",
+        "close": 750.2,
+        "deliv_pct": 55.1,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 8.97,
+        "series": "EQ",
+        "symbol": "TCI"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 16.45,
+        "deliv_pct": 99.0,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 8.4,
+        "series": "EQ",
+        "symbol": "ORTINGLOBE"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 54.15,
+        "deliv_pct": 40.7,
+        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
+        "dvm_20": 8.12,
+        "series": "EQ",
+        "symbol": "BANSALWIRE"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 132.91,
+        "deliv_pct": 97.8,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 6.96,
+        "series": "EQ",
+        "symbol": "THAKDEV"
+      },
+      {
+        "canonical_industry": "Civil Construction & EPC",
+        "canonical_sector": "CONSTRUCTION & INFRASTRUCTURE",
+        "close": 64.97,
+        "deliv_pct": 52.9,
+        "delivery_context": "INSTITUTIONAL_ABSORPTION_PROXY",
+        "dvm_20": 6.93,
+        "series": "EQ",
+        "symbol": "BCPL"
+      },
+      {
+        "canonical_industry": "Residential Real Estate Developers",
+        "canonical_sector": "REALTY",
+        "close": 1832.1,
+        "deliv_pct": 41.8,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 6.73,
+        "series": "EQ",
+        "symbol": "PRESTIGE"
+      },
+      {
+        "canonical_industry": "Retail - Apparel & Department Stores",
+        "canonical_sector": "CONSUMER SERVICES",
+        "close": 193.08,
+        "deliv_pct": 88.3,
+        "delivery_context": "DISTRIBUTION_PRESSURE_PROXY",
+        "dvm_20": 6.3,
+        "series": "EQ",
+        "symbol": "BELLACASA"
+      },
+      {
+        "canonical_industry": "Logistics, Freight Forwarding & Couriers",
+        "canonical_sector": "SERVICES & LOGISTICS",
+        "close": 421.0,
+        "deliv_pct": 70.4,
+        "delivery_context": "STEALTH_DISTRIBUTION_PROXY",
+        "dvm_20": 5.94,
+        "series": "EQ",
+        "symbol": "CONCOR"
+      },
+      {
+        "canonical_industry": "Pharmaceutical Formulations & APIs",
+        "canonical_sector": "HEALTHCARE & PHARMA",
+        "close": 5019.1,
+        "deliv_pct": 70.8,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.74,
+        "series": "EQ",
+        "symbol": "TORNTPHARM"
+      },
+      {
+        "canonical_industry": "Unclassified Industry",
+        "canonical_sector": "UNCLASSIFIED",
+        "close": 160.71,
+        "deliv_pct": 52.8,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.71,
+        "series": "EQ",
+        "symbol": "SUPERHOUSE"
+      },
+      {
+        "canonical_industry": "IT Services & Consulting",
+        "canonical_sector": "INFORMATION TECHNOLOGY",
+        "close": 60.78,
+        "deliv_pct": 42.0,
+        "delivery_context": "HIGH_DELIVERY_ACCUMULATION_PROXY",
+        "dvm_20": 5.24,
+        "series": "EQ",
+        "symbol": "DIGITIDE"
       }
     ]
   },
@@ -8950,8 +8950,8 @@
     "status": "SUCCESS",
     "total_matches": 2760
   },
-  "market_date": "2026-11-20",
-  "published_at": "2026-11-21T20:43:18.515251+05:30",
+  "market_date": "2026-11-26",
+  "published_at": "2026-11-26T20:00:14.631968+05:30",
   "rotation": {
     "as_of_date": "2026-11-19",
     "industries": [

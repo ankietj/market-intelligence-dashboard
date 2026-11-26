@@ -1,0 +1,26 @@
+{
+  "advance_percentage": 52.0,
+  "advances": 26,
+  "breadth_regime": "SELECTIVE",
+  "concentration_spread": 1.52,
+  "declines": 24,
+  "divergence_signal": "BALANCED_CHOP",
+  "evaluation_as_of": "2026-11-26",
+  "generated_at": "2026-11-26T20:00:14.631968+05:30",
+  "market_data_as_of": "2026-11-26",
+  "market_date": "2026-11-26",
+  "missing": 0,
+  "moving_averages": {
+    "pct_above_200dma": 75.5,
+    "pct_above_20dma": 78.0,
+    "pct_above_50dma": 84.0
+  },
+  "published_at": "2026-11-26T20:00:14.631968+05:30",
+  "reconciled_sum": 50,
+  "reconciliation_status": "EXACT",
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT",
+  "unchanged": 0,
+  "universe_coverage_percentage": 100.0,
+  "universe_size": 50
+}

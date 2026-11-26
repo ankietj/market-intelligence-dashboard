@@ -1,0 +1,60 @@
+{
+  "as_of_session_date": "2026-11-26",
+  "directional_probability": {
+    "bias": "NEUTRAL",
+    "calibration_label": "Heuristic Rule Score (Uncalibrated)",
+    "is_statistically_calibrated": false,
+    "p_down": 0.3333,
+    "p_sideways": 0.3334,
+    "p_up": 0.3333,
+    "rule_score": 0.33
+  },
+  "evaluation_as_of": "2026-11-26",
+  "expected_range": {
+    "atr_14": 370.77,
+    "confidence_interval": "68% (1-sigma empirical Daily ATR)",
+    "high": 26050.65,
+    "low": 25718.35,
+    "range_points": 332.3,
+    "range_type": "STATISTICAL_ATR_EXPECTED_RANGE"
+  },
+  "generated_at": "2026-11-26T20:00:14.631968+05:30",
+  "market_data_as_of": "2026-11-26",
+  "market_date": "2026-11-26",
+  "model_metadata": {
+    "calibration_disclosure": "Directional probabilities are derived from an uncalibrated multi-factor heuristic rule scoring system and should not be interpreted as empirical frequentist or Bayesian probabilities.",
+    "calibration_status": "UNCALIBRATED_HEURISTIC_RULE_SCORE",
+    "is_statistically_calibrated": false,
+    "model_id": "HeuristicMultiFactor_v1"
+  },
+  "published_at": "2026-11-26T20:00:14.631968+05:30",
+  "reference_close": 25884.5,
+  "scenarios": {
+    "bearish_target": 25753.69,
+    "bullish_target": 25995.14,
+    "invalidation_level": 25622.87
+  },
+  "schema_version": "1.0",
+  "snapshot_hash": "b86e8494fd1c88088a90f8a4df7d0cbf5bb56b3db651cfd317dd838f644425f2",
+  "snapshot_type": "POST_CLOSE",
+  "source_freshness": "CURRENT",
+  "target_session_date": "2026-11-27",
+  "technical_levels": {
+    "classic_pivots": {
+      "pivot": 25864.32,
+      "r1": 25995.14,
+      "r2": 26105.77,
+      "s1": 25753.69,
+      "s2": 25622.87
+    },
+    "master_pivot": 25864.32,
+    "resistance_zone": [
+      25995.14,
+      26255.27
+    ],
+    "support_zone": [
+      25513.73,
+      25753.69
+    ]
+  }
+}

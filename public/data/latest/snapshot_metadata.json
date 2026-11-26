@@ -23,37 +23,37 @@
     "options_derivatives": "CURRENT",
     "sector_indices": "19_TRACKED_VERIFIED"
   },
-  "data_as_of": "2026-11-20",
+  "data_as_of": "2026-11-26",
   "data_quality": {
     "all_checks_passed": true,
     "critic_audited": true,
     "freshness_verified": true,
     "sanitization_verified": true
   },
-  "evaluation_as_of": "2026-11-20",
+  "evaluation_as_of": "2026-11-26",
   "file_hashes": {
-    "agent_registry.json": "ece2aa4f45933cdaf87cf7a46965759b7263d10fd212f123c46dce5327af8eef",
-    "daily_briefing.json": "72d812017b153cb24c5857cd2c45683309737d52b5afb899c22234208032a228",
-    "derivatives.json": "ff68e3bd2be3c746ff839b9e5d43c6c11a1b752e1a671ac86e6eed316e9d7c3d",
-    "fundamental_intelligence.json": "805e3617fdf02f035c3d5d6d34b7281ec430de39b03d1ed35dbbd975c0fc8825",
-    "global_macro.json": "1df0bae995eaebba36456db82c876447630787afe8199f0d3257758a07701e5e",
-    "institutional_flows.json": "42e8d07418d619818754a3eddbce6e7d355a11183a2979e5cba0973ef689e3b4",
-    "market_breadth.json": "dbf3ac46a3b3c287176020bca469b5962afd0838bf0ea210204dd4bc2c14ddb3",
-    "market_context_intelligence.json": "9fb52441f63e33af620a70f1fba1423d6a6e2f8f76722d58bb342c10f91e9b80",
-    "market_overview.json": "5d066ed8a61c516ee09bfb84e8ce3d98592531a9572f8fc49523cc84e4eac4d0",
-    "nifty_forecast.json": "d82db3a7884470566aec15adb5d8ec7b560c6b3664fa3dc106824cedc5c5a69c",
-    "operational_status.json": "0bbed58de621b8c5f0ccf3e458cd121e0676a6a8c3d1c86989632fdecc38bf8d",
-    "pre_open.json": "fba14b5c714bf481cfd723bbc6920b568a1ad1bb9b5f7da0219e216e00df8ee9",
-    "risk_events.json": "900d9aa192829ee3094d70a42c4956124a308edcff0e6b0927718e1eecce43f9",
-    "sector_rotation.json": "3d2076cbe687e4b26bb14aafcbacae05c13b2383a56e4113336cacf9db10cb61",
-    "sources_registry.json": "9c9110a0e5d12900a59974af77f52f73f02c751118d6aed027a735c3ea13a763",
-    "stock_leadership.json": "c3f718c92fd6daef9472c0e2044abd81ea9da2e691216e05c88916ce1e2c7adb"
+    "agent_registry.json": "868a2ccb791e4310989911b9330e63719747501c0425b3679be6689592b356a1",
+    "daily_briefing.json": "eff29227af98d3cc42d537289d37ca22ffec95351edccba59cf2be619fc2de7c",
+    "derivatives.json": "397c8d77d423e3adcb32ad55456aeacabed81e9e9fbe5600107f90225a33f877",
+    "fundamental_intelligence.json": "3f2e8bc551af87edcaca9d8f6dd8e6750202a4991f98f723e1e424d972e4af62",
+    "global_macro.json": "de375ae9cba7fea77b97d4543463fe8a6d8f991ad41d9879afbebcfee338a3d6",
+    "institutional_flows.json": "55c4cf89de744fac36a721a23a1c3c606dcaac8c8b3e6d4304066e6ccb1ff0ac",
+    "market_breadth.json": "d14c796548665698928c70accb0e814adb3a7cddfe0bad61529da6106be0753d",
+    "market_context_intelligence.json": "a26a85ee17aa6952eb3ecf6d0118bd3ab23e3ecebfa46c8acbd994195e2778ea",
+    "market_overview.json": "186a49367cd6a0f005d18e638827fa49d5987e72ab2af982836cdb4b1843ab1a",
+    "nifty_forecast.json": "e427a52b6c5816815a4640bb21a0c26a21005f5d00def4cf3fc51645b586c541",
+    "operational_status.json": "bcdb459f03474e0de6df07c9c72b1c61ac4ca31e6329c700851907825a4159a3",
+    "pre_open.json": "2286cecd501135b2105d906baa3a27fbd3f911907044a14c7794d222d40f2698",
+    "risk_events.json": "ba14b4664bbbdabc4dbf5c529d6b593d1a5b40888d032d7ff66f551a4e2778a2",
+    "sector_rotation.json": "d6d6e7848592fbd64b5678f41d975ba1c8da0fe2abc8878536a8688cca032002",
+    "sources_registry.json": "a4d7607326ab52937177d3f34c91bc50610960e6cb5dea8d85de5c2dd04656e4",
+    "stock_leadership.json": "d51c5e63d242727d0dd2414c91993934bd081c94c3c5a6b2fac9b19b764e091d"
   },
-  "generated_at": "2026-11-21T20:43:18.515251+05:30",
-  "market_data_as_of": "2026-11-20",
-  "market_date": "2026-11-20",
+  "generated_at": "2026-11-26T20:00:14.631968+05:30",
+  "market_data_as_of": "2026-11-26",
+  "market_date": "2026-11-26",
   "publication_type": "MANUAL",
-  "published_at": "2026-11-21T20:43:18.515251+05:30",
+  "published_at": "2026-11-26T20:00:14.631968+05:30",
   "schema_version": "1.1.0",
   "sections": {
     "agent_registry": "data/latest/agent_registry.json",
@@ -73,7 +73,7 @@
     "sources_registry": "data/latest/sources_registry.json",
     "stock_leadership": "data/latest/stock_leadership.json"
   },
-  "snapshot_id": "SNAP-20261120-204318",
+  "snapshot_id": "SNAP-20261126-200014",
   "source_freshness": "CURRENT",
   "source_status": {
     "broad_market": "VERIFIED",
@@ -83,5 +83,5 @@
     "options_derivatives": "VERIFIED",
     "specialist_agents": "VERIFIED"
   },
-  "target_session_date": "2026-11-23"
+  "target_session_date": "2026-11-27"
 }

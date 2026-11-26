@@ -1,9 +1,9 @@
 {
   "breadth_summary": {
-    "advance_percentage": 64.0,
-    "advances": 32,
+    "advance_percentage": 52.0,
+    "advances": 26,
     "coverage_percentage": 100.0,
-    "declines": 18,
+    "declines": 24,
     "missing": 0,
     "reconciled_sum": 50,
     "reconciliation_status": "EXACT",
@@ -15,43 +15,43 @@
     "source": "CANONICAL_DUCKDB_AND_EXCHANGE_FEEDS",
     "verification_status": "VERIFIED"
   },
-  "evaluation_as_of": "2026-11-20",
-  "generated_at": "2026-11-21T20:43:18.515251+05:30",
+  "evaluation_as_of": "2026-11-26",
+  "generated_at": "2026-11-26T20:00:14.631968+05:30",
   "headline_regime": {
-    "cyclical_defensive_spread": 0.61,
+    "cyclical_defensive_spread": -0.88,
     "overall_tilt": "NEUTRAL_BALANCED",
-    "vix_level": 17.32,
+    "vix_level": 16.84,
     "volatility_regime": "BENIGN_EXPANSION"
   },
   "indices": [
     {
-      "change_pct": 1.12,
-      "change_pts": 286.3,
-      "close": 25800.6,
+      "change_pct": 0.25,
+      "change_pts": 65.25,
+      "close": 25884.5,
       "name": "NIFTY 50 Benchmark",
       "symbol": "NIFTY 50",
       "trend": "BULLISH"
     },
     {
-      "change_pct": 2.49,
-      "change_pts": 1572.2,
-      "close": 64635.2,
+      "change_pct": -0.26,
+      "change_pts": -167.95,
+      "close": 63535.3,
       "name": "NIFTY Bank Index",
       "symbol": "NIFTY BANK",
-      "trend": "BULLISH"
+      "trend": "NEUTRAL"
     },
     {
-      "change_pct": 0.66,
-      "change_pts": 406.6,
-      "close": 62031.0,
+      "change_pct": 0.32,
+      "change_pts": 197.1,
+      "close": 61781.85,
       "name": "NIFTY Midcap 100",
       "symbol": "NIFTY MIDCAP 100",
       "trend": "BULLISH"
     },
     {
-      "change_pct": 7.51,
-      "change_pts": 1.21,
-      "close": 17.32,
+      "change_pct": -4.73,
+      "change_pts": -0.84,
+      "close": 16.84,
       "name": "India Volatility Index",
       "symbol": "INDIA VIX",
       "trend": "BENIGN"
@@ -59,27 +59,27 @@
   ],
   "institutional_summary": {
     "cash_flow_type": "NET_CASH_FLOW",
-    "dii_net_cash_cr": -4859.8,
-    "fii_long_ratio_pct": 34.1,
-    "fii_long_share_pct": 34.1,
-    "fii_net_cash_cr": 10308.42,
+    "dii_net_cash_cr": 5630.72,
+    "fii_long_ratio_pct": 23.0,
+    "fii_long_share_pct": 23.0,
+    "fii_net_cash_cr": 5843.33,
     "positioning_bias": "BEARISH_DOMINANCE",
-    "total_net_cash_cr": 5448.62
+    "total_net_cash_cr": 11474.05
   },
-  "market_data_as_of": "2026-11-20",
-  "market_date": "2026-11-20",
-  "overall_takeaway": "Consensus Exposure Bias: NEUTRAL_BALANCED (Score: +0.20). Sector Allocation: Overweight leading clusters in NIFTY PRIVATE BANK; avoid lagging quadrants. Key options support anchored at Put Wall 25,500.",
-  "published_at": "2026-11-21T20:43:18.515251+05:30",
+  "market_data_as_of": "2026-11-26",
+  "market_date": "2026-11-26",
+  "overall_takeaway": "Consensus Exposure Bias: NEUTRAL_BALANCED (Score: +0.01). Sector Allocation: Overweight leading clusters in NIFTY IT; avoid lagging quadrants. Key options support anchored at Put Wall 25,900.",
+  "published_at": "2026-11-26T20:00:14.631968+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "top_drivers_positive": [
-    "Foreign institutions recorded net cash inflows of \u20b910,308.4 Cr.",
-    "Sector leadership firmly anchored in NIFTY PRIVATE BANK (RS spread +0.61%).",
-    "Options Put Wall at 25,500 provides strong systematic downside demand floor."
+    "Domestic liquidity absorption remains solid with DII net buying at \u20b95,630.7 Cr.",
+    "Foreign institutions recorded net cash inflows of \u20b95,843.3 Cr.",
+    "Sector leadership firmly anchored in NIFTY IT (RS spread -0.88%).",
+    "Options Put Wall at 25,900 provides strong systematic downside demand floor."
   ],
   "top_risks_negative": [
-    "Domestic institutions recorded net cash selling of \u20b94,859.8 Cr.",
-    "FII Index Futures positioning reflects net short crowding (34.1% longs).",
+    "FII Index Futures positioning reflects net short crowding (23.0% longs).",
     "Heavy Call writing concentration at 26,000 forms immediate overhead supply barrier.",
     "Overnight crude & dollar volatility (Brent: $74.20, USD/INR: \u20b984.42)."
   ]

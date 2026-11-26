@@ -1,31 +1,31 @@
 {
   "auction_action_rules": [
-    "FLAT OPEN EXECUTION: Expected open at ~25813.1 (+12.5 pts). Market is opening near previous close balance.",
-    "Directional bias is NEUTRAL. Monitor whether 25651.5 acts as support or resistance.",
+    "FLAT OPEN EXECUTION: Expected open at ~25897.0 (+12.5 pts). Market is opening near previous close balance.",
+    "Directional bias is NEUTRAL. Monitor whether 25864.3 acts as support or resistance.",
     "Focus trades on relative strength leader sectors identified in latest EOD specialist intelligence.",
     "OPTIONS BOUNDARIES: Call Wall resistance at 25,000 | Put Wall support at 24,500 | PCR: 1.00 | Max Pain: 24,800."
   ],
-  "auction_bracket_high": 25843.1,
-  "auction_bracket_low": 25783.1,
+  "auction_bracket_high": 25927.0,
+  "auction_bracket_low": 25867.0,
   "derivatives_boundaries": {
     "call_wall_strike": 25000.0,
     "options_max_pain": 24800.0,
     "options_pcr": 1.0,
     "put_wall_strike": 24500.0
   },
-  "evaluation_as_of": "2026-11-20",
-  "expected_open": 25813.1,
+  "evaluation_as_of": "2026-11-26",
+  "expected_open": 25897.0,
   "gap_classification": "FLAT",
-  "generated_at": "2026-11-21T20:43:18.515251+05:30",
-  "key_inflection_level": 25651.53,
+  "generated_at": "2026-11-26T20:00:14.631968+05:30",
+  "key_inflection_level": 25864.32,
   "macro_headwind_level": "MODERATE",
-  "market_data_as_of": "2026-11-20",
-  "market_date": "2026-11-20",
+  "market_data_as_of": "2026-11-26",
+  "market_date": "2026-11-26",
   "overnight_gap_points": 12.5,
-  "published_at": "2026-11-21T20:43:18.515251+05:30",
-  "report_hash": "0eac7642547ee9dabf890c21d277379deb9c6c8e930f5621eaf71022f8538880",
+  "published_at": "2026-11-26T20:00:14.631968+05:30",
+  "report_hash": "03a3847da4e8d2c46b8d5d8346ac3bedf33f3494cb7fb3ac039b40dc65c5343c",
   "schema_version": "1.0",
   "snapshot_type": "PRE_OPEN",
   "source_freshness": "CURRENT",
-  "target_session_date": "2026-11-23"
+  "target_session_date": "2026-11-27"
 }

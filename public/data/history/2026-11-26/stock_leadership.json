@@ -1,0 +1,97 @@
+{
+  "evaluation_as_of": "2026-11-26",
+  "generated_at": "2026-11-26T20:00:14.631968+05:30",
+  "market_data_as_of": "2026-11-26",
+  "market_date": "2026-11-26",
+  "published_at": "2026-11-26T20:00:14.631968+05:30",
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT",
+  "top_gainers": [
+    {
+      "change_pct": 6.42,
+      "close": 1468.6,
+      "name": "HCLTECH",
+      "symbol": "HCLTECH",
+      "turnover_cr": 733.76
+    },
+    {
+      "change_pct": 4.03,
+      "close": 1358.5,
+      "name": "NESTLEIND",
+      "symbol": "NESTLEIND",
+      "turnover_cr": 207.52
+    },
+    {
+      "change_pct": 3.57,
+      "close": 5720.0,
+      "name": "INDIGO",
+      "symbol": "INDIGO",
+      "turnover_cr": 912.74
+    },
+    {
+      "change_pct": 3.44,
+      "close": 1640.0,
+      "name": "ICICIBANK",
+      "symbol": "ICICIBANK",
+      "turnover_cr": 3113.11
+    },
+    {
+      "change_pct": 2.97,
+      "close": 1854.7,
+      "name": "TECHM",
+      "symbol": "TECHM",
+      "turnover_cr": 397.54
+    }
+  ],
+  "top_losers": [
+    {
+      "change_pct": -3.97,
+      "close": 1388.6,
+      "name": "AXISBANK",
+      "symbol": "AXISBANK",
+      "turnover_cr": 1507.13
+    },
+    {
+      "change_pct": -2.84,
+      "close": 961.85,
+      "name": "SHRIRAMFIN",
+      "symbol": "SHRIRAMFIN",
+      "turnover_cr": 821.51
+    },
+    {
+      "change_pct": -2.51,
+      "close": 502.85,
+      "name": "KOTAKBANK",
+      "symbol": "KOTAKBANK",
+      "turnover_cr": 1032.81
+    },
+    {
+      "change_pct": -2.36,
+      "close": 1095.5,
+      "name": "BAJFINANCE",
+      "symbol": "BAJFINANCE",
+      "turnover_cr": 1054.19
+    },
+    {
+      "change_pct": -1.98,
+      "close": 1133.0,
+      "name": "TATACONSUM",
+      "symbol": "TATACONSUM",
+      "turnover_cr": 110.89
+    }
+  ],
+  "volume_breakouts": [
+    {
+      "breakout_level": 2700.0,
+      "relative_volume": 2.2,
+      "status": "CONFIRMED",
+      "symbol": "ADANIENT"
+    },
+    {
+      "breakout_level": 1350.0,
+      "relative_volume": 1.8,
+      "status": "CONFIRMED",
+      "symbol": "AXISBANK"
+    }
+  ]
+}
