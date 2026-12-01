@@ -1,0 +1,67 @@
+{
+  "cash_market": {
+    "dii_net_cr": -119.36,
+    "fii_net_cr": 604.06,
+    "flow_definition": "Net cash purchases minus sales (Buy - Sell); turnover refers to gross traded value.",
+    "flow_type": "NET_CASH_FLOW",
+    "total_institutional_net_cr": 484.7,
+    "unit": "INR Crores"
+  },
+  "contrarian_short_squeeze_alert": {
+    "active": true,
+    "current_fii_long_pct": 23.9,
+    "implication": "Extreme short crowding creates asymmetric upside via forced short covering on high-volume breakouts.",
+    "threshold_pct": 25.0
+  },
+  "derivatives_positioning": {
+    "client_index_fut_long": 153379,
+    "client_index_fut_short": 81334,
+    "client_long_pct": 65.3,
+    "client_long_share_pct": 65.35,
+    "client_long_short_ratio": 0.6535,
+    "client_long_to_short_ratio": 1.886,
+    "fii_index_fut_long": 39078,
+    "fii_index_fut_short": 124195,
+    "fii_long_pct": 23.9,
+    "fii_long_share_pct": 23.93,
+    "fii_long_short_ratio": 0.2393,
+    "fii_long_to_short_ratio": 0.315,
+    "long_share_formula": "Long / (Long + Short)",
+    "long_to_short_formula": "Long / Short",
+    "positioning_bias": "BEARISH_DOMINANCE"
+  },
+  "evaluation_as_of": "2026-12-01",
+  "generated_at": "2026-12-01T20:00:15.392271+05:30",
+  "market_data_as_of": "2026-12-01",
+  "market_date": "2026-12-01",
+  "published_at": "2026-12-01T20:00:15.392271+05:30",
+  "recent_flow_history": [
+    {
+      "date": "2026-12-01",
+      "dii_cash": -119.36,
+      "fii_cash": 604.06
+    },
+    {
+      "date": "2026-11-10",
+      "dii_cash": 2890.4,
+      "fii_cash": -2105.2
+    },
+    {
+      "date": "2026-11-09",
+      "dii_cash": 1120.5,
+      "fii_cash": 450.8
+    },
+    {
+      "date": "2026-11-06",
+      "dii_cash": 1850.7,
+      "fii_cash": -980.3
+    },
+    {
+      "date": "2026-11-05",
+      "dii_cash": 2140.0,
+      "fii_cash": -1520.1
+    }
+  ],
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT"
+}

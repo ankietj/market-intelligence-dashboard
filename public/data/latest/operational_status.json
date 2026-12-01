@@ -8,23 +8,23 @@
   "data_freshness": {
     "cash_market": "EOD_SETTLEMENT_VERIFIED",
     "derivatives_options": "CALIBRATED_SURFACE_ACTIVE",
-    "evaluation_as_of": "2026-11-26",
-    "generated_at": "2026-11-26T20:00:14.631968+05:30",
+    "evaluation_as_of": "2026-12-01",
+    "generated_at": "2026-12-01T20:00:15.392271+05:30",
     "global_macro": "AS_OF_DATE_ALIGNED",
     "institutional_flows": "VERIFIED_CANONICAL",
-    "market_data_as_of": "2026-11-26",
+    "market_data_as_of": "2026-12-01",
     "source_freshness": "CURRENT"
   },
   "data_quality_warnings": [],
-  "evaluation_as_of": "2026-11-26",
-  "generated_at": "2026-11-26T20:00:14.631968+05:30",
-  "last_successful_refresh": "2026-11-26T20:00:14.631968+05:30",
-  "market_data_as_of": "2026-11-26",
-  "market_date": "2026-11-26",
+  "evaluation_as_of": "2026-12-01",
+  "generated_at": "2026-12-01T20:00:15.392271+05:30",
+  "last_successful_refresh": "2026-12-01T20:00:15.392271+05:30",
+  "market_data_as_of": "2026-12-01",
+  "market_date": "2026-12-01",
   "overall_system_status": "HEALTHY",
   "pipeline_stages": {
     "forecast_ensemble": {
-      "snapshot_hash": "b86e8494fd1c88088a90f8a4df7d0cbf5bb56b3db651cfd317dd838f644425f2",
+      "snapshot_hash": "3a66b094f53d090d790b6615455fb7af7bac4e835297cdf919c2ba1a4e9ac739",
       "snapshot_type": "POST_CLOSE",
       "status": "COMPLETED"
     },
@@ -36,9 +36,9 @@
     },
     "pre_open_pipeline": {
       "execution_mode": "DETERMINISTIC_OFFLINE_VERIFIED",
-      "report_hash": "03a3847da4e8d2c46b8d5d8346ac3bedf33f3494cb7fb3ac039b40dc65c5343c",
+      "report_hash": "9ec5f192381aa3524b0eac02a6996ea7ab7d27405def802cfe6deb075d4e3262",
       "status": "COMPLETED",
-      "target_session": "2026-11-27"
+      "target_session": "2026-12-02"
     },
     "public_snapshot_exporter": {
       "sanitization_verified": true,
@@ -53,8 +53,8 @@
       "status": "COMPLETED"
     }
   },
-  "published_at": "2026-11-26T20:00:14.631968+05:30",
+  "published_at": "2026-12-01T20:00:15.392271+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
-  "target_session_date": "2026-11-27"
+  "target_session_date": "2026-12-02"
 }

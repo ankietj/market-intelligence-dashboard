@@ -1,0 +1,87 @@
+{
+  "authenticity_status": {
+    "broad_market": "OFFICIAL_NSE_INDEX_BHAVCOPY",
+    "delivery": "OFFICIAL_NSE_SEC_BHAVDATA_FULL",
+    "fii_dii_cash": "OFFICIAL_NSE_EXCHANGE_API",
+    "fundamental_intelligence": "OFFICIAL_NSE_SHAREHOLDINGS_QUARANTINED_STATEMENTS",
+    "india_vix": "OFFICIAL_NSE_INDEX_BHAVCOPY",
+    "options_derivatives": "CALIBRATED_EMPIRICAL_SURFACE_MODEL",
+    "stock_equities": "OFFICIAL_NSE_SEC_BHAVDATA_FULL"
+  },
+  "coverage": {
+    "nifty_constituents": 50,
+    "options_strikes": 41,
+    "sectors": 19
+  },
+  "coverage_status": {
+    "broad_market_indices": "29_VERIFIED",
+    "delivery_bhavcopy": "CURRENT",
+    "fii_dii_cash": "CURRENT",
+    "fundamental_intelligence": "10_CANDIDATES_ASSESSED",
+    "india_vix": "CURRENT",
+    "nifty_constituents": "50/50_EXACT",
+    "options_derivatives": "CURRENT",
+    "sector_indices": "19_TRACKED_VERIFIED"
+  },
+  "data_as_of": "2026-12-01",
+  "data_quality": {
+    "all_checks_passed": true,
+    "critic_audited": true,
+    "freshness_verified": true,
+    "sanitization_verified": true
+  },
+  "evaluation_as_of": "2026-12-01",
+  "file_hashes": {
+    "agent_registry.json": "83c36c3a80d2594d92374389530845f836f331ea364881883cdaeb1b44b5824c",
+    "daily_briefing.json": "40fd056bb0d39189fcd20d55db4f01c0e14432fe441ec9ae58cb216408718222",
+    "derivatives.json": "1203f8d18c4fd0b10feb3bdd05e2230f9e47e6dc408a1d7a676ee3448d3f37e2",
+    "fundamental_intelligence.json": "435698df2898d09a3afdc746f667f6ffff033990ea1fd4a9ed7d153fc69a74e2",
+    "global_macro.json": "53f0019e45ee253edc8a2f3e44366e494dc462f57ff2e7a74cb61fe89cbb060a",
+    "institutional_flows.json": "98df02204f65e900f5f97b54c9727404b5c1dae01a078a5f8b9f63dfd451e870",
+    "market_breadth.json": "76b0f87699ab64107c5f322720ff0aeb32f02ab5a9af4c700bee13f43c3b2817",
+    "market_context_intelligence.json": "9925bf50bb12bbd99e759c58dd5d3512b132826f2c7a6552bd9da4d95e25d39b",
+    "market_overview.json": "8b055b7e29a2bede2e782f0fa06ee9721e5e10046949a8dda2904f3b849ceae8",
+    "nifty_forecast.json": "9b947bd82ea85ae6f11337a796473e66795e976bfffef02c2c1f58b1d20a0743",
+    "operational_status.json": "43b783465dbe648ad467412c9d6cc6111303804615b73b68bf8e74e952318d2f",
+    "pre_open.json": "2a3c71acf2ae607d8927f9e6c8d3c195be607715fdb04d75273d1357218a5d73",
+    "risk_events.json": "9087c4b812d43646b7b2153b05819e632a7c7d2985e5791b5f0045b683a8d34a",
+    "sector_rotation.json": "3cd0047b76c7719b16745e70aa75f25aa7951416da34b7bb3844900aa77dbf7c",
+    "sources_registry.json": "a7ec42d60e22f739e74983b2579c500b44d80e00784930f8a8c1a71bf107dc4a",
+    "stock_leadership.json": "a519bef771be5e3ca85c3a3fd3ddb8be271d523942b385eb287ac7effa5a2e0d"
+  },
+  "generated_at": "2026-12-01T20:00:15.392271+05:30",
+  "market_data_as_of": "2026-12-01",
+  "market_date": "2026-12-01",
+  "publication_type": "MANUAL",
+  "published_at": "2026-12-01T20:00:15.392271+05:30",
+  "schema_version": "1.1.0",
+  "sections": {
+    "agent_registry": "data/latest/agent_registry.json",
+    "daily_briefing": "data/latest/daily_briefing.json",
+    "derivatives": "data/latest/derivatives.json",
+    "fundamental_intelligence": "data/latest/fundamental_intelligence.json",
+    "global_macro": "data/latest/global_macro.json",
+    "institutional_flows": "data/latest/institutional_flows.json",
+    "market_breadth": "data/latest/market_breadth.json",
+    "market_context_intelligence": "data/latest/market_context_intelligence.json",
+    "market_overview": "data/latest/market_overview.json",
+    "nifty_forecast": "data/latest/nifty_forecast.json",
+    "operational_status": "data/latest/operational_status.json",
+    "pre_open": "data/latest/pre_open.json",
+    "risk_events": "data/latest/risk_events.json",
+    "sector_rotation": "data/latest/sector_rotation.json",
+    "sources_registry": "data/latest/sources_registry.json",
+    "stock_leadership": "data/latest/stock_leadership.json"
+  },
+  "snapshot_id": "SNAP-20261201-200015",
+  "source_freshness": "CURRENT",
+  "source_status": {
+    "broad_market": "VERIFIED",
+    "forecast_ensemble": "VERIFIED",
+    "global_macro": "VERIFIED",
+    "institutional_flow": "VERIFIED",
+    "options_derivatives": "VERIFIED",
+    "specialist_agents": "VERIFIED"
+  },
+  "target_session_date": "2026-12-02"
+}
