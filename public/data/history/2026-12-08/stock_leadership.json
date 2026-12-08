@@ -1,0 +1,97 @@
+{
+  "evaluation_as_of": "2026-12-08",
+  "generated_at": "2026-12-08T20:00:11.624999+05:30",
+  "market_data_as_of": "2026-12-08",
+  "market_date": "2026-12-08",
+  "published_at": "2026-12-08T20:00:11.624999+05:30",
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT",
+  "top_gainers": [
+    {
+      "change_pct": 4.32,
+      "close": 1221.9,
+      "name": "INFY",
+      "symbol": "INFY",
+      "turnover_cr": 1857.32
+    },
+    {
+      "change_pct": 3.43,
+      "close": 4828.7,
+      "name": "TITAN",
+      "symbol": "TITAN",
+      "turnover_cr": 1000.98
+    },
+    {
+      "change_pct": 2.84,
+      "close": 1555.0,
+      "name": "HCLTECH",
+      "symbol": "HCLTECH",
+      "turnover_cr": 959.27
+    },
+    {
+      "change_pct": 2.28,
+      "close": 1915.0,
+      "name": "SUNPHARMA",
+      "symbol": "SUNPHARMA",
+      "turnover_cr": 339.85
+    },
+    {
+      "change_pct": 2.1,
+      "close": 328.75,
+      "name": "NTPC",
+      "symbol": "NTPC",
+      "turnover_cr": 263.01
+    }
+  ],
+  "top_losers": [
+    {
+      "change_pct": -2.9,
+      "close": 11869.0,
+      "name": "ULTRACEMCO",
+      "symbol": "ULTRACEMCO",
+      "turnover_cr": 434.51
+    },
+    {
+      "change_pct": -2.77,
+      "close": 409.25,
+      "name": "BEL",
+      "symbol": "BEL",
+      "turnover_cr": 1128.95
+    },
+    {
+      "change_pct": -2.63,
+      "close": 3354.3,
+      "name": "TRENT",
+      "symbol": "TRENT",
+      "turnover_cr": 290.9
+    },
+    {
+      "change_pct": -1.8,
+      "close": 2566.8,
+      "name": "ADANIENT",
+      "symbol": "ADANIENT",
+      "turnover_cr": 586.95
+    },
+    {
+      "change_pct": -1.54,
+      "close": 1433.2,
+      "name": "CIPLA",
+      "symbol": "CIPLA",
+      "turnover_cr": 265.9
+    }
+  ],
+  "volume_breakouts": [
+    {
+      "breakout_level": 2700.0,
+      "relative_volume": 2.2,
+      "status": "CONFIRMED",
+      "symbol": "ADANIENT"
+    },
+    {
+      "breakout_level": 1350.0,
+      "relative_volume": 1.8,
+      "status": "CONFIRMED",
+      "symbol": "AXISBANK"
+    }
+  ]
+}

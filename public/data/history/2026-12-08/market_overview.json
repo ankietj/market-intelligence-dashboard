@@ -1,0 +1,86 @@
+{
+  "breadth_summary": {
+    "advance_percentage": 52.0,
+    "advances": 26,
+    "coverage_percentage": 100.0,
+    "declines": 24,
+    "missing": 0,
+    "reconciled_sum": 50,
+    "reconciliation_status": "EXACT",
+    "unchanged": 0,
+    "universe_size": 50
+  },
+  "data_provenance": {
+    "pit_enforced": true,
+    "source": "CANONICAL_DUCKDB_AND_EXCHANGE_FEEDS",
+    "verification_status": "VERIFIED"
+  },
+  "evaluation_as_of": "2026-12-08",
+  "generated_at": "2026-12-08T20:00:11.624999+05:30",
+  "headline_regime": {
+    "cyclical_defensive_spread": 0.29,
+    "overall_tilt": "NEUTRAL_BALANCED",
+    "vix_level": 14.43,
+    "volatility_regime": "BENIGN_EXPANSION"
+  },
+  "indices": [
+    {
+      "change_pct": 0.05,
+      "change_pts": 14.15,
+      "close": 25935.35,
+      "name": "NIFTY 50 Benchmark",
+      "symbol": "NIFTY 50",
+      "trend": "BULLISH"
+    },
+    {
+      "change_pct": -0.17,
+      "change_pts": -109.95,
+      "close": 64155.65,
+      "name": "NIFTY Bank Index",
+      "symbol": "NIFTY BANK",
+      "trend": "NEUTRAL"
+    },
+    {
+      "change_pct": 0.83,
+      "change_pts": 518.1,
+      "close": 62913.05,
+      "name": "NIFTY Midcap 100",
+      "symbol": "NIFTY MIDCAP 100",
+      "trend": "BULLISH"
+    },
+    {
+      "change_pct": -3.53,
+      "change_pts": -0.53,
+      "close": 14.43,
+      "name": "India Volatility Index",
+      "symbol": "INDIA VIX",
+      "trend": "BENIGN"
+    }
+  ],
+  "institutional_summary": {
+    "cash_flow_type": "NET_CASH_FLOW",
+    "dii_net_cash_cr": 14879.4,
+    "fii_long_ratio_pct": 25.5,
+    "fii_long_share_pct": 25.5,
+    "fii_net_cash_cr": -10230.39,
+    "positioning_bias": "BEARISH_DOMINANCE",
+    "total_net_cash_cr": 4649.01
+  },
+  "market_data_as_of": "2026-12-08",
+  "market_date": "2026-12-08",
+  "overall_takeaway": "Consensus Exposure Bias: NEUTRAL_BALANCED (Score: -0.09). Sector Allocation: Overweight leading clusters in NIFTY CONSUMER DURABLES; avoid lagging quadrants. Key options support anchored at Put Wall 25,950.",
+  "published_at": "2026-12-08T20:00:11.624999+05:30",
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT",
+  "top_drivers_positive": [
+    "Domestic liquidity absorption remains solid with DII net buying at \u20b914,879.4 Cr.",
+    "Sector leadership firmly anchored in NIFTY CONSUMER DURABLES (RS spread +0.29%).",
+    "Options Put Wall at 25,950 provides strong systematic downside demand floor."
+  ],
+  "top_risks_negative": [
+    "Foreign institutions recorded net cash outflows of \u20b910,230.4 Cr.",
+    "FII Index Futures positioning reflects net short crowding (25.5% longs).",
+    "Heavy Call writing concentration at 26,000 forms immediate overhead supply barrier.",
+    "Overnight crude & dollar volatility (Brent: $74.20, USD/INR: \u20b984.42)."
+  ]
+}

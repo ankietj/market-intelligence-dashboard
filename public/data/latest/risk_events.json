@@ -1,20 +1,20 @@
 {
   "data_freshness_warnings": [],
-  "evaluation_as_of": "2026-12-01",
+  "evaluation_as_of": "2026-12-08",
   "gamma_flip_levels": {
     "call_wall_resistance": 26000.0,
-    "max_pain": 25900.0,
-    "put_wall_support": 25900.0
+    "max_pain": 25950.0,
+    "put_wall_support": 25950.0
   },
-  "generated_at": "2026-12-01T20:00:15.392271+05:30",
+  "generated_at": "2026-12-08T20:00:11.624999+05:30",
   "institutional_crowding": {
-    "alert": "SHORT_CROWDING_SQUEEZE_RISK",
-    "fii_long_pct": 23.9
+    "alert": "NORMAL",
+    "fii_long_pct": 25.5
   },
   "macro_risk_level": "MODERATE",
-  "market_data_as_of": "2026-12-01",
-  "market_date": "2026-12-01",
-  "published_at": "2026-12-01T20:00:15.392271+05:30",
+  "market_data_as_of": "2026-12-08",
+  "market_date": "2026-12-08",
+  "published_at": "2026-12-08T20:00:11.624999+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "upcoming_catalysts": [
@@ -29,15 +29,15 @@
       "impact": "HIGH"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "event": "NSE Weekly Expiry",
       "impact": "MEDIUM"
     }
   ],
   "volatility_monitor": {
     "guideline": "De-risk if India VIX sustains above threshold.",
-    "risk_threshold": 16.8,
-    "vix_level": 15.77,
+    "risk_threshold": 15.4,
+    "vix_level": 14.43,
     "vix_regime": "BENIGN_EXPANSION"
   }
 }

@@ -1,0 +1,44 @@
+{
+  "cross_specialist_agreements": [
+    "Sector and Macro specialists agree on NEUTRAL_BALANCED tilt.",
+    "Macro and Breadth specialists agree on NEUTRAL_BALANCED tilt.",
+    "Sector and Breadth specialists agree on NEUTRAL_BALANCED tilt."
+  ],
+  "cross_specialist_disagreements": [],
+  "evaluation_as_of": "2026-12-08",
+  "executive_synthesis_points": [
+    "1. As-Of Evaluation Date: 2026-12-08 (Generated: 2026-12-08T20:00:11 IST).",
+    "2. Multi-Agent Independent Verification: 5/5 specialists passed Critic gate (All Verified). Consensus Regime Tilt: NEUTRAL_BALANCED (Composite Score: -0.09).",
+    "3. Macro Volatility Context: India VIX at 14.43 (BENIGN_EXPANSION) dictates position sizing and tail risk controls.",
+    "4. Market Breadth & Thrust Telemetry: NIFTY 50 breadth recorded 52.0% advancing stocks (26 adv / 24 dec across 100% coverage; Signal: BALANCED_CHOP).",
+    "5. 15-Sector RRG Leadership Dynamics: Primary leadership in NIFTY CONSUMER DURABLES; Cyclical vs Defensive RS spread stands at +0.29%.",
+    "6. Multi-Cap Tier Risk Appetite: Small/Midcap relative performance vs NIFTY 50 at +0.11%.",
+    "7. Institutional Derivatives Flow: FII Index Futures Long Share at 25.5% (Odds: 1.00x, BEARISH_DOMINANCE); Institutional Net Cash at +4,649.01 Cr (FII: -10,230.39 Cr, DII: +14,879.40 Cr).",
+    "8. Cross-Specialist Consensus: Sector and Macro specialists agree on NEUTRAL_BALANCED tilt. Macro and Breadth specialists agree on NEUTRAL_BALANCED tilt. Sector and Breadth specialists agree on NEUTRAL_BALANCED tilt.",
+    "9. Tactical Market Implication: Favor long exposure in NIFTY CONSUMER DURABLES and NIFTY REALTY on intraday setups.",
+    "10. Consensus Synthesis & Watchpoint: Monitor opening gap and sector leadership persistence."
+  ],
+  "generated_at": "2026-12-08T20:00:11.624999+05:30",
+  "market_data_as_of": "2026-12-08",
+  "market_date": "2026-12-08",
+  "next_session_watchpoints": [
+    "NIFTY Key Reaction Pivot: Observe whether opening price sustains above session VWAP.",
+    "Volatility Barrier: India VIX threshold at 15.4; break above triggers systematic de-risking.",
+    "Breadth Health Gate: NIFTY 50 advance percentage must remain above 50% to validate trend continuation.",
+    "Institutional Flow Pivot: Watch for session high breakouts to trigger FII short-covering acceleration."
+  ],
+  "published_at": "2026-12-08T20:00:11.624999+05:30",
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT",
+  "tactical_positioning_implications": [
+    "Consensus Exposure Bias: NEUTRAL_BALANCED (Score: -0.09).",
+    "Sector Allocation: Overweight leading clusters in NIFTY CONSUMER DURABLES; avoid lagging quadrants.",
+    "Capital Preservation Guardrail: Adhere to BENIGN_EXPANSION allocation sizing (100%)."
+  ],
+  "verification_status": {
+    "accepted_specialist_count": 5,
+    "all_specialists_passed": true,
+    "audit_verdict": "VERIFIED_AUTHENTIC",
+    "total_specialists": 5
+  }
+}

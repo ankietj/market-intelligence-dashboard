@@ -1,83 +1,83 @@
 {
-  "evaluation_as_of": "2026-12-01",
-  "generated_at": "2026-12-01T20:00:15.392271+05:30",
-  "market_data_as_of": "2026-12-01",
-  "market_date": "2026-12-01",
-  "published_at": "2026-12-01T20:00:15.392271+05:30",
+  "evaluation_as_of": "2026-12-08",
+  "generated_at": "2026-12-08T20:00:11.624999+05:30",
+  "market_data_as_of": "2026-12-08",
+  "market_date": "2026-12-08",
+  "published_at": "2026-12-08T20:00:11.624999+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "top_gainers": [
     {
-      "change_pct": 4.31,
-      "close": 279.75,
-      "name": "POWERGRID",
-      "symbol": "POWERGRID",
-      "turnover_cr": 753.45
+      "change_pct": 4.32,
+      "close": 1221.9,
+      "name": "INFY",
+      "symbol": "INFY",
+      "turnover_cr": 1857.32
     },
     {
-      "change_pct": 3.79,
-      "close": 2146.3,
-      "name": "BHARTIARTL",
-      "symbol": "BHARTIARTL",
-      "turnover_cr": 2243.69
+      "change_pct": 3.43,
+      "close": 4828.7,
+      "name": "TITAN",
+      "symbol": "TITAN",
+      "turnover_cr": 1000.98
     },
     {
-      "change_pct": 3.61,
-      "close": 1164.5,
-      "name": "SBIN",
-      "symbol": "SBIN",
-      "turnover_cr": 1652.21
+      "change_pct": 2.84,
+      "close": 1555.0,
+      "name": "HCLTECH",
+      "symbol": "HCLTECH",
+      "turnover_cr": 959.27
     },
     {
-      "change_pct": 3.45,
-      "close": 269.85,
-      "name": "TMPV",
-      "symbol": "TMPV",
-      "turnover_cr": 786.41
+      "change_pct": 2.28,
+      "close": 1915.0,
+      "name": "SUNPHARMA",
+      "symbol": "SUNPHARMA",
+      "turnover_cr": 339.85
     },
     {
-      "change_pct": 2.97,
-      "close": 1854.7,
-      "name": "TECHM",
-      "symbol": "TECHM",
-      "turnover_cr": 397.54
+      "change_pct": 2.1,
+      "close": 328.75,
+      "name": "NTPC",
+      "symbol": "NTPC",
+      "turnover_cr": 263.01
     }
   ],
   "top_losers": [
     {
-      "change_pct": -3.03,
-      "close": 1424.1,
-      "name": "HCLTECH",
-      "symbol": "HCLTECH",
-      "turnover_cr": 519.28
+      "change_pct": -2.9,
+      "close": 11869.0,
+      "name": "ULTRACEMCO",
+      "symbol": "ULTRACEMCO",
+      "turnover_cr": 434.51
     },
     {
-      "change_pct": -2.87,
-      "close": 1913.4,
-      "name": "SUNPHARMA",
-      "symbol": "SUNPHARMA",
-      "turnover_cr": 453.48
+      "change_pct": -2.77,
+      "close": 409.25,
+      "name": "BEL",
+      "symbol": "BEL",
+      "turnover_cr": 1128.95
     },
     {
-      "change_pct": -2.39,
-      "close": 327.35,
-      "name": "NTPC",
-      "symbol": "NTPC",
-      "turnover_cr": 431.02
+      "change_pct": -2.63,
+      "close": 3354.3,
+      "name": "TRENT",
+      "symbol": "TRENT",
+      "turnover_cr": 290.9
     },
     {
-      "change_pct": -2.32,
-      "close": 1646.0,
-      "name": "ICICIBANK",
-      "symbol": "ICICIBANK",
-      "turnover_cr": 3411.95
+      "change_pct": -1.8,
+      "close": 2566.8,
+      "name": "ADANIENT",
+      "symbol": "ADANIENT",
+      "turnover_cr": 586.95
     },
     {
-      "change_pct": -2.15,
-      "close": 373.6,
-      "name": "ETERNAL",
-      "symbol": "ETERNAL",
-      "turnover_cr": 793.5
+      "change_pct": -1.54,
+      "close": 1433.2,
+      "name": "CIPLA",
+      "symbol": "CIPLA",
+      "turnover_cr": 265.9
     }
   ],
   "volume_breakouts": [
