@@ -1,9 +1,9 @@
 {
-  "evaluation_as_of": "2026-12-08",
-  "generated_at": "2026-12-08T20:00:13.184549+05:30",
-  "market_data_as_of": "2026-12-08",
-  "market_date": "2026-12-08",
-  "published_at": "2026-12-08T20:00:11.624999+05:30",
+  "evaluation_as_of": "2026-12-10",
+  "generated_at": "2026-12-10T20:07:23.818747+05:30",
+  "market_data_as_of": "2026-12-10",
+  "market_date": "2026-12-10",
+  "published_at": "2026-12-10T20:07:21.327568+05:30",
   "schema_version": "1.0",
   "source_freshness": "CURRENT",
   "sources": [

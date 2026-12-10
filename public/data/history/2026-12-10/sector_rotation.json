@@ -1,0 +1,147 @@
+{
+  "evaluation_as_of": "2026-12-10",
+  "generated_at": "2026-12-10T20:07:21.327568+05:30",
+  "leading_sector": "NIFTY AUTO",
+  "market_data_as_of": "2026-12-10",
+  "market_date": "2026-12-10",
+  "published_at": "2026-12-10T20:07:21.327568+05:30",
+  "rotation_takeaway": "Favor long exposure in NIFTY AUTO and NIFTY PSU BANK on intraday setups.",
+  "schema_version": "1.0",
+  "sectors": [
+    {
+      "change_pct": -0.08,
+      "momentum": "LEADING",
+      "name": "NIFTY AUTO",
+      "rs_vs_nifty": 0.86,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.09,
+      "momentum": "LEADING",
+      "name": "NIFTY PSU BANK",
+      "rs_vs_nifty": 0.85,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.44,
+      "momentum": "LEADING",
+      "name": "NIFTY PHARMA",
+      "rs_vs_nifty": 0.5,
+      "type": "DEFENSIVE"
+    },
+    {
+      "change_pct": -0.46,
+      "momentum": "LEADING",
+      "name": "NIFTY FMCG",
+      "rs_vs_nifty": 0.48,
+      "type": "DEFENSIVE"
+    },
+    {
+      "change_pct": -0.57,
+      "momentum": "LEADING",
+      "name": "NIFTY ENERGY",
+      "rs_vs_nifty": 0.37,
+      "type": "COMMODITY"
+    },
+    {
+      "change_pct": -0.58,
+      "momentum": "LEADING",
+      "name": "NIFTY HEALTHCARE INDEX",
+      "rs_vs_nifty": 0.36,
+      "type": "DEFENSIVE"
+    },
+    {
+      "change_pct": -0.6,
+      "momentum": "LEADING",
+      "name": "NIFTY EV & NEW AGE AUTOMOTIVE",
+      "rs_vs_nifty": 0.34,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.64,
+      "momentum": "IMPROVING",
+      "name": "NIFTY REALTY",
+      "rs_vs_nifty": 0.3,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.66,
+      "momentum": "IMPROVING",
+      "name": "NIFTY BANK",
+      "rs_vs_nifty": 0.28,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.67,
+      "momentum": "IMPROVING",
+      "name": "NIFTY CONSUMER DURABLES",
+      "rs_vs_nifty": 0.27,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.76,
+      "momentum": "IMPROVING",
+      "name": "NIFTY PRIVATE BANK",
+      "rs_vs_nifty": 0.18,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.79,
+      "momentum": "IMPROVING",
+      "name": "NIFTY CAPITAL MARKETS",
+      "rs_vs_nifty": 0.15,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -0.88,
+      "momentum": "IMPROVING",
+      "name": "NIFTY FINANCIAL SERVICES",
+      "rs_vs_nifty": 0.06,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -1.01,
+      "momentum": "WEAKENING",
+      "name": "NIFTY COMMODITIES",
+      "rs_vs_nifty": -0.07,
+      "type": "COMMODITY"
+    },
+    {
+      "change_pct": -1.32,
+      "momentum": "WEAKENING",
+      "name": "NIFTY INDIA DIGITAL",
+      "rs_vs_nifty": -0.38,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -1.46,
+      "momentum": "LAGGING",
+      "name": "NIFTY OIL & GAS",
+      "rs_vs_nifty": -0.52,
+      "type": "COMMODITY"
+    },
+    {
+      "change_pct": -1.62,
+      "momentum": "LAGGING",
+      "name": "NIFTY METAL",
+      "rs_vs_nifty": -0.68,
+      "type": "CYCLICAL"
+    },
+    {
+      "change_pct": -1.85,
+      "momentum": "LAGGING",
+      "name": "NIFTY IT",
+      "rs_vs_nifty": -0.91,
+      "type": "DEFENSIVE"
+    },
+    {
+      "change_pct": -1.91,
+      "momentum": "LAGGING",
+      "name": "NIFTY MEDIA",
+      "rs_vs_nifty": -0.97,
+      "type": "CYCLICAL"
+    }
+  ],
+  "source_freshness": "CURRENT",
+  "spread_cyclical_defensive": 0.12
+}

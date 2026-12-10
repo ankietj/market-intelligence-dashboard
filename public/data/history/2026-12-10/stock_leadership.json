@@ -1,0 +1,97 @@
+{
+  "evaluation_as_of": "2026-12-10",
+  "generated_at": "2026-12-10T20:07:21.327568+05:30",
+  "market_data_as_of": "2026-12-10",
+  "market_date": "2026-12-10",
+  "published_at": "2026-12-10T20:07:21.327568+05:30",
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT",
+  "top_gainers": [
+    {
+      "change_pct": 1.96,
+      "close": 12307.0,
+      "name": "ULTRACEMCO",
+      "symbol": "ULTRACEMCO",
+      "turnover_cr": 279.46
+    },
+    {
+      "change_pct": 1.85,
+      "close": 419.3,
+      "name": "BEL",
+      "symbol": "BEL",
+      "turnover_cr": 714.69
+    },
+    {
+      "change_pct": 1.54,
+      "close": 913.85,
+      "name": "SHRIRAMFIN",
+      "symbol": "SHRIRAMFIN",
+      "turnover_cr": 792.23
+    },
+    {
+      "change_pct": 1.19,
+      "close": 3406.0,
+      "name": "M&M",
+      "symbol": "M&M",
+      "turnover_cr": 427.18
+    },
+    {
+      "change_pct": 1.14,
+      "close": 2253.3,
+      "name": "HINDUNILVR",
+      "symbol": "HINDUNILVR",
+      "turnover_cr": 714.56
+    }
+  ],
+  "top_losers": [
+    {
+      "change_pct": -3.48,
+      "close": 1278.8,
+      "name": "RELIANCE",
+      "symbol": "RELIANCE",
+      "turnover_cr": 2656.08
+    },
+    {
+      "change_pct": -3.0,
+      "close": 1556.5,
+      "name": "HCLTECH",
+      "symbol": "HCLTECH",
+      "turnover_cr": 576.25
+    },
+    {
+      "change_pct": -2.09,
+      "close": 200.03,
+      "name": "WIPRO",
+      "symbol": "WIPRO",
+      "turnover_cr": 235.59
+    },
+    {
+      "change_pct": -1.98,
+      "close": 1228.0,
+      "name": "INFY",
+      "symbol": "INFY",
+      "turnover_cr": 1011.2
+    },
+    {
+      "change_pct": -1.6,
+      "close": 1073.4,
+      "name": "BAJFINANCE",
+      "symbol": "BAJFINANCE",
+      "turnover_cr": 335.83
+    }
+  ],
+  "volume_breakouts": [
+    {
+      "breakout_level": 2700.0,
+      "relative_volume": 2.2,
+      "status": "CONFIRMED",
+      "symbol": "ADANIENT"
+    },
+    {
+      "breakout_level": 1350.0,
+      "relative_volume": 1.8,
+      "status": "CONFIRMED",
+      "symbol": "AXISBANK"
+    }
+  ]
+}

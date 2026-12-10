@@ -1,0 +1,321 @@
+{
+  "atm_straddle": {
+    "description": "Weekly expiry breakeven bounds (ATM strike +/- straddle premium), distinct from 1-sigma daily statistical ATR bounds.",
+    "implied_lower_breakeven": 25432.4,
+    "implied_upper_breakeven": 25967.6,
+    "iv_pct": 13.95,
+    "premium_pts": 267.6,
+    "range_type": "EXPIRY_STRADDLE_BREAKEVEN"
+  },
+  "atm_strike": 25700.0,
+  "call_wall": {
+    "distance_pct": 1.09,
+    "distance_pts": 280.5,
+    "methodology_disclosure": "Peak open interest call strike; acts as supply ceiling, distinct from empirical dealer continuous GEX curve.",
+    "open_interest": 527186,
+    "role": "PRIMARY_RESISTANCE_CEILING",
+    "strike": 26000.0
+  },
+  "evaluation_as_of": "2026-12-10",
+  "generated_at": "2026-12-10T20:07:21.327568+05:30",
+  "market_data_as_of": "2026-12-10",
+  "market_date": "2026-12-10",
+  "max_pain_strike": 25700.0,
+  "order_flow_imbalance": {
+    "bias": "BEARISH_PRESSURE",
+    "inventory_vs_flow_note": "Total OI reflects cumulative open contracts; change in OI reflects net new writing/unwinding during this session.",
+    "net_ce_oi_change": 296547,
+    "net_pe_oi_change": 287048,
+    "session_writing_type": "ACTIVE_CALL_WRITING",
+    "total_ce_oi": 2646180,
+    "total_pe_oi": 2196404
+  },
+  "pcr_oi": 0.83,
+  "pcr_volume": 0.775,
+  "published_at": "2026-12-10T20:07:21.327568+05:30",
+  "put_wall": {
+    "distance_pct": 0.85,
+    "distance_pts": 219.5,
+    "methodology_disclosure": "Peak open interest put strike; acts as systematic demand floor, distinct from empirical dealer continuous GEX curve.",
+    "open_interest": 207095,
+    "role": "PRIMARY_SUPPORT_FLOOR",
+    "strike": 25500.0
+  },
+  "schema_version": "1.0",
+  "source_freshness": "CURRENT",
+  "strike_distribution": [
+    {
+      "ce_change_oi": 63262,
+      "ce_ltp": 89.9,
+      "ce_oi": 527186,
+      "pe_change_oi": -320,
+      "pe_ltp": 334.5,
+      "pe_oi": 8001,
+      "strike": 26000.0
+    },
+    {
+      "ce_change_oi": 13011,
+      "ce_ltp": 77.4,
+      "ce_oi": 108426,
+      "pe_change_oi": -270,
+      "pe_ltp": 377.0,
+      "pe_oi": 6774,
+      "strike": 26050.0
+    },
+    {
+      "ce_change_oi": 11998,
+      "ce_ltp": 64.9,
+      "ce_oi": 99990,
+      "pe_change_oi": -229,
+      "pe_ltp": 419.5,
+      "pe_oi": 5749,
+      "strike": 26100.0
+    },
+    {
+      "ce_change_oi": 11129,
+      "ce_ltp": 52.4,
+      "ce_oi": 92746,
+      "pe_change_oi": -196,
+      "pe_ltp": 462.0,
+      "pe_oi": 4902,
+      "strike": 26150.0
+    },
+    {
+      "ce_change_oi": 10391,
+      "ce_ltp": 39.9,
+      "ce_oi": 86592,
+      "pe_change_oi": -168,
+      "pe_ltp": 504.5,
+      "pe_oi": 4206,
+      "strike": 26200.0
+    },
+    {
+      "ce_change_oi": 9766,
+      "ce_ltp": 27.4,
+      "ce_oi": 81387,
+      "pe_change_oi": -145,
+      "pe_ltp": 547.0,
+      "pe_oi": 3634,
+      "strike": 26250.0
+    },
+    {
+      "ce_change_oi": 9238,
+      "ce_ltp": 14.9,
+      "ce_oi": 76988,
+      "pe_change_oi": -126,
+      "pe_ltp": 589.5,
+      "pe_oi": 3161,
+      "strike": 26300.0
+    },
+    {
+      "ce_change_oi": 8791,
+      "ce_ltp": 5.0,
+      "ce_oi": 73264,
+      "pe_change_oi": -110,
+      "pe_ltp": 633.5,
+      "pe_oi": 2768,
+      "strike": 26350.0
+    },
+    {
+      "ce_change_oi": 8412,
+      "ce_ltp": 5.0,
+      "ce_oi": 70100,
+      "pe_change_oi": -97,
+      "pe_ltp": 683.5,
+      "pe_oi": 2440,
+      "strike": 26400.0
+    },
+    {
+      "ce_change_oi": 8088,
+      "ce_ltp": 5.0,
+      "ce_oi": 67401,
+      "pe_change_oi": -86,
+      "pe_ltp": 733.5,
+      "pe_oi": 2164,
+      "strike": 26450.0
+    },
+    {
+      "ce_change_oi": 10703,
+      "ce_ltp": 5.0,
+      "ce_oi": 89194,
+      "pe_change_oi": -77,
+      "pe_ltp": 783.5,
+      "pe_oi": 1930,
+      "strike": 26500.0
+    },
+    {
+      "ce_change_oi": 7571,
+      "ce_ltp": 5.0,
+      "ce_oi": 63096,
+      "pe_change_oi": -69,
+      "pe_ltp": 833.5,
+      "pe_oi": 1731,
+      "strike": 26550.0
+    },
+    {
+      "ce_change_oi": 7364,
+      "ce_ltp": 5.0,
+      "ce_oi": 61372,
+      "pe_change_oi": -62,
+      "pe_ltp": 883.5,
+      "pe_oi": 1560,
+      "strike": 26600.0
+    },
+    {
+      "ce_change_oi": 7184,
+      "ce_ltp": 5.0,
+      "ce_oi": 59872,
+      "pe_change_oi": -56,
+      "pe_ltp": 933.5,
+      "pe_oi": 1412,
+      "strike": 26650.0
+    },
+    {
+      "ce_change_oi": 7027,
+      "ce_ltp": 5.0,
+      "ce_oi": 58561,
+      "pe_change_oi": -51,
+      "pe_ltp": 983.5,
+      "pe_oi": 1283,
+      "strike": 26700.0
+    }
+  ],
+  "strike_table": [
+    {
+      "ce_change_oi": 63262,
+      "ce_ltp": 89.9,
+      "ce_oi": 527186,
+      "pe_change_oi": -320,
+      "pe_ltp": 334.5,
+      "pe_oi": 8001,
+      "strike": 26000.0
+    },
+    {
+      "ce_change_oi": 13011,
+      "ce_ltp": 77.4,
+      "ce_oi": 108426,
+      "pe_change_oi": -270,
+      "pe_ltp": 377.0,
+      "pe_oi": 6774,
+      "strike": 26050.0
+    },
+    {
+      "ce_change_oi": 11998,
+      "ce_ltp": 64.9,
+      "ce_oi": 99990,
+      "pe_change_oi": -229,
+      "pe_ltp": 419.5,
+      "pe_oi": 5749,
+      "strike": 26100.0
+    },
+    {
+      "ce_change_oi": 11129,
+      "ce_ltp": 52.4,
+      "ce_oi": 92746,
+      "pe_change_oi": -196,
+      "pe_ltp": 462.0,
+      "pe_oi": 4902,
+      "strike": 26150.0
+    },
+    {
+      "ce_change_oi": 10391,
+      "ce_ltp": 39.9,
+      "ce_oi": 86592,
+      "pe_change_oi": -168,
+      "pe_ltp": 504.5,
+      "pe_oi": 4206,
+      "strike": 26200.0
+    },
+    {
+      "ce_change_oi": 9766,
+      "ce_ltp": 27.4,
+      "ce_oi": 81387,
+      "pe_change_oi": -145,
+      "pe_ltp": 547.0,
+      "pe_oi": 3634,
+      "strike": 26250.0
+    },
+    {
+      "ce_change_oi": 9238,
+      "ce_ltp": 14.9,
+      "ce_oi": 76988,
+      "pe_change_oi": -126,
+      "pe_ltp": 589.5,
+      "pe_oi": 3161,
+      "strike": 26300.0
+    },
+    {
+      "ce_change_oi": 8791,
+      "ce_ltp": 5.0,
+      "ce_oi": 73264,
+      "pe_change_oi": -110,
+      "pe_ltp": 633.5,
+      "pe_oi": 2768,
+      "strike": 26350.0
+    },
+    {
+      "ce_change_oi": 8412,
+      "ce_ltp": 5.0,
+      "ce_oi": 70100,
+      "pe_change_oi": -97,
+      "pe_ltp": 683.5,
+      "pe_oi": 2440,
+      "strike": 26400.0
+    },
+    {
+      "ce_change_oi": 8088,
+      "ce_ltp": 5.0,
+      "ce_oi": 67401,
+      "pe_change_oi": -86,
+      "pe_ltp": 733.5,
+      "pe_oi": 2164,
+      "strike": 26450.0
+    },
+    {
+      "ce_change_oi": 10703,
+      "ce_ltp": 5.0,
+      "ce_oi": 89194,
+      "pe_change_oi": -77,
+      "pe_ltp": 783.5,
+      "pe_oi": 1930,
+      "strike": 26500.0
+    },
+    {
+      "ce_change_oi": 7571,
+      "ce_ltp": 5.0,
+      "ce_oi": 63096,
+      "pe_change_oi": -69,
+      "pe_ltp": 833.5,
+      "pe_oi": 1731,
+      "strike": 26550.0
+    },
+    {
+      "ce_change_oi": 7364,
+      "ce_ltp": 5.0,
+      "ce_oi": 61372,
+      "pe_change_oi": -62,
+      "pe_ltp": 883.5,
+      "pe_oi": 1560,
+      "strike": 26600.0
+    },
+    {
+      "ce_change_oi": 7184,
+      "ce_ltp": 5.0,
+      "ce_oi": 59872,
+      "pe_change_oi": -56,
+      "pe_ltp": 933.5,
+      "pe_oi": 1412,
+      "strike": 26650.0
+    },
+    {
+      "ce_change_oi": 7027,
+      "ce_ltp": 5.0,
+      "ce_oi": 58561,
+      "pe_change_oi": -51,
+      "pe_ltp": 983.5,
+      "pe_oi": 1283,
+      "strike": 26700.0
+    }
+  ],
+  "underlying_price": 25719.45
+}

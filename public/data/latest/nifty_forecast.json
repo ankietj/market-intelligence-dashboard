@@ -1,60 +1,60 @@
 {
-  "as_of_session_date": "2026-12-08",
+  "as_of_session_date": "2026-12-10",
   "directional_probability": {
-    "bias": "NEUTRAL",
+    "bias": "BEARISH",
     "calibration_label": "Heuristic Rule Score (Uncalibrated)",
     "is_statistically_calibrated": false,
-    "p_down": 0.3333,
+    "p_down": 0.5233,
     "p_sideways": 0.3334,
-    "p_up": 0.3333,
-    "rule_score": 0.33
+    "p_up": 0.1433,
+    "rule_score": 0.52
   },
-  "evaluation_as_of": "2026-12-08",
+  "evaluation_as_of": "2026-12-10",
   "expected_range": {
-    "atr_14": 371.64,
+    "atr_14": 373.14,
     "confidence_interval": "68% (1-sigma empirical Daily ATR)",
-    "high": 26093.99,
-    "low": 25776.71,
-    "range_points": 317.28,
+    "high": 25840.28,
+    "low": 25522.3,
+    "range_points": 317.98,
     "range_type": "STATISTICAL_ATR_EXPECTED_RANGE"
   },
-  "generated_at": "2026-12-08T20:00:11.624999+05:30",
-  "market_data_as_of": "2026-12-08",
-  "market_date": "2026-12-08",
+  "generated_at": "2026-12-10T20:07:21.327568+05:30",
+  "market_data_as_of": "2026-12-10",
+  "market_date": "2026-12-10",
   "model_metadata": {
     "calibration_disclosure": "Directional probabilities are derived from an uncalibrated multi-factor heuristic rule scoring system and should not be interpreted as empirical frequentist or Bayesian probabilities.",
     "calibration_status": "UNCALIBRATED_HEURISTIC_RULE_SCORE",
     "is_statistically_calibrated": false,
     "model_id": "HeuristicMultiFactor_v1"
   },
-  "published_at": "2026-12-08T20:00:11.624999+05:30",
-  "reference_close": 25935.35,
+  "published_at": "2026-12-10T20:07:21.327568+05:30",
+  "reference_close": 25719.45,
   "scenarios": {
-    "bearish_target": 25825.51,
-    "bullish_target": 26093.61,
-    "invalidation_level": 25715.68
+    "bearish_target": 25613.15,
+    "bullish_target": 25917.0,
+    "invalidation_level": 25506.85
   },
   "schema_version": "1.0",
-  "snapshot_hash": "b8d173ae7932bc9348bbe7f0df3726525dfbff0a957b5790c771d8ffc3fb1353",
+  "snapshot_hash": "d700ad0d04bddf5a9dd090be0e507bf362396d84ee54ac9814a239245b178ddd",
   "snapshot_type": "POST_CLOSE",
   "source_freshness": "CURRENT",
-  "target_session_date": "2026-12-09",
+  "target_session_date": "2026-12-11",
   "technical_levels": {
     "classic_pivots": {
-      "pivot": 25983.78,
-      "r1": 26093.61,
-      "r2": 26251.88,
-      "s1": 25825.51,
-      "s2": 25715.68
+      "pivot": 25810.7,
+      "r1": 25917.0,
+      "r2": 26114.55,
+      "s1": 25613.15,
+      "s2": 25506.85
     },
-    "master_pivot": 25983.78,
+    "master_pivot": 25810.7,
     "resistance_zone": [
-      26093.61,
-      26306.99
+      25917.0,
+      26092.59
     ],
     "support_zone": [
-      25563.71,
-      25825.51
+      25346.31,
+      25613.15
     ]
   }
 }
